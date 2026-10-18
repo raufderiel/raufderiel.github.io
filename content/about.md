@@ -17,7 +17,7 @@ omit_header_text = true
                 </div>
             </div>
             <div style="text-align: left;">
-                <div class="info-row"><i>A Salafi layman — not righteous — seeker of knowledge, aspiring Dā‘ī to the Path of Allāh.</i></div>
+                <div class="info-row"><i>A Salafi layman, seeker of knowledge, aspiring Dā‘ī to the Path of Allāh.</i></div>
                 <div class="info-row"><strong>Origin</strong> Indonesia</div>
                 <div class="info-row" id="lang">
                     <strong>Languages</strong>
@@ -30,7 +30,7 @@ omit_header_text = true
                     <div class="socials-icons">
                         <a href="mailto:raufderiel@gmail.com" title="Mail: raufderiel@gmail.com">
                             <svg width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M3.75 5.25L3 6V18L3.75 18.75H20.25L21 18V6L20.25 5.25H3.75ZM4.5 7.6955V17.25H19.5V7.69525L11.9999 14.5136L4.5 7.6955ZM18.3099 6.75H5.68986L11.9999 12.4864L18.3099 6.75Z" fill="#080341"/>
+                                <path fill="currentColor" fill-rule="evenodd" clip-rule="evenodd" d="M3.75 5.25L3 6V18L3.75 18.75H20.25L21 18V6L20.25 5.25H3.75ZM4.5 7.6955V17.25H19.5V7.69525L11.9999 14.5136L4.5 7.6955ZM18.3099 6.75H5.68986L11.9999 12.4864L18.3099 6.75Z" fill="#080341" />
                             </svg>
                         </a>   
                         <a href="https://www.youtube.com/@RaufDeriel" target="_blank" rel="noopener" title="YouTube (WIP)">
@@ -130,11 +130,11 @@ omit_header_text = true
                         <li>Ustādh <strong>Arta Sulaiman</strong>, B.Ed. | <i>Graduate of Ar-Raayah College of Arabic Language Studies</i></li>
                         <li>Ustādh <strong>Muhammad Khaerul Hadi</strong>, B.Ed. | <i>Graduate of Ar-Raayah College of Arabic Language Studies</i></li>
                         <li>Ustādh <strong>Abdul Malik</strong>, B.Ed. | <i>Graduate of Ar-Raayah College of Arabic Language Studies</i></li>
-                        <li>Ustādh <strong>Muhammad Toha</strong>, B.Ed., MA</li>
+                        <!-- <li>Ustādh <strong>Muhammad Toha</strong>, B.Ed., MA</li>
                         <li>Ustādh <strong>Jihad Arrosyad</strong>, Lc.</li>
                         <li>Ustādh <strong>Asep Seppudin</strong>, Lc.</li>
                         <li>Ustādh <strong>Sarman Hidayat</strong>, B.Ed.</li>
-                        <li>Ustādh <strong>Taufik Ismail</strong>, B.Ed.</li>
+                        <li>Ustādh <strong>Taufik Ismail</strong>, B.Ed.</li> -->
                     </ol>
                 </div> 
         </div>
