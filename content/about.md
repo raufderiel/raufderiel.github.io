@@ -21,9 +21,9 @@ omit_header_text = true
                 <div class="info-row"><strong>Origin</strong> Indonesia</div>
                 <div class="info-row" id="lang">
                     <strong>Languages</strong>
-                    <span><img src="/images/gb-rectangle.png" width="96px" height="64px"/> English — </span>
-                    <span><img src="/images/id-rectangle.png" width="96px" height="64px"/> Bahasa Indonesia — </span>
-                    <span><img src="/images/sa-rectangle.png" width="96px" height="64px"/> العربية</span>
+                    <span><img src="/images/gb-rectangle.png" width="12px" height="8px"/> English — </span>
+                    <span><img src="/images/id-rectangle.png" width="12px" height="8px"/> Bahasa Indonesia — </span>
+                    <span><img src="/images/sa-rectangle.png" width="12px" height="8px"/> العربية</span>
                 </div>
                 <div class="socials-container">
                     <div class="socials-label"><strong>Socials</strong></div>
