@@ -144,7 +144,7 @@ omit_header_text = true
                         <li>Commentary on Uṣūl Ath-Thalāthah <small><i>(by ‘Abd Ar-Rahmān ibn Muhammad ibn Qāsim)</i></small></li>
                         <li>Talkhiṣ Uṣūl Al-Īmān <small><i>(summary by Ashlah Ghifari, original by a group of Saudi scholars)</i></small></li>
                         <li>Al-Jadīd, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Al-Qar‘āwi)</i></small></li>
-                        <li>Al-Mulakkhas, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Al-Fauzān)</i></small></li>
+                        <li>Al-Mulakkhas, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Al-Fawzān)</i></small></li>
                         <li>Qawā'id Al-'Arba‘ <small><i>(by Muhammad At-Tamīmi)</i></small></li>
                         <li>Ma‘ārij Al-Qabūl <i>exp. of</i> Sullam Al-Wuṣūl <small><i>(by Ḥāfiẓ ibn Aḥmad Al-Ḥakami)</i></small></li>
                     </ol>
