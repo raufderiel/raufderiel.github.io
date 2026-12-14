@@ -21,9 +21,9 @@ omit_header_text = true
                 <div class="info-row"><strong>Origin</strong> Indonesia</div>
                 <div class="info-row" id="lang">
                     <strong>Languages</strong>
-                    <span><img src="/images/gb-rectangle.png" alt="English" /> English — </span>
-                    <span><img src="/images/id-rectangle.png" alt="Bahasa Indonesia" /> Bahasa Indonesia — </span>
-                    <span><img src="/images/sa-rectangle.png" alt="العربية" /> العربية</span>
+                    <span><img src="/images/gb-rectangle.png" alt="English" width="96px" height="64px"/> English — </span>
+                    <span><img src="/images/id-rectangle.png" alt="Bahasa Indonesia" width="96px" height="64px"/> Bahasa Indonesia — </span>
+                    <span><img src="/images/sa-rectangle.png" alt="العربية" width="96px" height="64px"/> العربية</span>
                 </div>
                 <div class="socials-container">
                     <div class="socials-label"><strong>Socials</strong></div>
@@ -70,7 +70,7 @@ omit_header_text = true
             <p>An overview of his memorization skills and progress.</p>
                 <div class="card">
                     <h3>The Noble Qur'ān</h3>
-                    <p><strong>22 Juz'</strong> — <small>in the riwāyāt of Hafṣ, the qirā'āt of ‘Āṣim.</small></p>
+                    <p><strong>22 Juz'</strong> — <small>Riwāyat of Hafṣ, Qirā'at of ‘Āṣim.</small></p>
                 </div>
                 <div class="card">
                     <h3>Ḥadīth</h3>
@@ -289,6 +289,7 @@ omit_header_text = true
                     <li>
                         <strong>Arabic Language Olympiad </strong><small>2026</small><br>
                         <small><i>Arabic Language Teachers' Forum</i></small><br>
+                        <strong>- <small>National</small></strong>
                         <strong style="color:rgb(205,127,50)">4<sup style="color:rgb(205,127,50)">th</sup> </strong><small>Banten</small><br>
                         <strong style="color:gray">2<sup style="color:gray">nd</sup> </strong><small>Pandeglang</small><br>
                     </li>
