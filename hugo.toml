@@ -1,19 +1,61 @@
 baseURL = 'https://raufderiel.github.io/'
-locale = 'en-us'
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
 title = 'Rauf Deriel'
 theme = 'ananke'
-[[menu.main]]
-    name = "About"
-    url = "/about/"
-    weight = "1"
-[[menu.main]]
-    name = "Posts"
-    url = "/posts/"
-    weight = "2"
+
 [params]
     background_color_class = "none"
     site_logo = "/images/Profile.png"
+
 [params.ananke]
-    custom_css = ["css/custom.css"]
+    custom_css = ["/css/custom.css"]
+
 [markup.goldmark.renderer]
     unsafe = true
+
+[languages]
+  [languages.en]
+    languageCode = 'en-US'
+    languageDirection = 'ltr'
+    languageName = 'English'
+    title = 'Rauf Deriel | Official Website'
+    weight = 1
+    [[languages.en.menu.main]]
+      name = "About"
+      url = "/about/"
+      weight = 1
+    [[languages.en.menu.main]]
+      name = "Posts"
+      url = "/posts/"
+      weight = 2
+
+  [languages.id]
+    languageCode = 'id-ID'
+    languageDirection = 'ltr'
+    languageName = 'Bahasa Indonesia'
+    title = 'Rauf Deriel | Situs Resmi'
+    weight = 2
+    [[languages.id.menu.main]]
+      name = "Tentang"
+      url = "/about/"
+      weight = 1
+    [[languages.id.menu.main]]
+      name = "Tulisan"
+      url = "/posts/"
+      weight = 2
+
+  [languages.ar]
+    languageCode = 'ar'
+    languageDirection = 'rtl'
+    languageName = 'العربية'
+    title = 'رؤوف درييل | الموقع الرسمي'
+    weight = 3
+    [[languages.ar.menu.main]]
+      name = "حول"
+      url = "/about/"
+      weight = 1
+    [[languages.ar.menu.main]]
+      name = "مقالات"
+      url = "/posts/"
+      weight = 2

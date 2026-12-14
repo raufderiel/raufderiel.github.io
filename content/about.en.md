@@ -203,8 +203,8 @@ omit_header_text = true
                             <li>Durūs Al-Lughah Al-‘Arabiyyah <small><i>(by V. ‘Abd Ar-Rahīm)</i></small></li>
                             <li>Tawshīh Tufḥat As-Saniyyah <small><i>(by Samīr Al-Hakali)</i></small></li>
                             <li>Mutammimat Al-Ājurrūmiyyah <small><i>(by Al-Ḥaṭāb)</i></small></li>
-                            <li>Al-Adab <small><li>(by Imam Muhammad ibn Saud Islamic University)</li></small></li>
-                            <li>Al-Balāghah <small><li>(by Imam Muhammad ibn Saud Islamic University)</li></small></li>
+                            <li>Al-Adab <small><i>(by Imam Muhammad ibn Saud Islamic University)</i></small></li>
+                            <li>Al-Balāghah <small><i>(by Imam Muhammad ibn Saud Islamic University)</i></small></li>
                         </ol>
                    </div>
         </div>
@@ -289,7 +289,7 @@ omit_header_text = true
                     <li>
                         <strong>Arabic Language Olympiad </strong><small>2026</small><br>
                         <small><i>Arabic Language Teachers' Forum</i></small><br>
-                        <strong>- <small>National</small></strong>
+                        <strong>- <small>National</small></strong><br>
                         <strong style="color:rgb(205,127,50)">4<sup style="color:rgb(205,127,50)">th</sup> </strong><small>Banten</small><br>
                         <strong style="color:gray">2<sup style="color:gray">nd</sup> </strong><small>Pandeglang</small><br>
                     </li>

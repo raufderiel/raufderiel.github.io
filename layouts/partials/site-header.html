@@ -3,16 +3,18 @@
     
     <!-- BRAND GROUP -->
     <div style="display: flex; align-items: center; gap: 12px;">
-      <a class="f3 fw2 hover-white no-underline white-90 dib" href="/" style="color: whitesmoke !important; display: flex; align-items: center; text-decoration: none;">
-        <img src="/images/Profile.png" alt="Rauf Deriel" style="max-height: 40px; width: auto; display: block; margin-right: 8px;">
-        {{ .Site.Title }} | Official Website
+      <a class="f3 fw2 hover-white no-underline white-90 dib" href="{{ .Site.Home.RelPermalink }}" style="color: whitesmoke !important; display: flex; align-items: center; text-decoration: none;">
+        {{ with .Site.Params.site_logo }}
+          <img src="{{ relURL . }}" class="w100 mw5-ns" alt="{{ $.Site.Title }}"/>
+        {{ end }}
+        <span style="color: #ffffff;">{{ .Site.Title }}</span>
       </a>
     </div>
 
     <!-- NAVIGATION MENU & SETTINGS -->
     <nav class="site-nav" role="navigation" style="display: flex; gap: 15px; align-items: center; position: relative; z-index: 101;">
       {{ range .Site.Menus.main -}}
-        <a class="link hover-white f5 no-underline white-80 dib" style="color: #ffffff; text-decoration: none;" href="{{ .URL }}">{{ .Name }}</a>
+        <a class="link hover-white f5 no-underline white-80 dib" style="color: #ffffff; text-decoration: none;" href="{{ .URL | relLangURL }}">{{ .Name }}</a>
       {{- end }}
 
       <!-- SETTINGS DROPDOWN -->

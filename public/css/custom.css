@@ -21,9 +21,14 @@ main, .mw7, .mw8, article.page {
   margin-right: auto !important;
 }
 
-body, div, p, a, span, li, ul, ol {
-    color: rgb(50,50,50) !important;
-    font-family:'Segoe UI', sans-serif !important;
+div, p, a, span, li, ul, ol {
+    color: rgb(50,50,50);
+    font-family:'Segoe UI', sans-serif;
+}
+
+body {
+  color: var(--text-color, rgb(50, 50, 50));
+  font-family: 'Segoe UI', sans-serif;
 }
 
 body {
