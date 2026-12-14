@@ -7,7 +7,7 @@ omit_header_text = true
 <h1 id="title">About</h1>
 <div class="profile-card">
     <div>
-        <img src="/images/profilenew.png" id="profile" title="Muslim EduFest — ICE BSD, Tangerang (29/08/26)">
+        <img src="/images/profilenew.png" id="profile">
     </div>
         <div class="card" style="flex: 1; min-width: 0;">
             <div class="namerow">
@@ -21,9 +21,9 @@ omit_header_text = true
                 <div class="info-row"><strong>Origin</strong> Indonesia</div>
                 <div class="info-row" id="lang">
                     <strong>Languages</strong>
-                    <span><img src="/images/gb-rectangle.png" alt="English" width="96px" height="64px"/> English — </span>
-                    <span><img src="/images/id-rectangle.png" alt="Bahasa Indonesia" width="96px" height="64px"/> Bahasa Indonesia — </span>
-                    <span><img src="/images/sa-rectangle.png" alt="العربية" width="96px" height="64px"/> العربية</span>
+                    <span><img src="/images/gb-rectangle.png" width="96px" height="64px"/> English — </span>
+                    <span><img src="/images/id-rectangle.png" width="96px" height="64px"/> Bahasa Indonesia — </span>
+                    <span><img src="/images/sa-rectangle.png" width="96px" height="64px"/> العربية</span>
                 </div>
                 <div class="socials-container">
                     <div class="socials-label"><strong>Socials</strong></div>
