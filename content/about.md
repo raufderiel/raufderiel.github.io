@@ -130,7 +130,6 @@ omit_header_text = true
                         <li>Ustādh <strong>Taufik Ismail</strong>, B.Ed. | <i>Graduate of Jamilurrahman Islamic Center, Yogyakarta</i></li>
                         <li>Ustādh <strong>Jihad Arrosyad</strong>, Lc.</li>
                         <li>Ustādh <strong>Sarman Hidayat</strong>, B.Ed. </li>
-
                     </ol>
                 </div> 
         </div>
@@ -209,6 +208,7 @@ omit_header_text = true
                         </ol>
                    </div>
         </div>
+    </div>
 </div>
 <div id="education" class="tab-content card">
     <h2>Education Profile</h2>
