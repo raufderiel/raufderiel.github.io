@@ -17,7 +17,7 @@ omit_header_text = true
                 </div>
             </div>
             <div style="text-align: right;">
-                <div class="info-row"><i>عامّيٌّ سلفي، طالب العلم، وداعيةٌ طموح إلى سبيل الله.</i></div>
+                <div class="info-row" id="summary"><i>عامّيٌّ سلفي، طالب العلم، وداعيةٌ طموح إلى سبيل الله.</i></div>
                 <div class="info-row"><strong>الموطن</strong> إندونيسيا</div>
                 <div class="info-row" id="lang">
                     <strong>اللغات</strong>
@@ -26,7 +26,7 @@ omit_header_text = true
                     <span><img src="/images/sa-rectangle.png" width="12px" height="8px"/> العربية</span>
                 </div>
                 <div class="socials-container">
-                    <div class="socials-label"><strong>التواصل الاجتماعي</strong></div>
+                    <div class="socials-label" style="text-align: center !important;"><strong>التواصل الاجتماعي</strong></div>
                     <div class="socials-icons">
                         <a href="mailto:raufderiel@gmail.com" title="البريد الإلكتروني: raufderiel@gmail.com">
                             <svg width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">

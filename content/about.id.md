@@ -17,7 +17,7 @@ omit_header_text = true
                 </div>
             </div>
             <div style="text-align: left;">
-                <div class="info-row"><i>Seorang Salafi awam, penuntut ilmu, yang bercita-cita menjadi da’i menuju jalan Allah.</i></div>
+                <div class="info-row" id="summary"><i>Seorang Salafi awam, penuntut ilmu, yang bercita-cita menjadi da’i menuju jalan Allah.</i></div>
                 <div class="info-row"><strong>Asal</strong> Indonesia</div>
                 <div class="info-row" id="lang">
                     <strong>Bahasa</strong>
