@@ -16,9 +16,9 @@ theme = 'ananke'
 
 [languages]
   [languages.en]
-    languageCode = 'en-US'
-    languageDirection = 'ltr'
-    languageName = 'English'
+    locale = 'en-US'
+    direction = 'ltr'
+    label = 'English'
     title = 'Rauf Deriel | Official Website'
     weight = 1
     [[languages.en.menu.main]]
@@ -34,9 +34,9 @@ theme = 'ananke'
       lightModeLabel = "Light"
 
   [languages.id]
-    languageCode = 'id-ID'
-    languageDirection = 'ltr'
-    languageName = 'Bahasa Indonesia'
+    locale = 'id-ID'
+    direction = 'ltr'
+    label = 'Bahasa Indonesia'
     title = 'Rauf Deriel | Situs Resmi'
     weight = 2
     [[languages.id.menu.main]]
@@ -52,9 +52,9 @@ theme = 'ananke'
       lightModeLabel = "Terang"
 
   [languages.ar]
-    languageCode = 'ar'
-    languageDirection = 'rtl'
-    languageName = 'العربية'
+    locale = 'ar'
+    direction = 'rtl'
+    label = 'العربية'
     title = 'رؤوف درييل | الموقع الرسمي'
     weight = 3
     [[languages.ar.menu.main]]

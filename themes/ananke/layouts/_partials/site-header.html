@@ -52,7 +52,7 @@
           <div style="display: flex; flex-direction: column; gap: 4px;">
             <span style="font-size: 0.8rem; font-weight: 600; color: var(--menu-text, #333);">Language / Bahasa / اللغة</span>
             <select id="lang-select" aria-label="Language switcher" style="padding: 4px; border-radius: 4px; border: 1px solid var(--border-color, #cbd5e1); background-color: var(--input-bg, #fff); color: var(--menu-text, #333); font-size: 0.8rem; cursor: pointer;">
-              {{ range site.Languages }}
+              {{ range hugo.Sites }}
                 {{ $optLang := .Lang }}
                 {{ $targetURL := "" }}
 
