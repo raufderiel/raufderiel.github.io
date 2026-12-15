@@ -3,7 +3,15 @@
 }
 
 #title {
-  color: rgb(2, 2, 83)
+  color: rgb(2, 2, 83);
+  margin: 0 !important;
+  transform: translateY(10px);
+  padding-top: 20px !important;
+}
+
+#quote {
+  display: flex !important;
+  flex-direction: column !important;
 }
 
 [data-theme="dark"] #title {
@@ -1045,4 +1053,42 @@ p, span, div, small, li,
 [data-theme="dark"] li, 
 [data-theme="dark"] small {
   color: #cbd5e1 !important;
+}
+
+/* RTL support for Arabic pages */
+[dir="rtl"] .profile-card {
+  flex-direction: row !important;
+  text-align: right !important;
+}
+
+/* Uncomment the next rule if you want the profile photo on the LEFT in RTL instead of the right */
+/* [dir="rtl"] .profile-card {
+  flex-direction: row-reverse !important;
+} */
+
+[dir="rtl"] .profile-card .card,
+[dir="rtl"] .profile-card .info-row,
+[dir="rtl"] .profile-card .socials-container,
+[dir="rtl"] .profile-card .socials-label {
+  text-align: right !important;
+}
+
+[dir="rtl"] .profile-card .namerow {
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+}
+
+[dir="rtl"] .profile-card .socials-container {
+  justify-content: flex-start !important;
+}
+
+[dir="rtl"] .profile-card .socials-icons {
+  justify-content: flex-start !important;
+  transform: none !important;
+}
+
+[dir="rtl"] .card ul,
+[dir="rtl"] .card ol {
+  padding-left: 0 !important;
+  padding-right: 20px !important;
 }

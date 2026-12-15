@@ -11,12 +11,14 @@ function attachSettingsListener() {
 
   const moonSVG = `<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align: middle;"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>`;
 
-  // Helper function to update theme SVG & text
+  // Helper function to update theme SVG & localized text
   function updateThemeLabel(isDark) {
     if (themeLabel) {
-      themeLabel.innerHTML = isDark 
-        ? `${moonSVG} <span>Dark</span>` 
-        : `${sunSVG} <span>Light</span>`;
+      const darkText = themeLabel.dataset.labelDark || 'Dark Mode';
+      const lightText = themeLabel.dataset.labelLight || 'Light Mode';
+      themeLabel.innerHTML = isDark
+        ? `${moonSVG} <span>${darkText}</span>`
+        : `${sunSVG} <span>${lightText}</span>`;
     }
   }
 

@@ -18,18 +18,26 @@
       {{- end }}
 
       <!-- SETTINGS DROPDOWN -->
+      {{ $lang := .Site.Language.Lang }}
+      {{ $darkLabel := cond (eq $lang "id") "Gelap" (cond (eq $lang "ar") "الداكن" "Dark") }}
+      {{ $lightLabel := cond (eq $lang "id") "Terang" (cond (eq $lang "ar") "الفاتح" "Light") }}
+      {{ $settingsTitle := cond (eq $lang "id") "Pengaturan" (cond (eq $lang "ar") "الإعدادات" "Settings") }}
+
       <div id="settings-wrapper" style="position: relative; display: inline-block;">
-        <button id="settings-toggle-btn" type="button" aria-expanded="false" title="Settings" style="background: transparent; border: none; color: #ffffff; cursor: pointer; padding: 5px 12px; border-radius: 6px; font-weight: 600; font-size: 0.9rem;">
+        <button id="settings-toggle-btn" type="button" aria-expanded="false" title="{{ $settingsTitle }}" style="background: transparent; border: none; color: #ffffff; cursor: pointer; padding: 5px 12px; border-radius: 6px; font-weight: 600; font-size: 0.9rem;">
           ⚙
         </button>
 
-        <div id="settings-menu" style="display: none; position: absolute; right: 0; top: 130%; background: var(--card-bg, #ffffff); border: 1px solid var(--border-color, #cbd5e1); border-radius: 8px; padding: 12px; min-width: 180px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 999;">
+        <div id="settings-menu" style="display: none; position: absolute; inset-inline-end: 0; top: 130%; background: var(--card-bg, #ffffff); border: 1px solid var(--border-color, #cbd5e1); border-radius: 8px; padding: 12px; min-width: 180px; box-shadow: 0 4px 12px rgba(0,0,0,0.2); z-index: 999;">
           
           <!-- DARK MODE TOGGLE SWITCH -->
           <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
-            <span style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--menu-text, #333);" id="theme-label">
-
-            </span>
+            <span
+              id="theme-label"
+              data-label-dark="{{ $darkLabel }}"
+              data-label-light="{{ $lightLabel }}"
+              style="display: inline-flex; align-items: center; gap: 6px; font-size: 0.85rem; font-weight: 600; color: var(--menu-text, #333);"
+            >{{ $darkLabel }}</span>
             <label class="toggle-switch">
               <input type="checkbox" id="dark-mode-toggle">
               <span class="slider"></span>
@@ -39,13 +47,36 @@
           <hr style="border: 0; border-top: 1px solid var(--border-color, #e2e8f0); margin: 8px 0;">
 
           <!-- LANGUAGE SELECTOR -->
+          {{ $currentPage := . }}
+          {{ $labels := dict "en" "🇬🇧 English" "id" "🇮🇩 Bahasa Indonesia" "ar" "🇸🇦 العربية" }}
           <div style="display: flex; flex-direction: column; gap: 4px;">
-            <small style="font-size: 0.8rem; font-weight: 600; color: red;">NOTE: This feature is a Work in Progress.</small>
-            <span style="font-size: 0.8rem; font-weight: 600; color: var(--menu-text, #333);">Language | Bahasa | اللغة</span>
-            <select id="lang-select" style="padding: 4px; border-radius: 4px; border: 1px solid var(--border-color, #cbd5e1); background-color: var(--input-bg, #fff); color: var(--menu-text, #333); font-size: 0.8rem; cursor: pointer;">
-              <option value="en">🇬🇧 English</option>
-              <option value="id">🇮🇩 Bahasa Indonesia</option>
-              <option value="ar">🇸🇦 العربية</option>
+            <span style="font-size: 0.8rem; font-weight: 600; color: var(--menu-text, #333);">Language / Bahasa / اللغة</span>
+            <select id="lang-select" aria-label="Language switcher" style="padding: 4px; border-radius: 4px; border: 1px solid var(--border-color, #cbd5e1); background-color: var(--input-bg, #fff); color: var(--menu-text, #333); font-size: 0.8rem; cursor: pointer;">
+              {{ range site.Languages }}
+                {{ $optLang := .Lang }}
+                {{ $targetURL := "" }}
+
+                {{ if eq $optLang $currentPage.Lang }}
+                  {{ $targetURL = $currentPage.RelPermalink }}
+                {{ else }}
+                  {{ range $currentPage.Translations }}
+                    {{ if eq .Lang $optLang }}
+                      {{ $targetURL = .RelPermalink }}
+                    {{ end }}
+                  {{ end }}
+                  {{ if not $targetURL }}
+                    {{ if eq $optLang "en" }}
+                      {{ $targetURL = "/" }}
+                    {{ else }}
+                      {{ $targetURL = printf "/%s/" $optLang }}
+                    {{ end }}
+                  {{ end }}
+                {{ end }}
+
+                <option value="{{ $targetURL }}" {{ if eq $optLang $currentPage.Lang }}selected{{ end }}>
+                  {{ index $labels $optLang | default $optLang }}
+                </option>
+              {{ end }}
             </select>
           </div>
 
@@ -55,3 +86,15 @@
 
   </div>
 </header>
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    const langSelect = document.getElementById("lang-select");
+    if (!langSelect) return;
+    langSelect.addEventListener("change", function () {
+      if (this.value && this.value !== window.location.pathname) {
+        window.location.href = this.value;
+      }
+    });
+  });
+</script>

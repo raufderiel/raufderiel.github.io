@@ -22,8 +22,8 @@ omit_header_text = true
                 <div class="info-row" id="lang">
                     <strong>Languages</strong>
                     <span><img src="/images/gb-rectangle.png" width="12px" height="8px"/> English — </span>
-                    <span><img src="/images/id-rectangle.png" width="12px" height="8px"/> Bahasa Indonesia — </span>
-                    <span><img src="/images/sa-rectangle.png" width="12px" height="8px"/> العربية</span>
+                    <span><img src="/images/id-rectangle.png" width="12px" height="8px"/> Indonesian — </span>
+                    <span><img src="/images/sa-rectangle.png" width="12px" height="8px"/> Arabic</span>
                 </div>
                 <div class="socials-container">
                     <div class="socials-label"><strong>Socials</strong></div>
@@ -55,7 +55,7 @@ omit_header_text = true
 </div>
 <div class="tabs">
   <button type="button" class="tab-btn active" data-tab="seeking">Seeking Knowledge</button>
-  <button type="button" class="tab-btn" data-tab="education">Education Profile</button>
+  <button type="button" class="tab-btn" data-tab="education">Education History</button>
 </div>
 <div id="seeking" class="tab-content active card">
     <h2>Seeking Knowledge</h2>
@@ -70,22 +70,22 @@ omit_header_text = true
             <p>An overview of his memorization skills and progress.</p>
                 <div class="card">
                     <h3>The Noble Qur'ān</h3>
-                    <p><strong>22 Juz'</strong> — <small>Riwāyat of Hafṣ, Qirā'at of ‘Āṣim.</small></p>
+                    <p><strong>22 Juz'</strong> — <small>Riwāyat of Hafṣ - Qirā'at of ‘Āṣim</small></p>
                 </div>
                 <div class="card">
                     <h3>Ḥadīth</h3>
                     <ol>
                         <li>An-Nawawi's Forty Ḥadīth <small>and Ibn Rajab's Addition</small></li>
-                        <li>‘Umdat Al-Aḥkām (No. 101 - 180) <small><i>(by Al-Maqdisi)</i></small></li>
+                        <li>‘Umdat Al-Aḥkām (No. 101 - 225) <small><i>(by Al-Maqdisi)</i></small></li>
                     </ol>
                 </div>
                 <div class="card">
-                    <h3>Texts (Mutūn)</h3>
+                    <h3>Mutūn (Texts)</h3>
                     <ol>
                         <li>Nawāqiḍ Al-Islām <small><i>(by Muhammad At-Tamīmi)</i></small></li>
                         <li>Qawā'id Al-'Arba‘ <small><i>(by Muhammad At-Tamīmi)</i></small></li>
                         <li>Uṣūl Ath-Thalāthah <small><i>(by Muhammad At-Tamīmi)</i></small></li>
-                        <li>Ṭuḥfat Al-Aṭfāl <small><i>(by Sulāyman Al-Jamzūri)</i></small></li>
+                        <li>Tuḥfat Al-Aṭfāl <small><i>(by Sulāyman Al-Jamzūri)</i></small></li>
                         <li>Shurūṭ Aṣ-Ṣalāḥ <small><i>(by Muhammad At-Tamīmi)</i></small></li>
                         <li>Kitāb At-Tawḥīd <small><i>(by Muhammad At-Tamīmi)</i></small></li>
                         <li>Manẓūmah Al-Bayqūniyyah <small><i>(by Al-Bayqūni)</i></small></li>
@@ -94,59 +94,59 @@ omit_header_text = true
         </div>
         <div id="scholars" class="subtab-content card">
                 <h2>Scholars Studied From</h2>
-                <p>A simplified list of scholars he has, or is receiving knowledge from, wheter intensively or simply attended one of their lectures.</p>
+                <p>A simplified list of scholars he has, or is receiving knowledge from, whether intensively or simply attended one of their lectures.</p>
                 <div class="card">
                     <h2>Foreign Scholars</h2>
                     <ol>
                         <li>Sheikh Dr. <strong>‘Abd Al-Muhsin ibn Muhammad Al-Qāsim</strong> | <i>Imām & Khatīb at the Prophet's Mosque</i></li>
-                        <li>Sheikh Dr. <strong>Samīr ibn Yusuf Al-Ḥakali</strong> | <i>Student of Sheikh Ibn Al-‘Uthaymīn and Sheikh Muqbil</i></li>
+                        <li>Sheikh Dr. <strong>Samīr ibn Yūsuf Al-Ḥakali</strong> | <i>Student of Sheikh Ibn Al-‘Uthaymīn and Sheikh Muqbil</i></li>
                         <li>Sheikh Dr. <strong>‘Ammār Al-Ghumaei</strong> | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Sheikh <strong>Saeed Hassan</strong> | <i>Graduate of the Imam Muhammad ibn Saud Islamic University</i></li>
-                        <li>Ustādh <strong>‘Abd Al-‘Azīz Al-Haqqān</strong> | <i>Graduate of the Islamic University of Medina</i></li>
+                        <li>Sheikh <strong>‘Abd Al-‘Azīz Al-Haqqān</strong> | <i>Graduate of the Islamic University of Medina</i></li>
                     </ol>
                 </div>
                 <div class="card">
                     <h2>Local Scholars of Foreign Graduates</h2>
                     <ol>
-                        <li>Ustādh Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., MA | <i>Graduate of the Islamic University of Medina</i></li>
-                        <li>Ustādh <strong>Rojul Fayadh</strong>, BA | <i>Graduate of the Islamic University of Medina</i></li>
-                        <li>Ustādh <strong>Muhammad Ghozi Farhan</strong>, BA., MA | <i>Graduate of the Islamic University of Medina</i></li>
+                        <li>Ustādh Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., M.Ed. | <i>Graduate of the Islamic University of Medina</i></li>
+                        <li>Ustādh <strong>Rojul Fayadh</strong>, B.A. | <i>Graduate of the Islamic University of Medina</i></li>
+                        <li>Ustādh <strong>Muhammad Ghozi Farhan</strong>, B.A., M.A. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Kifaa Hul Banna</strong>, Lc. | <i>Graduate of the Islamic University of Medina</i></li>
-                        <li>Ustādh <strong>Alfian Nashih Ulwan</strong>, BA | <i>Graduate of the International University of Africa, Khartoum</i></li>
+                        <li>Ustādh <strong>Alfian Nashih Ulwan</strong>, B.A. | <i>Graduate of the International University of Africa Khartoum</i></li>
                     </ol>
                 </div>
                 <div class="card">
                     <h2>Local Scholars</h2>
                     <ol>
-                        <li>Ustādh <strong>Ashlah Ghifari</strong>, BA | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
-                        <li>Ustādh <strong>Aang Ruyani</strong>, B.Sh., M.Sc., MA | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
-                        <li>Ustādh <strong>Ridwan Syahrudin</strong>, B.Sh, MA | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
-                        <li>Ustādh <strong>Soval Yunus</strong>, BA | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
-                        <li>Ustādh <strong>Isfaul Choiry</strong>, B.Ed. | <i>Graduate of the Imam Syafi'i College of Islamic Studies</i></li>
-                        <li>Ustādh <strong>Alvi Rahmatullah</strong>, B.Ed. | <i>Graduate of the Imam Syafi'i College of Islamic Studies</i></li>
-                        <li>Ustādh <strong>Rofi Hanif Firjatullah</strong>, B.Ed. | <i>Graduate of the Imam Syafi'i College of Islamic Studies</i></li>
-                        <li>Ustādh <strong>Arta Sulaiman</strong>, B.Ed. | <i>Graduate of Ar-Raayah College of Arabic Language Studies</i></li>
-                        <li>Ustādh <strong>Asep Seppudin</strong>, Lc. | <i>Graduate of Masjid Imam Ahmad bin Hanbal Islamic Center, Bogor</i></li>
-                        <li>Ustādh <strong>Taufik Ismail</strong>, B.Ed. | <i>Graduate of Jamilurrahman Islamic Center, Yogyakarta</i></li>
+                        <li>Ustādh <strong>Ashlah Ghifari</strong>, B.A. | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
+                        <li>Ustādh <strong>Aang Ruyani</strong>, B.Sh., M.S.I., M.A. | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
+                        <li>Ustādh <strong>Ridwan Syahrudin</strong>, B.Sh, M.Ed | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
+                        <li>Ustādh <strong>Soval Yunus</strong>, B.A. | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
+                        <li>Ustādh <strong>Isfaul Choiry</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
+                        <li>Ustādh <strong>Alvi Rahmatullah</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
+                        <li>Ustādh <strong>Rofi Hanif Firjatullah</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
+                        <li>Ustādh <strong>Arta Sulaiman</strong>, S.Pd. | <i>Graduate of Sukabumi Ar-Raayah College of Arabic Language Studies</i></li>
+                        <li>Ustādh <strong>Asep Seppudin</strong>, Lc.</li>
+                        <li>Ustādh <strong>Taufik Ismail</strong>, S.Pd.</li>
                         <li>Ustādh <strong>Jihad Arrosyad</strong>, Lc.</li>
-                        <li>Ustādh <strong>Sarman Hidayat</strong>, B.Ed. </li>
+                        <li>Ustādh <strong>Sarman Hidayat</strong>, S.Pd. </li>
                     </ol>
                 </div> 
         </div>
         <div id="books" class="subtab-content card">
             <h2>Books Studied</h2>
-            <p>A preview of books he has, or is studying, along with the corresponding fields.</p>
+            <p>A list of books he has, or is studying, along with the corresponding fields.</p>
                     <div class="card">
                         <h3>‘Āqīdah (Creed)</h3>
                         <p>The core beliefs of Islām.</p>
                         <ol>
                         <li>Uṣūl Ath-Thalāthah <small><i>(by Muhammad At-Tamīmi)</i></small></li>
-                        <li>Commentary on Uṣūl Ath-Thalāthah <small><i>(by ‘Abd Ar-Rahmān ibn Muhammad ibn Qāsim)</i></small></li>
-                        <li>Talkhiṣ Uṣūl Al-Īmān <small><i>(summary by Ashlah Ghifari, original by a group of Saudi scholars)</i></small></li>
-                        <li>Al-Jadīd, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Al-Qar‘āwi)</i></small></li>
-                        <li>Al-Mulakkhas, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Al-Fawzān)</i></small></li>
                         <li>Qawā'id Al-'Arba‘ <small><i>(by Muhammad At-Tamīmi)</i></small></li>
-                        <li>Ma‘ārij Al-Qabūl <i>exp. of</i> Sullam Al-Wuṣūl <small><i>(by Ḥāfiẓ ibn Aḥmad Al-Ḥakami)</i></small></li>
+                        <li>Ḥāshiyah Uṣūl Ath-Thalāthah <small><i>(by ‘Abd Ar-Rahmān ibn Muhammad ibn Qāsim)</i></small></li>
+                        <li>Al-Jadīd, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Al-Qar‘āwi)</i></small></li>
+                        <li>Al-Mulakkhas, <i>exp. of</i> Kītāb At-Tawhīd <small><i>(by Ṣāliḥ Al-Fawzān)</i></small></li>
+                        <li>Talkhīṣ Uṣūl Al-Īmān <small><i>(by Ashlah Ghifari)</i></small></li>
+                        <li>Ma‘ārij Al-Qabūl <i>exp. of</i> Sullam Al-Wuṣūl <small><i>(by Ḥāfiẓ Al-Ḥakami)</i></small></li>
                     </ol>
                     </div>
                    <div class="card">
@@ -155,21 +155,22 @@ omit_header_text = true
                         <ol>
                             <li>Kun Salafiyyan <small><i>(by ‘Abd As-Salām As-Suḥaymi)</i></small></li>
                             <li>Al-'Amr bi Al-Ittiba‘ wa An-Nahy ‘an Al-Ibtida‘ <small><i>(by As-Suyūṭi)</i></small></li>
+                            <li>Al Mūjaz fī Ad-Da‘wah ilā Allah <small><i>(by Ḥāmid Al-Ḥujayli)</i></small></li>
                         </ol>
                    </div>
                    <div class="card">
                         <h3>Fiqh (Jurisprudence)</h3>
-                        <p>The correct way of performing acts of worship and other physical branches of Islām.</p>
+                        <p>The correct way of performing acts of worship and other practical branches of Islām.</p>
                         <ol>
                             <li>Al-Fiqh Al-Muyassar <small><i>(by a group of Saudi scholars)</i></small></li>
+                            <li>Mulakkhas Fiqh Al-Mawārith <small><i>(by Rojul Fayad)</i></small></li>
                             <li>Explanation of Al-Qawā'id Al-Fiqhiyyah <small><i>(by As-Sa‘di)</i></small></li>
                             <li>Al-'Uṣūl min ‘Ilm Al-'Uṣūl <small><i>(by Ibn Al-‘Uthaymīn)</i></small></li>
-                            <li>Mulakkhas Fiqh Al-Mawārith<small><i>(by Rojul Fayad)</i></small></li>
                         </ol>
                    </div>
                    <div class="card">
                         <h3>Tafsīr (Exegesis)</h3>
-                        <p>An in-depth study of the meanings and interpretations of the Quran.</p>
+                        <p>A study of the meanings and interpretations of the Qur'ān.</p>
                         <ol>
                             <li>Aysar At-Tafāsīr <small><i>(by Abu Bakr Al-Jazā'iri)</i></small></li>
                             <li>Al-Ilmām <small><i>(by Ibn Al-‘Uthaymīn)</i></small></li>
@@ -178,18 +179,19 @@ omit_header_text = true
                    </div>
                    <div class="card">
                         <h3>Ḥadīth and Sīrah (History)</h3>
-                        <p>A deep dive into the sciences related to the sayings of the Prophet ﷺ.</p>
+                        <p>The sciences related to the sayings of the Prophet ﷺ.</p>
                             <ol>
-                                <li>Fath Al-Qawiyy Al-Matīn <i>exp. of</i> An-Nawawi's Forty Ḥadīth and Ibn Rajab's addition <small><li>(by ‘Abd Ar-Razzaq Al-Badr)</li></small></li>
+                                <li>Fath Al-Qawiyy Al-Matīn <i>exp. of</i> An-Nawawi's Forty Ḥadīth and Ibn Rajab's addition <small><i>(by ‘Abd Ar-Razzaq Al-Badr)</i></small></li>
                                 <li>Taysīr Al-‘Allam, <i>exp. of</i> ‘Umdat Al-Aḥkām <small><i>(by Al-Bassām)</i></small></li>
+                                <li>Manḥat Al-‘Allam, <i>exp. of</i> Bulūgh Al-Marām <small><i>(by ‘Abdullah Al-Fawzān)</i></small></li>
                                 <li>Riyādh Aṣ-Ṣāliḥīn <small><i>(by An-Nawawi)</i></small></li>
-                                <li>At-Ta‘liqāt Al-Athariyyah, <i>exp. of</i> Al-Bayqūniyyah <i>(by ‘Ali Al-Ḥalabi)</i></li>
+                                <li>At-Ta‘līqāt Al-Athariyyah, <i>exp. of</i> Al-Bayqūniyyah <i>(by ‘Ali Al-Ḥalabi)</i></li>
                                 <li>Taysīr Muṣṭalaḥil Ḥadīth <small><i>(by Maḥmūd Aṭ-Ṭaḥḥān)</i></small></li>
                                 <li>Rawḍat Al-'Anwār <small><i>(by Ṣafi Ar-Rahmān Al-Mubārakfūri)</i></small></li>
                             </ol>
                    </div>
                    <div class="card">
-                        <h3>Etiquette</h3>
+                        <h3>Ādāb (Etiquette)</h3>
                         <p>The proper manners and etiquettes for the Muslim, especially the students of knowledge.</p>
                         <ol>
                             <li>At-Tibyān fi Ādābi Hamalat Al-Qur'ān <small><i>(by An-Nawawi)</i></small></li>
@@ -198,9 +200,9 @@ omit_header_text = true
                    </div>
                    <div class="card">
                         <h3>Arabic Language</h3>
-                        <p>Studies and mastery of the Arabic language (the language of the Qur'ān and Ḥadīth), including grammar, literature, and eloquence.</p>
+                        <p>Studies and mastery of the Arabic language (the language of the Qur'ān and Ḥadīth), such as Naḥw (grammar), Ṣarf (morphology), and Balāghah (eloquence).</p>
                         <ol>
-                            <li>Durūs Al-Lughah Al-‘Arabiyyah <small><i>(by V. ‘Abd Ar-Rahīm)</i></small></li>
+                            <li>Durūs Al-Lughah Al-‘Arabiyyah <small><i>(by F. ‘Abd Ar-Rahīm)</i></small></li>
                             <li>Tawshīh Tufḥat As-Saniyyah <small><i>(by Samīr Al-Hakali)</i></small></li>
                             <li>Mutammimat Al-Ājurrūmiyyah <small><i>(by Al-Ḥaṭāb)</i></small></li>
                             <li>Al-Adab <small><i>(by Imam Muhammad ibn Saud Islamic University)</i></small></li>
@@ -211,7 +213,7 @@ omit_header_text = true
     </div>
 </div>
 <div id="education" class="tab-content card">
-    <h2>Education Profile</h2>
+    <h2>Education History</h2>
     <p>A brief overview on his overall educational background and related achievements.</p>
     <div class="tabs">
         <button type="button" class="subtab-btn active" data-subtab="school">Education</button>
@@ -269,14 +271,14 @@ omit_header_text = true
                     </li>
                     <li>
                         <strong>CreativKids <a href="https://ck.world/"><img src="/images/popup.svg" width="10px" height="10px"></a></strong><small> 2014 - 2019</small><br>
-                        <i>LEGO and EV3 Robotics classes</i>
+                        <i>LEGO and EV3 robotics classes</i>
                     </li>
                 </ul>               
             </div>
         </div>
         <div id="achieve"class="card subtab-content">
             <h2>Achievements</h2>
-            <p>A compiled list of his most prestigous achievements.</p>
+            <p>A compiled list of his most prestigious achievements.</p>
             <div class="card">
                 <h3>Formal</h3>
                 <ul>
@@ -352,18 +354,18 @@ omit_header_text = true
                             <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> Memorization of Kitāb At-Tawhīd <small><i>(by Muhammad At-Tamīmī)</i></small></small><br>
                             <strong style="color:gray">2<sup style="color:gray">nd</sup></strong><small> English Speech</small><br>
                             <small><i>Qur'an Memorization Exam</i></small><br>
-                            <strong style="color:goldenrod">98</strong><small> 10 Ajzā', Sep 2025</small><br>
+                            <strong style="color:goldenrod">98</strong><small> 10 Juz', Sep 2025</small><br>
                             <small><i>Monthly Speech Competition, 2025</i></small><br>
                             <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> Indonesian Speech</small><br>
                             <small><i>Qur'an Memorization Competition</i></small><br>
-                            <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> 5 Ajzā', Q3 2025</small><br>
-                            <strong style="color:gray">2<sup style="color:gray">nd</sup></strong><small> 5 Ajzā', Q4 2025</small><br>
+                            <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> 5 Juz', Q3 2025</small><br>
+                            <strong style="color:gray">2<sup style="color:gray">nd</sup></strong><small> 5 Juz', Q4 2025</small><br>
                         </li><br>
                         <li>
                             <strong>Widya Cendekia Integrated Islamic School</strong><br>
-                            <small><i>Qur'an Completion Event, 2025</i></small><br>
+                            <small><i>Qur'ān Completion Event, 2025</i></small><br>
                             <strong style="color:goldenrod">Best Participant</strong><small> Memorization of Ajzā' 27, 28</small><br>
-                            <small><i>Qur'an Completion Event, 2024</i></small><br>
+                            <small><i>Qur'ān Completion Event, 2024</i></small><br>
                             <strong style="color:goldenrod">Best Participant</strong><small> Memorization of Ajzā' 29, 30</small><br>
                             <small><i>Level 1 Competition (Scout Movement), 2024</i></small><br>
                             <strong style="color:goldenrod">Overall Champion</strong><small> (Group)</small><br>
@@ -371,7 +373,7 @@ omit_header_text = true
                         </li><br>
                         <li>
                             <strong>Other</strong><br>
-                            <strong style="color:goldenrod">Best Participant</strong><small><i> — Babul Hidayah Mosque Intensive Islamic Short Course, 2016</i></small>
+                            <strong style="color:goldenrod">Best Participant</strong><small><i> — Babul Hidayah Mosque Quick Islamic Course, 2016</i></small>
                         </li>
                     </ul>
                 </div>

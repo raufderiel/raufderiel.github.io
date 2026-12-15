@@ -29,6 +29,9 @@ theme = 'ananke'
       name = "Posts"
       url = "/posts/"
       weight = 2
+      [languages.en.params]
+      darkModeLabel = "Dark"
+      lightModeLabel = "Light"
 
   [languages.id]
     languageCode = 'id-ID'
@@ -44,6 +47,9 @@ theme = 'ananke'
       name = "Tulisan"
       url = "/posts/"
       weight = 2
+      [languages.id.params]
+      darkModeLabel = "Gelap"
+      lightModeLabel = "Terang"
 
   [languages.ar]
     languageCode = 'ar'
@@ -52,10 +58,13 @@ theme = 'ananke'
     title = 'رؤوف درييل | الموقع الرسمي'
     weight = 3
     [[languages.ar.menu.main]]
-      name = "حول"
+      name = "نبذة عني"
       url = "/about/"
       weight = 1
     [[languages.ar.menu.main]]
       name = "مقالات"
       url = "/posts/"
       weight = 2
+      [languages.ar.params]
+      darkModeLabel = "الداكن"
+      lightModeLabel = "الفاتح"
