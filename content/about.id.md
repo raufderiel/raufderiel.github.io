@@ -13,7 +13,7 @@ omit_header_text = true
             <div class="namerow">
                 <h1 id="name">Rauf Deriel</h1>
                 <div class="smallcard" id="quote">
-                    <span><i>"Hiduplah di dunia ini seolah-olah engkau adalah orang asing atau <br> seorang pengembara." (HR. Bukhari)</i></span>
+                    <span><i>"Hiduplah di dunia ini seolah-olah engkau adalah orang asing atau seorang pengembara." (HR. Bukhari)</i></span>
                 </div>
             </div>
             <div style="text-align: left;">

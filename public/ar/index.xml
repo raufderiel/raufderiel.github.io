@@ -14,6 +14,13 @@
 		
 			<atom:link href="http://localhost:1313/ar/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>المنشورات</title>
+				<link>http://localhost:1313/ar/posts/</link>
+				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/ar/posts/</guid>
+				<description>&lt;h1 id=&#34;عذرا&#34;&gt;عذراً!&lt;/h1&gt;&#xA;&lt;h2 id=&#34;يبدو-أن-هذه-الصفحة-لا-تزال-قيد-التطوير&#34;&gt;يبدو أن هذه الصفحة لا تزال قيد التطوير.&lt;/h2&gt;&#xA;&lt;p&gt;للاطلاع على المحتوى الجاهز، يرجى زيارة صفحة &amp;ldquo;نبذة عني&amp;rdquo;.&#xA;نعتذر عن هذا الإزعاج. لا تتردد في مشاركة ملاحظاتك عبر حساباتي على وسائل التواصل الاجتماعي!&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>نبذة عني</title>
 				<link>http://localhost:1313/ar/about/</link>
 				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>

@@ -14,6 +14,13 @@
 		
 			<atom:link href="http://localhost:1313/id/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>Postingan</title>
+				<link>http://localhost:1313/id/posts/</link>
+				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
+				<guid>http://localhost:1313/id/posts/</guid>
+				<description>&lt;h1 id=&#34;ups&#34;&gt;Ups!&lt;/h1&gt;&#xA;&lt;h2 id=&#34;sepertinya-halaman-ini-masih-dalam-tahap-pengembangan&#34;&gt;Sepertinya halaman ini masih dalam tahap pengembangan.&lt;/h2&gt;&#xA;&lt;p&gt;Untuk konten yang sudah selesai, silakan kunjungi halaman &amp;lsquo;Tentang&amp;rsquo;.&#xA;Mohon maaf atas ketidaknyamanan ini. Jangan ragu untuk memberikan masukan melalui media sosial saya!&lt;/p&gt;</description>
+			</item>
+			<item>
 				<title>Tentang</title>
 				<link>http://localhost:1313/id/about/</link>
 				<pubDate>Thu, 15 Oct 2026 00:00:00 +0000</pubDate>
