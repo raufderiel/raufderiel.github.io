@@ -126,10 +126,6 @@ omit_header_text = true
                         <li>Ustaz <strong>Alvi Rahmatullah</strong>, S.Pd. | <i>Lulusan Sekolah Tinggi Dirasat Islamiyah Imam Syafi'i Jember</i></li>
                         <li>Ustaz <strong>Rofi Hanif Firjatullah</strong>, S.Pd. | <i>Lulusan Sekolah Tinggi Dirasat Islamiyah Imam Syafi'i Jember</i></li>
                         <li>Ustaz <strong>Arta Sulaiman</strong>, S.Pd. | <i>Lulusan Sekolah Tinggi Ilmu Bahasa Arab Ar-Raayah Sukabumi</i></li>
-                        <li>Ustaz <strong>Asep Seppudin</strong>, Lc.</li>
-                        <li>Ustaz <strong>Taufik Ismail</strong>, S.Pd.</li>
-                        <li>Ustaz <strong>Jihad Arrosyad</strong>, Lc.</li>
-                        <li>Ustaz <strong>Sarman Hidayat</strong>, S.Pd. </li>
                     </ol>
                 </div> 
         </div>
@@ -203,7 +199,7 @@ omit_header_text = true
                         <p>Studi dan penguasaan bahasa Arab (bahasa Al-Qur'an dan Ḥadīth), seperti Naḥwu (tata bahasa), Shorof (morfologi), dan Balāghah (elokensi).</p>
                         <ol>
                             <li>Durūs Al-Lughah Al-‘Arabiyyah <small><i>(oleh F. ‘Abdur Rahīm)</i></small></li>
-                            <li>Tawshīh Tufḥat As-Saniyyah <small><i>(oleh Samīr Al-Hakali)</i></small></li>
+                            <li>Tawsyīh Tufḥat As-Saniyyah <small><i>(oleh Samīr Al-Hakali)</i></small></li>
                             <li>Mutammimat Al-Ājurrūmiyyah <small><i>(oleh Al-Ḥatthāb)</i></small></li>
                             <li>Al-Adab <small><i>(oleh Universitas Islam Muhammad bin Saud)</i></small></li>
                             <li>Al-Balāghah <small><i>(oleh Universitas Islam Muhammad bin Saud)</i></small></li>

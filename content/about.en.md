@@ -126,10 +126,6 @@ omit_header_text = true
                         <li>Ustādh <strong>Alvi Rahmatullah</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
                         <li>Ustādh <strong>Rofi Hanif Firjatullah</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
                         <li>Ustādh <strong>Arta Sulaiman</strong>, S.Pd. | <i>Graduate of Sukabumi Ar-Raayah College of Arabic Language Studies</i></li>
-                        <li>Ustādh <strong>Asep Seppudin</strong>, Lc.</li>
-                        <li>Ustādh <strong>Taufik Ismail</strong>, S.Pd.</li>
-                        <li>Ustādh <strong>Jihad Arrosyad</strong>, Lc.</li>
-                        <li>Ustādh <strong>Sarman Hidayat</strong>, S.Pd. </li>
                     </ol>
                 </div> 
         </div>
