@@ -98,8 +98,8 @@ omit_header_text = true
                 <div class="card">
                     <h2>مشايخ من الخارج</h2>
                     <ol>
-                        <li>الشيخ الدكتور <strong>عبد المحسن بن محمد القاسم</strong> | <i>إمام وخطيب المسجد النبوي</i></li>
-                        <li>الشيخ الدكتور <strong>سمير بن يوسف الحكلي</strong> | <i>تلميذ الشيخ ابن عثيمين والشيخ مقبل</i></li>
+                        <li>الشيخ الدكتور <strong>عبد المحسن بن محمد القاسم</strong> | <i>إمام وخطيب بالمسجد النبوي</i></li>
+                        <li>الشيخ الدكتور <strong>سمير بن يوسف الحكلي</strong> | <i>تلميذ الشيخ ابن العثيمين والشيخ مقبل</i></li>
                         <li>الشيخ الدكتور <strong>عمار الغمائي</strong> | <i>خريج الجامعة الإسلامية بالمدينة المنورة</i></li>
                         <li>الشيخ <strong>سعيد حسن</strong> | <i>خريج جامعة الإمام محمد بن سعود الإسلامية</i></li>
                         <li>الشيخ <strong>عبد العزيز الحقان</strong> | <i>خريج الجامعة الإسلامية بالمدينة المنورة</i></li>
@@ -229,7 +229,7 @@ omit_header_text = true
                     <li>
                         <strong>معهد رياض الصالحين الإسلامي <a href="https://riyadhussholihiin.or.id/"><img src="/images/popup.svg" width="10px" height="10px"></a></strong>
                         <small>٢٠٢٥ - </small><br>
-                        <i>باندغلانج، إندونيسيا</i>
+                        <i>باندغلانغ، إندونيسيا</i>
                     </li>
                 </ul>
                 <h3>المرحلة المتوسطة</h3>
@@ -285,38 +285,38 @@ omit_header_text = true
                     <li>
                         <strong>مهرجان التعليم الإسلامي (Muslim EduFest) </strong><small>٢٠٢٦</small><br>
                         <small><i>PULDAPII</i></small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong>
+                        <strong class="rank-gold">المركز الأول</strong>
                         <small>مسابقة الخطابة باللغة الإنجليزية</small>
                     </li>
                     <li>
                         <strong>أولمبياد اللغة العربية </strong><small>٢٠٢٦</small><br>
                         <small><i>رابطة معلمي اللغة العربية</i></small><br>
                         <strong>- <small>على مستوى الوطن</small></strong><br>
-                        <strong style="color:rgb(205,127,50)">المركز الرابع</strong> <small>بنتن</small><br>
-                        <strong style="color:gray">المركز الثاني</strong> <small>باندغلانغ</small><br>
+                        <strong class="rank-bronze">المركز الرابع</strong> <small>بنتن</small><br>
+                        <strong class="rank-silver">المركز الثاني</strong> <small>باندغلانغ</small><br>
                     </li>
                     <li>
                         <strong>أولمبياد الدراسات الإسلامية </strong><small>٢٠٢٤</small><br>
                         <small><i>المديرية العامة للدراسات الإسلامية</i></small><br>
-                        <strong style="color:rgb(205,127,50)">المركز السادس</strong> <small>على مستوى الوطن</small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong> <small>بنتن</small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong> <small>سيرانغ</small>
+                        <strong class="rank-bronze">المركز السادس</strong> <small>على مستوى الوطن</small><br>
+                        <strong class="rank-gold">المركز الأول</strong> <small>بنتن</small><br>
+                        <strong class="rank-gold">المركز الأول</strong> <small>سيرانغ</small>
                     </li>
                     <li>
                         <strong>أولمبياد الدراسات الاجتماعية </strong><small>٢٠٢٥</small><br>
                         <small><i>كلية تعليم العلوم الاجتماعية — UPI</i></small><br>
-                        <strong style="color:rgb(205,127,50)">المركز التاسع</strong> <small>(جماعي) على مستوى الوطن</small>
+                        <strong class="rank-bronze">المركز التاسع</strong> <small>(جماعي) على مستوى الوطن</small>
                     </li>
                     <li>
                         <strong>مسابقة التهجئة (Spelling Bee) </strong><small>٢٠١٩ / ٢٠٢٥</small><br>
                         <small><i>إنجلش فيرست (English First)</i></small><br>
-                        <strong style="color:rgb(205,127,50)">المركز الثالث</strong> <small>بنتن — الفئة D، ٢٠٢٥</small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong> <small>بنتن — الفئة B، ٢٠١٩</small>
+                        <strong class="rank-bronze">المركز الثالث</strong> <small>بنتن — الفئة D، ٢٠٢٥</small><br>
+                        <strong class="rank-gold">المركز الأول</strong> <small>بنتن — الفئة B، ٢٠١٩</small>
                     </li>
                     <li>
                         <strong>مهرجان اللغة الإنجليزية </strong><small>سيرانغ، ٢٠٢٤</small><br>
                         <small><i>رابطة معلمي اللغة الإنجليزية</i></small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong> <small>حديث الطالب</small>
+                        <strong class="rank-gold">المركز الأول</strong> <small>حديث الطالب</small>
                     </li>
                 </ul>
             </div>
@@ -326,22 +326,22 @@ omit_header_text = true
                     <li>
                         <strong>اختبار حمزة لتحديد المستوى (TOAFL) </strong><small>٢٠٢٦</small><br>
                         <small><i>مجمع الملك سلمان العالمي للغة العربية</i></small><br>
-                        <strong style="color:goldenrod">C1 </strong><small>متقدم</small>
+                        <strong class="rank-gold">C1 </strong><small>متقدم</small>
                     </li>
                     <li>
                         <strong>اختبار المناقشة </strong><small>سيرانغ، ٢٠٢١</small><br>
                         <small><i>TPA LPPTKA BKPRMI</i></small><br>
-                        <strong style="color:goldenrod">الترتيب الأول</strong>
+                        <strong class="rank-gold">الترتيب الأول</strong>
                     </li>
                     <li>
                         <strong>مسابقات ليغو والروبوتات</strong><br>
                         <small><i>ليغو (LEGO)</i></small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong><strong> إبداع</strong><small> — على مستوى الوطن، ٢٠١٥</small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong><strong> إبداع</strong><small> — شيليغون، ٢٠١٥</small><br>
-                        <strong style="color:goldenrod">المركز الأول</strong><strong> إبداع</strong><small> — سيرانغ، ٢٠١٤</small><br>
-                        <strong style="color:rgb(205,127,50)">المركز الثالث</strong><strong> إبداع</strong><small> — شيليغون، ٢٠١٩</small><br>
-                        <strong style="color:rgb(205,127,50)">المركز الرابع</strong><strong> إبداع</strong><small> — سيرانغ، ٢٠١٤</small><br>
-                        <strong style="color:rgb(205,127,50)">أفضل أداء</strong><strong> بناء</strong><small> (جماعي) — بنتن، ٢٠١٨</small>
+                        <strong class="rank-gold">المركز الأول</strong><strong> إبداع</strong><small> — على مستوى الوطن، ٢٠١٥</small><br>
+                        <strong class="rank-gold">المركز الأول</strong><strong> إبداع</strong><small> — شيليغون، ٢٠١٥</small><br>
+                        <strong class="rank-gold">المركز الأول</strong><strong> إبداع</strong><small> — سيرانغ، ٢٠١٤</small><br>
+                        <strong class="rank-bronze">المركز الثالث</strong><strong> إبداع</strong><small> — شيليغون، ٢٠١٩</small><br>
+                        <strong class="rank-bronze">المركز الرابع</strong><strong> إبداع</strong><small> — سيرانغ، ٢٠١٤</small><br>
+                        <strong class="rank-bronze">أفضل أداء</strong><strong> بناء</strong><small> (جماعي) — بنتن، ٢٠١٨</small>
                     </li>
                 </ul>
             </div>
@@ -351,29 +351,29 @@ omit_header_text = true
                         <li>
                             <strong>معهد رياض الصالحين الإسلامي</strong><br>
                             <small><i>المسابقة الكبرى الثانية، ٢٠٢٦</i></small><br>
-                            <strong style="color:goldenrod">المركز الأول</strong><small> حفظ كتاب التوحيد <small><i>(لمحمد التميمي)</i></small></small><br>
-                            <strong style="color:gray">المركز الثاني</strong><small> خطابة باللغة الإنجليزية</small><br>
+                            <strong class="rank-gold">المركز الأول</strong><small> حفظ كتاب التوحيد <small><i>(لمحمد التميمي)</i></small></small><br>
+                            <strong class="rank-silver">المركز الثاني</strong><small> خطابة باللغة الإنجليزية</small><br>
                             <small><i>اختبار حفظ القرآن الكريم</i></small><br>
-                            <strong style="color:goldenrod">٩٨</strong><small> ١٠ أجزاء، سبتمبر ٢٠٢٥</small><br>
+                            <strong class="rank-gold">٩٨</strong><small> ١٠ أجزاء، سبتمبر ٢٠٢٥</small><br>
                             <small><i>مسابقة الخطابة الشهرية، ٢٠٢٥</i></small><br>
-                            <strong style="color:goldenrod">المركز الأول</strong><small> خطابة باللغة الإندونيسية</small><br>
+                            <strong class="rank-gold">المركز الأول</strong><small> خطابة باللغة الإندونيسية</small><br>
                             <small><i>مسابقة حفظ القرآن الكريم</i></small><br>
-                            <strong style="color:goldenrod">المركز الأول</strong><small> ٥ أجزاء، الربع الثالث ٢٠٢٥</small><br>
-                            <strong style="color:gray">المركز الثاني</strong><small> ٥ أجزاء، الربع الرابع ٢٠٢٥</small><br>
+                            <strong class="rank-gold">المركز الأول</strong><small> ٥ أجزاء، الربع الثالث ٢٠٢٥</small><br>
+                            <strong class="rank-silver">المركز الثاني</strong><small> ٥ أجزاء، الربع الرابع ٢٠٢٥</small><br>
                         </li><br>
                         <li>
                             <strong>مدرسة ويديا تشينديكيا الإسلامية المتكاملة</strong><br>
                             <small><i>حفل ختم القرآن، ٢٠٢٥</i></small><br>
-                            <strong style="color:goldenrod">أفضل مشارك</strong><small> حفظ الجزأين ٢٧ و٢٨</small><br>
+                            <strong class="rank-gold">أفضل مشارك</strong><small> حفظ الجزأين ٢٧ و٢٨</small><br>
                             <small><i>حفل ختم القرآن، ٢٠٢٤</i></small><br>
-                            <strong style="color:goldenrod">أفضل مشارك</strong><small> حفظ الجزأين ٢٩ و٣٠</small><br>
+                            <strong class="rank-gold">أفضل مشارك</strong><small> حفظ الجزأين ٢٩ و٣٠</small><br>
                             <small><i>مسابقة المستوى الأول (حركة الكشافة)، ٢٠٢٤</i></small><br>
-                            <strong style="color:goldenrod">البطل العام</strong><small> (جماعي)</small><br>
-                            <strong style="color:goldenrod">المركز الأول</strong> <small>المعلومات العامة والكشافة</small>
+                            <strong class="rank-gold">البطل العام</strong><small> (جماعي)</small><br>
+                            <strong class="rank-gold">المركز الأول</strong> <small>المعلومات العامة والكشافة</small>
                         </li><br>
                         <li>
                             <strong>أخرى</strong><br>
-                            <strong style="color:goldenrod">أفضل مشارك</strong><small><i> — معهد إسلامي موجز بمسجد باب الهداية، ٢٠١٦</i></small>
+                            <strong class="rank-gold">أفضل مشارك</strong><small><i> — معهد إسلامي موجز بمسجد باب الهداية، ٢٠١٦</i></small>
                         </li>
                     </ul>
                 </div>

@@ -182,8 +182,8 @@ omit_header_text = true
                         <p>The sciences related to the sayings of the Prophet ﷺ.</p>
                             <ol>
                                 <li>Fath Al-Qawiyy Al-Matīn <i>exp. of</i> An-Nawawi's Forty Ḥadīth and Ibn Rajab's addition <small><i>(by ‘Abd Ar-Razzaq Al-Badr)</i></small></li>
-                                <li>Taysīr Al-‘Allam, <i>exp. of</i> ‘Umdat Al-Aḥkām <small><i>(by Al-Bassām)</i></small></li>
-                                <li>Manḥat Al-‘Allam, <i>exp. of</i> Bulūgh Al-Marām <small><i>(by ‘Abdullah Al-Fawzān)</i></small></li>
+                                <li>Taysīr Al-‘Allām, <i>exp. of</i> ‘Umdat Al-Aḥkām <small><i>(by Al-Bassām)</i></small></li>
+                                <li>Manḥat Al-‘Allām, <i>exp. of</i> Bulūgh Al-Marām <small><i>(by ‘Abdullah Al-Fawzān)</i></small></li>
                                 <li>Riyādh Aṣ-Ṣāliḥīn <small><i>(by An-Nawawi)</i></small></li>
                                 <li>At-Ta‘līqāt Al-Athariyyah, <i>exp. of</i> Al-Bayqūniyyah <i>(by ‘Ali Al-Ḥalabi)</i></li>
                                 <li>Taysīr Muṣṭalaḥil Ḥadīth <small><i>(by Maḥmūd Aṭ-Ṭaḥḥān)</i></small></li>
@@ -285,38 +285,38 @@ omit_header_text = true
                     <li>
                         <strong>Muslim EduFest </strong><small>2026</small><br>
                         <small><i>PULDAPII</i></small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong>
                         <small>English Speech Competition</small>
                     </li>
                     <li>
                         <strong>Arabic Language Olympiad </strong><small>2026</small><br>
                         <small><i>Arabic Language Teachers' Forum</i></small><br>
                         <strong>- <small>National</small></strong><br>
-                        <strong style="color:rgb(205,127,50)">4<sup style="color:rgb(205,127,50)">th</sup> </strong><small>Banten</small><br>
-                        <strong style="color:gray">2<sup style="color:gray">nd</sup> </strong><small>Pandeglang</small><br>
+                        <strong class="rank-bronze">4<sup class="rank-bronze">th</sup> </strong><small>Banten</small><br>
+                        <strong class="rank-silver">2<sup class="rank-silver">nd</sup> </strong><small>Pandeglang</small><br>
                     </li>
                     <li>
                         <strong>Islamic Studies Olympiad </strong><small>2024</small><br>
                         <small><i>Directorate General of Islamic Studies</i></small><br>
-                        <strong style="color:rgb(205,127,50)">6<sup style="color:rgb(205,127,50)">th</sup> </strong><small>National</small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup> </strong><small>Banten</small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup> </strong><small>Serang</small>
+                        <strong class="rank-bronze">6<sup class="rank-bronze">th</sup> </strong><small>National</small><br>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup> </strong><small>Banten</small><br>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup> </strong><small>Serang</small>
                     </li>
                     <li>
                         <strong>Social Studies Olympiad </strong><small>2025</small><br>
                         <small><i>Faculty of Social Sciences Education — UPI</i></small><br>
-                        <strong style="color:rgb(205,127,50)">9<sup style="color:rgb(205,127,50)">th</sup> </strong><small>(Group) National</small>
+                        <strong class="rank-bronze">9<sup class="rank-bronze">th</sup> </strong><small>(Group) National</small>
                     </li>
                     <li>
                         <strong>Spelling Bee </strong><small>2019 / 2025</small><br>
                         <small><i>English First</i></small><br>
-                        <strong style="color:rgb(205,127,50)">3<sup style="color:rgb(205,127,50)">rd</sup> </strong><small>Banten — Group D, 2025</small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup> </strong><small>Banten — Group B, 2019</small>
+                        <strong class="rank-bronze">3<sup class="rank-bronze">rd</sup> </strong><small>Banten — Group D, 2025</small><br>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup> </strong><small>Banten — Group B, 2019</small>
                     </li>
                     <li>
                         <strong>English Festival </strong><small>Serang, 2024</small><br>
                         <small><i>English Language Teachers' Forum</i></small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup> </strong><small>Student's Talk</small>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup> </strong><small>Student's Talk</small>
                     </li>
                 </ul>
             </div>
@@ -326,22 +326,22 @@ omit_header_text = true
                     <li>
                         <strong>Hamza Test (TOAFL) Screening </strong><small>2026</small><br>
                         <small><i>King Salman Global Academy for Arabic Language</i></small><br>
-                        <strong style="color:goldenrod">C1 </strong><small>Advanced</small>
+                        <strong class="rank-gold">C1 </strong><small>Advanced</small>
                     </li>
                     <li>
                         <strong>Munaqasyah Exam </strong><small>Serang, 2021</small><br>
                         <small><i>TPA LPPTKA BKPRMI</i></small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> Rank</small>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><small> Rank</small>
                     </li>
                     <li>
                         <strong>LEGO/Robotics Competitions</strong><br>
                         <small><i>LEGO</i></small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><strong> Creativity</strong><small> — National, 2015</small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><strong> Creativity</strong><small> — Cilegon, 2015</small><br>
-                        <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><strong> Creativity</strong><small> — Serang, 2014</small><br>
-                        <strong style="color:rgb(205,127,50)">3<sup style="color:rgb(205,127,50)">rd</sup></strong><strong> Creativity</strong><small> — Cilegon, 2019</small><br>
-                        <strong style="color:rgb(205,127,50)">4<sup style="color:rgb(205,127,50)">th</sup></strong><strong> Creativity</strong><small> — Serang, 2014</small><br>
-                        <strong style="color:rgb(205,127,50)">Best Performance</strong><strong> Construction</strong><small> (Group) — Banten, 2018</small>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><strong> Creativity</strong><small> — National, 2015</small><br>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><strong> Creativity</strong><small> — Cilegon, 2015</small><br>
+                        <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><strong> Creativity</strong><small> — Serang, 2014</small><br>
+                        <strong class="rank-bronze">3<sup class="rank-bronze">rd</sup></strong><strong> Creativity</strong><small> — Cilegon, 2019</small><br>
+                        <strong class="rank-bronze">4<sup class="rank-bronze">th</sup></strong><strong> Creativity</strong><small> — Serang, 2014</small><br>
+                        <strong class="rank-bronze">Best Performance</strong><strong> Construction</strong><small> (Group) — Banten, 2018</small>
                     </li>
                 </ul>
             </div>
@@ -351,29 +351,29 @@ omit_header_text = true
                         <li>
                             <strong>Riyadhussholihiin Islamic Boarding School</strong><br>
                             <small><i>Second Grand Competition, 2026</i></small><br>
-                            <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> Memorization of Kitāb At-Tawhīd <small><i>(by Muhammad At-Tamīmī)</i></small></small><br>
-                            <strong style="color:gray">2<sup style="color:gray">nd</sup></strong><small> English Speech</small><br>
+                            <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><small> Memorization of Kitāb At-Tawhīd <small><i>(by Muhammad At-Tamīmī)</i></small></small><br>
+                            <strong class="rank-silver">2<sup class="rank-silver">nd</sup></strong><small> English Speech</small><br>
                             <small><i>Qur'an Memorization Exam</i></small><br>
-                            <strong style="color:goldenrod">98</strong><small> 10 Juz', Sep 2025</small><br>
+                            <strong class="rank-gold">98</strong><small> 10 Juz', Sep 2025</small><br>
                             <small><i>Monthly Speech Competition, 2025</i></small><br>
-                            <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> Indonesian Speech</small><br>
+                            <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><small> Indonesian Speech</small><br>
                             <small><i>Qur'an Memorization Competition</i></small><br>
-                            <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup></strong><small> 5 Juz', Q3 2025</small><br>
-                            <strong style="color:gray">2<sup style="color:gray">nd</sup></strong><small> 5 Juz', Q4 2025</small><br>
+                            <strong class="rank-gold">1<sup class="rank-gold">st</sup></strong><small> 5 Juz', Q3 2025</small><br>
+                            <strong class="rank-silver">2<sup class="rank-silver">nd</sup></strong><small> 5 Juz', Q4 2025</small><br>
                         </li><br>
                         <li>
                             <strong>Widya Cendekia Integrated Islamic School</strong><br>
                             <small><i>Qur'ān Completion Event, 2025</i></small><br>
-                            <strong style="color:goldenrod">Best Participant</strong><small> Memorization of Ajzā' 27, 28</small><br>
+                            <strong class="rank-gold">Best Participant</strong><small> Memorization of Ajzā' 27, 28</small><br>
                             <small><i>Qur'ān Completion Event, 2024</i></small><br>
-                            <strong style="color:goldenrod">Best Participant</strong><small> Memorization of Ajzā' 29, 30</small><br>
+                            <strong class="rank-gold">Best Participant</strong><small> Memorization of Ajzā' 29, 30</small><br>
                             <small><i>Level 1 Competition (Scout Movement), 2024</i></small><br>
-                            <strong style="color:goldenrod">Overall Champion</strong><small> (Group)</small><br>
-                            <strong style="color:goldenrod">1<sup style="color:goldenrod">st</sup> </strong><small>General and Scouting Knowledge</small>
+                            <strong class="rank-gold">Overall Champion</strong><small> (Group)</small><br>
+                            <strong class="rank-gold">1<sup class="rank-gold">st</sup> </strong><small>General and Scouting Knowledge</small>
                         </li><br>
                         <li>
                             <strong>Other</strong><br>
-                            <strong style="color:goldenrod">Best Participant</strong><small><i> — Babul Hidayah Mosque Quick Islamic Course, 2016</i></small>
+                            <strong class="rank-gold">Best Participant</strong><small><i> — Babul Hidayah Mosque Quick Islamic Course, 2016</i></small>
                         </li>
                     </ul>
                 </div>

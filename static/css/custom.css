@@ -805,6 +805,10 @@ article a.ba:hover {
     margin-bottom: 10px !important;
   }
 
+  #quote, #summary, #name {
+    text-align: center !important;
+  }
+
   .tabs {
     margin: 20px 0 !important;
     max-width: 100% !important;
@@ -1017,12 +1021,21 @@ article a.ba:hover {
     margin-bottom: 10px !important;
   }
 
-  [dir="rtl"] #quote {
+  [dir="rtl"] #quote,
+  [dir="rtl"] #summary,
+  [dir="rtl"] #name {
+  text-align: center !important;
+}
+
+  [dir="rtl"] #name {
+    width: 100% !important;
     text-align: center !important;
+    align-self: center !important;
   }
 
-  [dir="rtl"] #summary {
-    text-align: center !important;
+  [dir="rtl"] .namerow:has(#name) {
+    flex-direction: column !important;
+    align-items: center !important;
   }
 
   [dir="rtl"] .profile-card {
@@ -1062,5 +1075,180 @@ article a.ba:hover {
     justify-content: flex-start !important;
     flex-wrap: wrap !important;
     transform: none !important;
+  }
+}
+
+/* Inherit color inside rank <strong> so <sup> always matches */
+.rank-gold,
+.rank-gold sup,
+.rank-silver,
+.rank-silver sup,
+.rank-bronze,
+.rank-bronze sup {
+  font-weight: 700 !important;
+}
+
+/* Light mode */
+.rank-gold,
+.rank-gold sup {
+  color: goldenrod !important;
+}
+
+.rank-silver,
+.rank-silver sup {
+  color: #64748b !important;
+}
+
+.rank-bronze,
+.rank-bronze sup {
+  color: rgb(205, 127, 50) !important;
+}
+
+/* Dark mode (slightly brighter so gold/silver/bronze stand out on #1e1e1e) */
+[data-theme="dark"] .rank-gold,
+[data-theme="dark"] .rank-gold sup {
+  color: #facc15 !important;
+}
+
+[data-theme="dark"] .rank-silver,
+[data-theme="dark"] .rank-silver sup {
+  color: #cbd5e1 !important;
+}
+
+[data-theme="dark"] .rank-bronze,
+[data-theme="dark"] .rank-bronze sup {
+  color: #fb923c !important;
+}
+
+/* ==========================================================================
+   8. HOMEPAGE STYLING (LTR, RTL, DARK/LIGHT & MOBILE)
+   ========================================================================== */
+.home-hero {
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  padding: 36px 32px !important;
+  margin-top: 16px !important;
+  margin-bottom: 16px !important;
+}
+
+.home-hero-text h1 {
+  margin-top: 0 !important;
+  margin-bottom: 12px !important;
+  font-size: 2rem !important;
+  line-height: 1.3 !important;
+}
+
+.home-hero-text p {
+  font-size: 1.05rem !important;
+  line-height: 1.6 !important;
+  max-width: 720px;
+  margin-bottom: 20px !important;
+}
+
+.home-hero-actions {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  gap: 12px !important;
+  align-items: center !important;
+}
+
+.home-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  padding: 10px 22px !important;
+  border-radius: 10px !important;
+  font-weight: 600 !important;
+  font-size: 0.95rem !important;
+  margin: 0 !important;
+  transition: all 0.2s ease !important;
+}
+
+.home-btn-primary {
+  background-color: rgb(2, 2, 83) !important;
+  color: #ffffff !important;
+  border: 1px solid rgb(2, 2, 83) !important;
+}
+
+.home-btn-primary:hover {
+  background-color: rgb(10, 10, 120) !important;
+  color: #ffffff !important;
+}
+
+.home-btn-secondary {
+  background-color: #f1f5f9 !important;
+  color: #334155 !important;
+  border: 1px solid #cbd5e1 !important;
+}
+
+.home-btn-secondary:hover {
+  background-color: #e2e8f0 !important;
+  color: #1e293b !important;
+}
+
+/* Dark Mode Homepage Buttons */
+[data-theme="dark"] .home-btn-primary {
+  background-color: #2563eb !important;
+  border-color: #2563eb !important;
+  color: #ffffff !important;
+}
+
+[data-theme="dark"] .home-btn-primary:hover {
+  background-color: #1d4ed8 !important;
+}
+
+[data-theme="dark"] .home-btn-secondary {
+  background-color: #1e293b !important;
+  border-color: #334155 !important;
+  color: #e2e8f0 !important;
+}
+
+[data-theme="dark"] .home-btn-secondary:hover {
+  background-color: #334155 !important;
+}
+
+/* RTL Homepage Alignment */
+@media (min-width: 601px) {
+  [dir="rtl"] .home-hero,
+  [dir="rtl"] .home-hero-text,
+  [dir="rtl"] .home-highlights .card {
+    text-align: right !important;
+  }
+}
+
+[dir="rtl"] .home-hero-actions {
+  justify-content: flex-start !important;
+}
+
+/* Mobile Homepage Adjustments */
+@media (max-width: 600px) {
+  h1, [dir="rtl"] h1 {
+    text-align: center !important;
+  }
+  .home-hero {
+    padding: 24px 18px !important;
+    text-align: center !important;
+  }
+
+  #votd, [dir="rtl"] #votd {
+    text-align: center !important;
+  }
+
+  [dir="rtl"] .home-hero, .home-hero-text {
+    text-align: center !important;
+  }
+
+  .home-hero-text h1 {
+    font-size: 1.6rem !important;
+  }
+
+  .home-hero-actions {
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .home-btn {
+    width: 100% !important;
   }
 }
