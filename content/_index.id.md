@@ -7,7 +7,7 @@ title: "Beranda"
         <div class="home-hero-text">
             <h1>Selamat Datang</h1>
             <hr>
-            <p>Sebuah situs web dalam tiga bahasa yang menyajikan artikel, motivasi, dan renungan Islami, berdasarkan ajaran Al-Qur'an dan Sunnah.<br>Anda dapat melihat ke bawah untuk menjelajahi halaman utama dan melihat sekilas konten, atau klik di bawah ini untuk mengetahui lebih lanjut tentang penulis situs ini dan melihat daftar lengkap tulisan saya.</p>
+            <p>Sebuah situs web dalam tiga bahasa yang menyajikan artikel, motivasi, dan renungan Islami, berdasarkan ajaran Al-Qur'an dan Sunnah.<br><br>Anda dapat melihat ke bawah untuk menjelajahi halaman utama dan melihat sekilas konten, atau klik di bawah ini untuk mengetahui lebih lanjut tentang penulis situs ini dan melihat daftar lengkap tulisan saya.</p>
             <div class="home-hero-actions">
             <a href="/id/about/" class="home-btn home-btn-primary">Tentang Saya</a>
             <a href="/id/posts/" class="home-btn home-btn-secondary">Baca Tulisan</a>
