@@ -1,11 +1,10 @@
 document.addEventListener("DOMContentLoaded", async () => {
   const votdEl = document.getElementById("votd");
   // Match this ID to the container that wraps your 3 scholar cards
-  const scholarsEl = document.getElementById("scholar-pearls") || document.getElementById("scholar-quote");
+  const scholarsEl =
+    document.getElementById("scholar-pearls") ||
+    document.getElementById("scholar-quote");
   if (!votdEl && !scholarsEl) return;
-
-  const htmlLang = (document.documentElement.lang || "en").toLowerCase();
-  const lang = htmlLang.startsWith("ar") ? "ar" : htmlLang.startsWith("id") ? "id" : "en";
 
   const labels = {
     en: { ayah: "Āyah of the Day", hadith: "Ḥadīth of the Day" },
@@ -13,40 +12,93 @@ document.addEventListener("DOMContentLoaded", async () => {
     ar: { ayah: "آية اليوم", hadith: "حديث اليوم" }
   };
 
-  const pickRandom = (arr) => arr[Math.floor(Math.random() * arr.length)];
+  // UTC calendar day number (0000Z - 2359Z window)
+  const getUtcDayNumber = () => {
+    const now = new Date();
+    const utcMidnightMs = Date.UTC(
+      now.getUTCFullYear(),
+      now.getUTCMonth(),
+      now.getUTCDate()
+    );
+    return Math.floor(utcMidnightMs / 86400000);
+  };
 
-  // Picks up to `count` unique items at random
-  const pickUniqueRandom = (arr, count) => {
+  // Deterministic PRNG (Mulberry32) so everyone gets the same picks for the UTC day
+  const createSeededRng = (seed) => {
+    let state = seed >>> 0;
+    return () => {
+      state = (state + 0x6d2b79f5) >>> 0;
+      let t = Math.imul(state ^ (state >>> 15), 1 | state);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  };
+
+  // Picks up to `count` unique items deterministically for `seed`
+  const pickUniqueSeeded = (arr, count, seed) => {
+    const rng = createSeededRng(seed);
     const copy = [...arr];
     for (let i = copy.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(rng() * (i + 1));
       [copy[i], copy[j]] = [copy[j], copy[i]];
     }
     return copy.slice(0, Math.min(count, copy.length));
   };
 
-  const renderScholarCard = (scholarObj) => {
+  const getLang = () => {
+    const htmlLang = (document.documentElement.lang || "en").toLowerCase();
+    if (htmlLang.startsWith("ar")) return "ar";
+    if (htmlLang.startsWith("id")) return "id";
+    return "en";
+  };
+
+  let data = null;
+  try {
+    const res = await fetch("/data/quotes.json");
+    if (!res.ok) return;
+    data = await res.json();
+  } catch (err) {
+    console.warn("Could not load quotes.json; keeping fallback HTML:", err);
+    return;
+  }
+
+  const daySeed = getUtcDayNumber();
+
+  // Select once per UTC day across all languages
+  const selectedAyahObj =
+    Array.isArray(data.ayat) && data.ayat.length
+      ? pickUniqueSeeded(data.ayat, 1, daySeed * 3 + 1)[0]
+      : null;
+
+  const selectedHadithObj =
+    Array.isArray(data.hadith) && data.hadith.length
+      ? pickUniqueSeeded(data.hadith, 1, daySeed * 3 + 2)[0]
+      : null;
+
+  const selectedScholarObjs =
+    Array.isArray(data.scholars) && data.scholars.length
+      ? pickUniqueSeeded(data.scholars, 3, daySeed * 3 + 3)
+      : [];
+
+  const renderScholarCard = (scholarObj, lang) => {
     const s = scholarObj[lang] || scholarObj.en;
+    const refText = s.ref || s.source || "";
     return `
       <div class="card">
         <h2>${s.heading}</h2>
         <strong>${s.speaker} <small><em>${s.meta}</em> ${s.verb}</strong></small><hr>
         <strong>"${s.text}"</strong><br>
-        <small>${s.ref}</small>
+        <small>${refText}</small>
       </div>
     `;
   };
 
-  try {
-    const res = await fetch("/data/quotes.json");
-    if (!res.ok) return;
-    const data = await res.json();
+  const renderForCurrentLanguage = () => {
+    const lang = getLang();
 
-    if (votdEl && Array.isArray(data.ayat) && data.ayat.length && Array.isArray(data.hadith) && data.hadith.length) {
-      const ayahObj = pickRandom(data.ayat);
-      const hadithObj = pickRandom(data.hadith);
-      const ayah = ayahObj[lang] || ayahObj.en;
-      const hadith = hadithObj[lang] || hadithObj.en;
+    if (votdEl && selectedAyahObj && selectedHadithObj) {
+      const ayah = selectedAyahObj[lang] || selectedAyahObj.en;
+      const hadith = selectedHadithObj[lang] || selectedHadithObj.en;
 
       votdEl.innerHTML = `
         <h1>${labels[lang].ayah}</h1>
@@ -59,11 +111,21 @@ document.addEventListener("DOMContentLoaded", async () => {
       `;
     }
 
-    if (scholarsEl && Array.isArray(data.scholars) && data.scholars.length) {
-      const selected = pickUniqueRandom(data.scholars, 3);
-      scholarsEl.innerHTML = selected.map(renderScholarCard).join("");
+    if (scholarsEl && selectedScholarObjs.length) {
+      scholarsEl.innerHTML = selectedScholarObjs
+        .map((scholarObj) => renderScholarCard(scholarObj, lang))
+        .join("");
     }
-  } catch (err) {
-    console.warn("Could not load quotes.json; keeping fallback HTML:", err);
-  }
+  };
+
+  renderForCurrentLanguage();
+
+  // Re-render in the new language without re-rolling if <html lang="..."> changes
+  const langObserver = new MutationObserver(() => {
+    renderForCurrentLanguage();
+  });
+  langObserver.observe(document.documentElement, {
+    attributes: true,
+    attributeFilter: ["lang"]
+  });
 });

@@ -268,7 +268,7 @@ main h1,
 main h2,
 main .f1,
 main .f2 {
-  margin-top: 0 !important;
+  margin-top: 0;
   padding-top: 0 !important;
   line-height: normal !important;
 }
@@ -1221,10 +1221,15 @@ article a.ba:hover {
   justify-content: flex-start !important;
 }
 
+.home-hero h1, [dir="rtl"] .home-hero h1 {
+  margin-top: 0 !important;
+}
+
 /* Mobile Homepage Adjustments */
 @media (max-width: 600px) {
   h1, [dir="rtl"] h1 {
     text-align: center !important;
+    margin-top: 10px !important;
   }
   .home-hero {
     padding: 24px 18px !important;

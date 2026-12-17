@@ -7,14 +7,422 @@
         "source": "Fāṭir 35: 28"
       },
       "id": {
-        "intro": "Allah Ta'ala berfirman:",
-        "text": "Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah ulama.",
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Sesungguhnya yang takut kepada Allah di antara hamba-hamba-Nya hanyalah para ulama.",
         "source": "Fāṭir 35: 28"
       },
       "ar": {
         "intro": "قال الله تعالى:",
         "text": "إِنَّمَا يَخْشَى اللَّهَ مِنْ عِبَادِهِ الْعُلَمَاءُ",
         "source": "فاطر: ٢٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And say, 'My Lord, increase me in knowledge.'",
+        "source": "Ṭā Hā 20: 114"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan katakanlah, 'Wahai Rabbku, tambahkanlah kepadaku ilmu.'",
+        "source": "Ṭā Hā 20: 114"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَقُلْ رَبِّ زَدْنِي عِلْمًا",
+        "source": "طه: ١١٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Therefore remember Me, I will remember you. And be grateful to Me and do not deny Me.",
+        "source": "Al-Baqarah 2: 152"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Maka ingatlah kamu kepada-Ku, niscaya Aku ingat (pula) kepadamu, dan bersyukurlah kepada-Ku, dan janganlah kamu mengingkari (nikmat)-Ku.",
+        "source": "Al-Baqarah 2: 152"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "فَاذْكُرُونِي أَذْكُرُكُمْ وَاشْكُرُوا لِي لَا تَكْفُرُونِ",
+        "source": "البقرة: ١٥٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And I (Allāh) did not create the jinn and mankind except to worship Me.",
+        "source": "Adh-Dhāriyāt 51: 56"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan Aku (Allah) tidak menciptakan jin dan manusia melainkan supaya mereka beribadah kepada-Ku.",
+        "source": "Adh-Dhāriyāt 51: 56"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَا خَلَقْتُ الْجِنَّ وَالنَّاسَ إِلَّا لِيَعْبُدُونِ",
+        "source": "الذاريات: ٥٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Say, 'O My Servants who have transgressed against themselves [by sinning], do not despair of the mercy of Allāh. Indeed, Allāh forgives all sins. Indeed, it is He who is the Forgiving, the Merciful.'",
+        "source": "Az-Zumar 39: 53"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Katakanlah, 'Wahai hamba-hamba-Ku yang melampaui batas terhadap diri mereka sendiri [dengan berbuat dosa], janganlah kamu putus asa dari rahmat Allah. Sesungguhnya Allah mengampuni semua dosa. Sesungguhnya Dia-lah yang Maha Pengampun, Maha Penyayang.'",
+        "source": "Az-Zumar 39: 53"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "قُلْ يَا عِبَادِيَ الَّذِينَ أَسْرَفُوا عَلَى أَنْفُسِهِمْ لَا تَقْنَطُوا مِنْ رَحْمَةِ اللَّهِ إِنَّ اللَّهَ يَغْفِرُ الذُّنُوبَ جَمِيعًا إِنَّهُ هُوَ الْغَفُورُ الرَّحِيمُ",
+        "source": "الزمر: ٥٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Verily, the Prayer prevents from Al-Fahshā’ (i.e. great sins of every kind) and Al-Munkar (every kind of evil wicked deed).",
+        "source": "Al-‘Ankabūt 29: 45"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Sesungguhnya shalat itu mencegah dari perbuatan keji dan mungkar.",
+        "source": "Al-‘Ankabūt 29: 45"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "إِنَّ الصَّلَاةَ تَنْهَى عَنِ الفَحْشَاءِ وَالْمُنكَرِ",
+        "source": "العنكبوت: ٤٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And We have not sent you, [O Muhammad ﷺ], except as a mercy to all that exists.",
+        "source": "Al-Anbiyā’ 21: 107"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan Kami tidak mengutusmu, [Wahai Muhammad ﷺ], melainkan sebagai rahmat bagi seluruh alam.",
+        "source": "Al-Anbiyā’ 21: 107"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَا أَرْسَلْنَـٰكَ إِلَّا رَحْمَةً لِّلْعَـٰلَمِينَ",
+        "source": "الأنبياء: ١٠٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Verily, in the remembrance of Allāh do hearts find rest.",
+        "source": "Ar-Ra‘d 13: 28"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Sesungguhnya dalam mengingat Allah itu hati menjadi tenteram.",
+        "source": "Ar-Ra‘d 13: 28"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "أَلَا بِذِكْرِ اللَّهِ تَطْمَئِنُّ الْقُلُوبُ",
+        "source": "الرعد: ٢٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Indeed in the Messenger of Allāh (ﷺ) you have a good example to follow.",
+        "source": "Al-Aḥzāb 33: 21"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Sesungguhnya pada diri Rasulullah (ﷺ) telah ada suri teladan yang baik bagimu.",
+        "source": "Al-Aḥzāb 33: 21"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "لَقَدْ كَانَ لَكُمْ فِي رَسُولِ اللَّهِ أُسْوَةٌ حَسَنَةٌ",
+        "source": "الأحزاب: ٢١"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "But whosoever fears Allāh - He will make for him a way out.",
+        "source": "Aṭ-Ṭalāq 65: 2"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Namun barang siapa yang bertakwa kepada Allah - Dia akan memudahkan baginya jalan keluar.",
+        "source": "Aṭ-Ṭalāq 65: 2"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مَخْرَجًا",
+        "source": "الطلاق: ٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And whoever fears Allāh - He will make for him of his matter ease.",
+        "source": "Aṭ-Ṭalāq 65: 4"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan barang siapa yang bertakwa kepada Allah - Dia akan memudahkan baginya urusannya.",
+        "source": "Aṭ-Ṭalāq 65: 4"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ يَتَّقِ اللَّهَ يَجْعَلْ لَهُ مِنْ أَمْرِهِ يُسْرًا",
+        "source": "الطلاق: ٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And whoever fears Allāh - He will expiate his sins and grant him a great reward.",
+        "source": "Aṭ-Ṭalāq 65: 5"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan barang siapa yang bertakwa kepada Allah - Dia akan mengampuni dosa-dosanya dan memberinya pahala yang besar.",
+        "source": "Aṭ-Ṭalāq 65: 5"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ يَتَّقِ اللَّهَ يَغْفِرْ لَهُ ذُنُوبَهُ وَيُمِدْهُ مِنْ لَدُنْهُ عِزًّا",
+        "source": "الطلاق: ٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And whosoever turns away from My remembrance - indeed, he will have a depressed life, and We will gather him on the Day of Resurrection blind.",
+        "source": "Ṭā Hā 20: 124"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan barang siapa yang berpaling dari zikir-Ku - sesungguhnya dia akan memiliki kehidupan yang suram, dan Kami akan mengumpulkannya pada Hari Kebangkitan dengan penglihatan yang tertutup.",
+        "source": "Ṭā Hā 20: 124"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ أَعْرَضَ عَنْ ذِكْرِي فَإِنَّ لَهُ مَعِيشَةً ضَنْكًا وَنَحْشُرُهُ يَوْمَ الْقِيَامَةِ أَعْمَى",
+        "source": "طه: ١٢٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And whoever does righteous deeds, whether male or female, while being a believer - those will enter Paradise and will not be wronged, [even as much as] the speck on a date seed.",
+        "source": "An-Nisā’ 4: 124"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan barang siapa yang mengerjakan amal saleh, laki-laki maupun perempuan, sambil menjadi orang yang beriman - mereka akan memasuki surga dan tidak akan dirugikan, [bahkan sekecil] butiran pada biji kurma.",
+        "source": "An-Nisā’ 4: 124"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ يَعْمَلْ مِنَ الصَّالِحَاتِ مِن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَأُو۟لَـٰٓئِكَ يَدْخُلُونَ ٱلْجَنَّةَ وَلَا يُظْلَمُونَ نَقِيرًا",
+        "source": "النساء: ١٢٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "So woe unto the performers of prayer, Those who delay their prayer.",
+        "source": "Al-Mā‘ūn 107: 4-5"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Maka celaka orang-orang yang melakukan shalat, yaitu mereka yang menunda shalat.",
+        "source": "Al-Mā‘ūn 107: 4-5"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "فَوَيْلٌ لِلْمُصَلِّينَ ۝ الَّذِينَ هُمْ عَنْ صَلَاتِهِمْ سَاهُونَ",
+        "source": "الماعون: ٤-٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And establish prayer and give the zakah and obey the Messenger - that you may receive mercy.",
+        "source": "An-Nūr 24: 56"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan dirikan shalat dan berikan zakat dan taatlah kepada Rasul - agar kamu mendapat rahmat.",
+        "source": "An-Nūr 24: 56"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَأَقِيمُوا الصَّلَاةَ وَآتُوا الزَّكَاةَ وَأَطِيعُوا الرَّسُولَ لَعَلَّكُمْ تُرْحَمُونَ",
+        "source": "النور: ٥٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And your Lord says, 'Call upon Me; I will respond to you.'",
+        "source": "Ghāfir 40: 60"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan Tuhanmu berfirman, 'Berdoalah kepada-Ku; Aku akan menjawabmu.'",
+        "source": "Ghāfir 40: 60"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَقَالَ رَبُّكُمُ ادْعُونِي أَسْتَجِبْ لَكُمْ",
+        "source": "غافر: ٦٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And the life of this world is merely a deceiving enjoyment.",
+        "source": "Al-Ḥadīd 57: 20"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan kehidupan dunia ini hanyalah kesenangan yang menipu.",
+        "source": "Al-Ḥadīd 57: 20"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَا الْحَيَاةُ الدُّنْيَا إِلَّا مَتَاعُ الْغُرُورِ",
+        "source": "الحديد: ٢٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "If you are grateful I will surely increase you [in favor].",
+        "source": "Ibrāhīm 14: 7"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Jika kalian bersyukur, Aku pasti akan menambah [nikmat] kepadamu.",
+        "source": "Ibrāhīm 14: 7"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "إِنْ كُنْتُمْ شَاكِرِينَ لَأَزِيدَنَّكُمْ",
+        "source": "إبراهيم: ٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And whoever relies upon Allāh - then He is sufficient for him.",
+        "source": "Aṭ-Ṭalāq 65: 3"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan barang siapa yang bertawakal kepada Allah - maka Dia cukup baginya.",
+        "source": "Aṭ-Ṭalāq 65: 3"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ يَتَوَكَّلْ عَلَى اللَّهِ فَهُوَ حَسْبُهُ",
+        "source": "الطلاق: ٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Verily, the most honorable of you with Allāh is that (believer) who has the most Taqwā (piety).",
+        "source": "Al-Hujurāt 49: 13"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Sesungguhnya yang paling mulia di antara kalian di sisi Allah adalah orang yang paling bertakwa (taat).",
+        "source": "Al-Hujurāt 49: 13"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "إِنَّ أَكْرَمَكُمْ عِندَ اللَّهِ أَتْقَاكُمْ",
+        "source": "الحجرات: ١٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "All souls shall taste death, and then only unto Us you shall be returned.",
+        "source": "Al-‘Ankabūt 29: 57"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Setiap jiwa pasti akan merasakan mati, dan kemudian hanya kepada Kami kalian akan dikembalikan.",
+        "source": "Al-‘Ankabūt 29: 57"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "كُلُّ نَفْسٍ ذَائِقَةُ الْمَوْتِ ثُمَّ إِلَيْنَا تُرْجَعُونَ",
+        "source": "العنكبوت: ٥٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "And whosoever obeys Allāh and His Messenger and fears Allāh and is conscious of Him - it is those who are the successful.",
+        "source": "An-Nūr 24: 52"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan barang siapa yang menaati Allah dan Rasul-Nya serta takut kepada Allah dan bertakwa kepada-Nya - itulah orang-orang yang beruntung.",
+        "source": "An-Nūr 24: 52"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَمَنْ يُطِعِ اللَّهَ وَرَسُولَهُ وَيَخْشَ اللَّهَ وَيَتَّقْهِ فَأُو۟لَـٰٓئِكَ هُمُ ٱلْمُفْلِحُونَ",
+        "source": "النور: ٥٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "For indeed, with hardship [will be] ease. Indeed, with hardship [will be] ease.",
+        "source": "Ash-Sharḥ 94: 5-6"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Maka sesungguhnya bersama kesulitan ada kemudahan. Sesungguhnya bersama kesulitan ada kemudahan.",
+        "source": "Ash-Sharḥ 94: 5-6"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "فَإِنَّ مَعَ الْعُسْرِ يُسْرًا ۝ إِنَّ مَعَ الْعُسْرِ يُسْرًا",
+        "source": "الشرح: ٥-٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "Whoever does good, whether male or female, and is a believer, We will surely bless them with a good life, and We will certainly reward them according to the best of their deeds.",
+        "source": "An-Naḥl 16: 97"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Siapa pun yang mengerjakan kebajikan, baik laki-laki maupun perempuan, dalam keadaan beriman, maka sungguh akan Kami anugerahkan kepadanya kehidupan yang baik, dan benar-benar akan Kami berikan balasan kepada mereka sesuai dengan amal perbuatan mereka yang terbaik.",
+        "source": "An-Naḥl 16: 97"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "مَنْ عَمِلَ صَالِحًا مِّن ذَكَرٍ أَوْ أُنثَىٰ وَهُوَ مُؤْمِنٌ فَلَنُحْيِيَنَّهُ حَيَاةً طَيِّبَةً ۖ وَلَنَجْزِيَنَّهُمْ أَجْرَهُم بِأَحْسَنِ مَا كَانُوا يَعْمَلُونَ",
+        "source": "النحل: ٩٧"
       }
     }
   ],
@@ -35,138 +443,2741 @@
         "text": "مَنْ سَلَكَ طَرِيقًا يَلْتَمِسُ فِيهِ عِلْمًا سَهَّلَ اللَّهُ لَهُ بِهِ طَرِيقًا إِلَى الْجَنَّةِ",
         "source": "رواه مسلم، ٢٦٩٩"
       }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The best of you are those who learn the Qur’ān and teach it.",
+        "source": "Al-Bukhārī, 5027"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Sebaik-baik kalian adalah orang yang belajar Al-Qur’an dan mengajarkannya.",
+        "source": "HR. Al-Bukhārī, no. 5027"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ",
+        "source": "رواه البخاري، ٥٠٢٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Seeking knowledge is obligatory upon every Muslim.",
+        "source": "Ibn Mājah, 224"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Menuntut ilmu itu wajib bagi setiap Muslim.",
+        "source": "HR. Ibn Mājah, no. 224"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "طَلَبُ الْعِلْمِ فَرِيضَةٌ عَلَى كُلِّ مُسْلِمٍ",
+        "source": "رواه ابن ماجه، ٢٢٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever Allah wants good for, He gives him understanding of the religion.",
+        "source": "Al-Bukhārī, 71"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa yang Allah kehendaki kebaikan, maka Dia memberinya pemahaman tentang agama.",
+        "source": "HR. Al-Bukhārī, no. 71"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "من يُرِدِ اللَّهُ بِهِ خيرًا، يُفَقِّهْهُ فِيْ الدِّيْن",
+        "source": "رواه البخاري، ٧١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The superiority of the scholar over the devout is like that of the full moon over the rest of the stars.",
+        "source": "Abū Dāwūd, 3641"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Keunggulan orang yang berilmu di atas orang yang taat adalah seperti bulan purnama dibandingkan bintang-bintang lainnya.",
+        "source": "HR. Abū Dāwūd, no. 3641"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَإِنَّ فَضْلَ الْعَالِمِ عَلَى الْعَابِدِ كَفَضْلِ الْقَمَرِ لَيْلَةَ الْبَدْرِ عَلَى سَائِرِ الْكَوَاكِبِ",
+        "source": "رواه أبو داود، ٣٦٤١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The scholars are the inheritors of the Prophets, and the Prophets do not leave behind dinars or dirhams, but rather they leave behind knowledge. Whoever takes it has taken a great share.",
+        "source": "Abū Dāwūd, 3641"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Para ulama adalah pewaris para Nabi, dan para Nabi tidak mewariskan dinar atau dirham, tetapi mereka mewariskan ilmu. Barang siapa yang mengambilnya, maka ia telah mengambil bagian yang besar.",
+        "source": "HR. Abū Dāwūd, no. 3641"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَإِنَّ الْعُلَمَاءَ وَرَثَةُ الأَنْبِيَاءِ وَإِنَّ الأَنْبِيَاءَ لَمْ يُوَرِّثُوا دِينَارًا وَلاَ دِرْهَمًا وَرَّثُوا الْعِلْمَ فَمَنْ أَخَذَهُ أَخَذَ بِحَظٍّ وَافِرٍ",
+        "source": "رواه أبو داود، ٣٦٤١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "And indeed, the angels lower their wings for the seeker of knowledge out of pleasure for what he does.",
+        "source": "Abū Dāwūd, 3641"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Dan sesungguhnya para malaikat menurunkan sayapnya untuk orang yang menuntut ilmu karena senang dengan apa yang ia lakukan.",
+        "source": "HR. Abū Dāwūd, no. 3641"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَإِنَّ الْمَلاَئِكَةَ لَتَضَعُ أَجْنِحَتَهَا رِضًا لِطَالِبِ الْعِلْمِ",
+        "source": "رواه أبو داود، ٣٦٤١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "And indeed, the scholar is asked for mercy by all that is in the heavens and the earth, even the fish in the sea.",
+        "source": "Abū Dāwūd, 3641"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Dan sesungguhnya orang yang berilmu dimintai ampunan oleh semua yang ada di langit dan bumi, bahkan ikan-ikan di laut.",
+        "source": "HR. Abū Dāwūd, no. 3641"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَإِنَّ الْعَالِمَ لَيَسْتَغْفِرُ لَهُ مَنْ فِي السَّمَوَاتِ وَمَنْ فِي الأَرْضِ وَالْحِيتَانُ فِي جَوْفِ الْمَاءِ",
+        "source": "رواه أبو داود، ٣٦٤١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "And no group of people gather in one of the houses of Allāh, reciting the Book of Allāh and studying it together, except that tranquility descends upon them, mercy covers them, the angels surround them, and Allāh mentions them to those who are with Him.",
+        "source": "Muslim, 2699"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Dan tidak ada sekelompok orang yang berkumpul di salah satu rumah Allah, membaca Kitab Allah dan mempelajarinya bersama-sama, kecuali ketenangan turun atas mereka, rahmat menutupi mereka, para malaikat mengelilingi mereka, dan Allah menyebut mereka kepada orang-orang yang bersamanya.",
+        "source": "HR. Muslim, no. 2699"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَمَا اجْتَمَعَ قَوْمٌ فِي بَيْتٍ مِنْ بُيُوتِ اللَّهِ يَتْلُونَ كِتَابَ اللَّهِ وَيَتَدَارَسُونَهُ بَيْنَهُمْ إِلاَّ نَزَلَتْ عَلَيْهِمُ السَّكِينَةُ وَغَشِيَتْهُمُ الرَّحْمَةُ وَحَفَّتْهُمُ الْمَلاَئِكَةُ وَذَكَرَهُمُ اللَّهُ فِيمَنْ عِنْدَهُ",
+        "source": "رواه مسلم، ٢٦٩٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Allāh the Almighty says: 'I am with the thought of My servant as he thinks about Me, and I am with him as he remembers Me. (In another narration: as he calls Me).'",
+        "source": "Muslim, 2675"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Allah yang Maha Perkasa berfirman: 'Aku sesuai dengan prasangka hamba-Ku kepada-Ku, dan Aku bersamanya ketika dia mengingat-Ku. (Dalam riwayat lain: ketika dia berdoa kepada-Ku).'",
+        "source": "HR. Muslim, no. 2675"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "يَقُولُ اللَّهُ عَزَّ وَجَلَّ: 'أَنَا عِنْدَ ظَنِّ عَبْدِي بِي وَأَنَا مَعَهُ حِينَ يَذْكُرُنِي' و(في رواية أخرى: إِذَا دَعَانٍيْ)",
+        "source": "رواه مسلم، ٢٦٧٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "He who loves to meet Allah, Allah also loves to meet him, and he who dislikes to meet Allah, Allah also abhors to meet him.",
+        "source": "Muslim, 2683"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Orang yang menyukai bertemu Allah, Allah juga menyukai bertemu dia, dan orang yang tidak menyukai bertemu Allah, Allah juga membenci bertemu dia.",
+        "source": "HR. Muslim, no. 2683"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ أَحَبَّ لِقَاءَ اللَّهِ أَحَبَّ اللَّهُ لِقَاءَهُ وَمَنْ كَرِهَ لِقَاءَ اللَّهِ كَرِهَ اللَّهُ لِقَاءَهُ",
+        "source": "رواه مسلم، ٢٦٨٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Actions are judged by intentions, and every person will get what they intended.",
+        "source": "Al-Bukhārī, 1"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Segala amal tergantung pada niatnya, dan setiap orang akan mendapatkan apa yang ia niatkan.",
+        "source": "HR. Al-Bukhārī, no. 1"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "إنما الأعمال بالنيات، وإنما لكل امرئ ما نوى",
+        "source": "رواه البخاري، ١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Indeed, in the body there is a morsel of flesh, which, if it be good, all the body is good, and which, if it is broken, all of [the body] is broken. Know, it is the heart.",
+        "source": "Al-Bukhārī, 52"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Sesungguhnya di dalam tubuh ada segumpal daging, yang jika baik, seluruh tubuh baik, dan yang jika buruk, seluruh tubuh buruk. Ketahuilah, ia adalah hati.",
+        "source": "HR. Al-Bukhārī, no. 52"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "أَلَا وَإِنَّ فِي الْجَسَدِ مُضْغَةً إذَا صَلَحَتْ صَلَحَ الْجَسَدُ كُلُّهُ، وَإذَا فَسَدَتْ فَسَدَ الْجَسَدُ كُلُّهُ، أَلَا وَهِيَ الْقَلْبُ",
+        "source": "رواه البخاري، ٥٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "He who innovates something in this matter of ours (i.e., Islam) that is not of it will have it rejected (by Allah).",
+        "source": "Al-Bukhārī, 2697"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa yang mengada-adakan sesuatu dalam urusan kami (yaitu Islam) yang bukan darinya, maka hal itu akan ditolak (oleh Allah).",
+        "source": "HR. Al-Bukhārī, no. 2697"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ أَحْدَثَ فِي أَمْرِنَا هَذَا مَا لَيْسَ مِنْهُ فَهُوَ رَدٌّ",
+        "source": "رواه البخاري، ٢٦٩٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Verily, the religion is sincere advice.",
+        "source": "Muslim, 55"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Sesungguhnya agama adalah nasihat yang tulus.",
+        "source": "HR. Muslim, no. 55"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "الدِّينَ النَّصِيحَةُ",
+        "source": "رواه مسلم، ٥٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "What I have forbidden for you, avoid. What I have ordered you [to do], do as much of it as you can.",
+        "source": "Al-Bukhārī, 7288"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Apa yang telah aku haramkan untukmu, jauhilah. Apa yang telah aku perintahkan kepadamu [untuk dilakukan], lakukanlah sebanyak yang kamu mampu.",
+        "source": "HR. Al-Bukhārī, no. 7288"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَا نَهَيْتُكُمْ عَنْهُ فَاجْتَنِبُوهُ، وَمَا أَمَرْتُكُمْ بِهِ فَأْتُوا مِنْهُ مَا اسْتَطَعْتُمْ",
+        "source": "رواه البخاري، ٧٢٨٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Allah the Almighty is Good and accepts only that which is good.",
+        "source": "Muslim, 1015"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Allah itu Baik dan hanya menerima yang baik.",
+        "source": "HR. Muslim, no. 1015"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "إنَّ اللَّهَ طَيِّبٌ لَا يَقْبَلُ إلَّا طَيِّبًا",
+        "source": "رواه مسلم، ١٠١٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Part of the perfection of one’s Islam is his leaving that which does not concern him.",
+        "source": "Tirmidhī, 2317"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Sebagian dari kesempurnaan Islam seseorang adalah meninggalkan hal-hal yang tidak ada hubungannya dengan dirinya.",
+        "source": "HR. Tirmidhī, no. 2317"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مِنْ حُسْنِ إسْلَامِ الْمَرْءِ تَرْكُهُ مَا لَا يَعْنِيهِ",
+        "source": "رواه الترمذي، ٢٣١٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "None of you [truly] believes until he loves for his brother that which he loves for himself.",
+        "source": "Al-Bukhārī, 13"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Tidaklah salah satu dari kalian [benar-benar] beriman sampai ia mencintai untuk saudaranya apa yang ia cintai untuk diri sendirinya.",
+        "source": "HR. Al-Bukhārī, no. 13"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "لَا يُؤْمِنُ أَحَدُكُمْ حَتَّى يُحِبَّ لِأَخِيهِ مَا يُحِبُّ لِنَفْسِهِ",
+        "source": "رواه البخاري، ١٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whosoever believes in Allāh and the Last Day, then let he speak good or stay silent.",
+        "source": "Al-Bukhārī, 6018"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barangsiapa yang beriman kepada Allah dan Hari Akhir, maka hendaknya ia berkata baik atau tetap diam.",
+        "source": "HR. Al-Bukhārī, no. 6018"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيَقُلْ خَيْرًا أَوْ لِيَصْمُتْ",
+        "source": "رواه البخاري، ٦٠١٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever believes in Allāh and the Last Day, let him honor his neighbor.",
+        "source": "Al-Bukhārī, 6018"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa yang beriman kepada Allah dan Hari Akhir, maka hendaklah ia memuliakan tetangganya.",
+        "source": "HR. Al-Bukhārī, no. 6018"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ جَارَهُ",
+        "source": "رواه البخاري، ٦٠١٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever believes in Allāh and the Last Day, let him honor his guest.",
+        "source": "Al-Bukhārī, 6018"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa yang beriman kepada Allah dan Hari Akhir, maka hendaklah ia memuliakan tamunya.",
+        "source": "HR. Al-Bukhārī, no. 6018"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ كَانَ يُؤْمِنُ بِاَللَّهِ وَالْيَوْمِ الْآخِرِ فَلْيُكْرِمْ ضَيْفَهُ",
+        "source": "رواه البخاري، ٦٠١٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Have taqwā (mindfulness) of Allāh wherever you are, follow up a bad deed with a good deed and it will wipe it out, and treat people with good character.",
+        "source": "Tirmidhī, 1987"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Bertakwalah kepada Allah di mana saja kamu berada, ikutilah keburukan dengan kebaikan niscaya kebaikan itu akan menghapusnya, dan pergaulilah manusia dengan akhlak yang baik.",
+        "source": "HR. Tirmidhī, no. 1987"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "اتَّقِ اللَّهَ حَيْثُمَا كُنْت، وَأَتْبِعْ السَّيِّئَةَ الْحَسَنَةَ تَمْحُهَا، وَخَالِقْ النَّاسَ بِخُلُقٍ حَسَنٍ",
+        "source": "رواه الترمذي، ١٩٨٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Be mindful of Allāh and He will protect you. Be mindful of Allāh and you will find Him before you.",
+        "source": "Tirmidhī, 2516"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Jagalah Allah niscaya Dia akan menjagamu. Jagalah Allah niscaya kamu akan mendapati-Nya di hadapanmu.",
+        "source": "HR. Tirmidhī, no. 2516"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "احْفَظْ اللَّهَ يَحْفَظْك، احْفَظْ اللَّهَ تَجِدْهُ تُجَاهَك",
+        "source": "رواه الترمذي، ٢٥١٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Know Allāh in times of ease and He will know you in times of hardship.",
+        "source": "Aḥmad, 2803"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Kenalilah Allah pada waktu lapang, niscaya Dia akan mengenalimu pada waktu sempit.",
+        "source": "HR. Aḥmad, no. 2803"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "تَعَرَّفْ إلَى اللَّهِ فِي الرَّخَاءِ يَعْرِفُك فِي الشِّدَّةِ",
+        "source": "رواه أحمد، ٢٨٠٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Know that victory comes with patience, relief comes with distress, and with hardship comes ease.",
+        "source": "Aḥmad, 2803"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Ketahuilah bahwa kemenangan itu bersama kesabaran, jalan keluar itu bersama kesulitan, dan bersama kesulitan ada kemudahan.",
+        "source": "HR. Aḥmad, no. 2803"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَاعْلَمْ أَنَّ النَّصْرَ مَعَ الصَّبْرِ، وَأَنْ الْفَرَجَ مَعَ الْكَرْبِ، وَأَنَّ مَعَ الْعُسْرِ يُسْرًا",
+        "source": "رواه أحمد، ٢٨٠٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Purity is half of faith.",
+        "source": "Muslim, 223"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Bersuci itu adalah sebagian dari iman.",
+        "source": "HR. Muslim, no. 223"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "الطَّهُورُ شَطْرُ الْإِيمَانِ",
+        "source": "رواه مسلم، ٢٢٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Prayer is light, charity is proof, patience is illumination, and the Qur’ān is an argument for you or against you.",
+        "source": "Muslim, 223"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Shalat adalah cahaya, sedekah adalah bukti, kesabaran adalah sinar, dan Al-Qur’an adalah hujah yang membelamu atau memberatkanmu.",
+        "source": "HR. Muslim, no. 223"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَالصَّلَاةُ نُورٌ، وَالصَّدَقَةُ بُرْهَانٌ، وَالصَّبْرُ ضِيَاءٌ، وَالْقُرْآنُ حُجَّةٌ لَك أَوْ عَلَيْك",
+        "source": "رواه مسلم، ٢٢٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "I advise you to have taqwā of Allāh, and to listen and obey even if a slave is appointed in authority over you.",
+        "source": "Abū Dāwūd, 4607"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Aku mewasiatkan kepada kalian untuk bertakwa kepada Allah, serta mendengar dan taat meskipun yang memimpin kalian adalah seorang budak.",
+        "source": "HR. Abū Dāwūd, no. 4607"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "أُوصِيكُمْ بِتَقْوَى اللَّهِ، وَالسَّمْعِ وَالطَّاعَةِ وَإِنْ تَأَمَّرَ عَلَيْكُمْ عَبْدٌ",
+        "source": "رواه أبو داود، ٤٦٠٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Hold fast to my Sunnah and the Sunnah of the Rightly Guided Caliphs; cling to it with your molar teeth.",
+        "source": "Abū Dāwūd, 4607"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Berpegang teguhlah kalian pada sunnahku dan sunnah Khulafaur Rasyidin yang mendapat petunjuk; gigitlah ia dengan geraham kalian.",
+        "source": "HR. Abū Dāwūd, no. 4607"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "فَعَلَيْكُمْ بِسُنَّتِي وَسُنَّةِ الْخُلَفَاءِ الرَّاشِدِينَ الْمَهْدِيينَ، عَضُّوا عَلَيْهَا بِالنَّوَاجِذِ",
+        "source": "رواه أبو داود، ٤٦٠٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The head of the matter is Islam, its pillar is the prayer, and the peak of its hump is jihād.",
+        "source": "Tirmidhī, 2616"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Pokok perkara adalah Islam, tiangnya adalah shalat, dan puncak punuknya adalah jihad.",
+        "source": "HR. Tirmidhī, no. 2616"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "رَأْسُ الْأَمْرِ الْإِسْلَامُ، وَعَمُودُهُ الصَّلَاةُ، وَذُرْوَةُ سَنَامِهِ الْجِهَادُ",
+        "source": "رواه الترمذي، ٢٦١٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "And what throws people upon their faces—or he said: upon their noses—into the Fire except the harvests of their tongues?!",
+        "source": "Tirmidhī, 2616"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Dan tidak ada yang menjerumuskan manusia ke neraka atas wajah mereka—atau beliau bersabda: atas hidung mereka—selain hasil panen dari lisan mereka?!",
+        "source": "HR. Tirmidhī, no. 2616"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَهَلْ يَكُبُّ النَّاسَ عَلَى وُجُوهِهِمْ -أَوْ قَالَ عَلَى مَنَاخِرِهِمْ- إلَّا حَصَائِدُ أَلْسِنَتِهِمْ؟!",
+        "source": "رواه الترمذي، ٢٦١٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Be detached from the worldly life and Allāh will love you; and be detached from what people possess and people will love you.",
+        "source": "Ibn Mājah, 4102"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Zuhudlah terhadap dunia niscaya Allah akan mencintaimu; dan zuhudlah terhadap apa yang ada di tangan manusia niscaya manusia akan mencintaimu.",
+        "source": "HR. Ibn Mājah, no. 4102"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "ازْهَدْ فِي الدُّنْيَا يُحِبَّك اللهُ، وَازْهَدْ فِيمَا عِنْدَ النَّاسِ يُحِبَّك النَّاسُ",
+        "source": "رواه ابن ماجه، ٤١٠٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever among you sees an evil, let him change it with his hand; if he is unable, then with his tongue; and if he is unable, then with his heart—and that is the weakest of faith.",
+        "source": "Muslim, 49"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa di antara kalian melihat kemungkaran, maka hendaklah ia mengubahnya dengan tangannya; jika tidak mampu, maka dengan lisannya; dan jika tidak mampu, maka dengan hatinya—dan itulah selemah-lemah iman.",
+        "source": "HR. Muslim, no. 49"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ رَأَى مِنْكُمْ مُنْكَرًا فَلْيُغَيِّرْهُ بِيَدِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِلِسَانِهِ، فَإِنْ لَمْ يَسْتَطِعْ فَبِقَلْبِهِ، وَذَلِكَ أَضْعَفُ الْإِيمَانِ",
+        "source": "رواه مسلم، ٤٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Do not envy one another, do not outbid one another artificially, do not hate one another, do not turn away from one another, and do not undercut one another in sale—and be, O servants of Allāh, brothers.",
+        "source": "Muslim, 2564"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Janganlah kalian saling mendengki, saling menawar dengan tipu daya, saling membenci, saling membelakangi, dan janganlah sebagian kalian menjual di atas penjualan sebagian yang lain—dan jadilah kalian, wahai hamba-hamba Allah, bersaudara.",
+        "source": "HR. Muslim, no. 2564"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "لَا تَحَاسَدُوا، وَلَا تَنَاجَشُوا، وَلَا تَبَاغَضُوا، وَلَا تَدَابَرُوا، وَلَا يَبِعْ بَعْضُكُمْ عَلَى بَيْعِ بَعْضٍ، وَكُونُوا عِبَادَ اللَّهِ إخْوَانًا",
+        "source": "رواه مسلم، ٢٥٦٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "A Muslim is the brother of a Muslim: he does not wrong him, does not let him down, does not lie to him, and does not look down upon him.",
+        "source": "Muslim, 2564"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Seorang Muslim adalah saudara bagi Muslim yang lain: ia tidak menzaliminya, tidak menelantarkannya, tidak membohonginya, dan tidak menghinanya.",
+        "source": "HR. Muslim, no. 2564"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "الْمُسْلِمُ أَخُو الْمُسْلِمِ، لَا يَظْلِمُهُ، وَلَا يَخْذُلُهُ، وَلَا يَكْذِبُهُ، وَلَا يَحْقِرُهُ",
+        "source": "رواه مسلم، ٢٥٦٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "It is enough evil for a person to look down upon his Muslim brother.",
+        "source": "Muslim, 2564"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Cukuplah seseorang dianggap berbuat buruk apabila ia merendahkan saudaranya sesama Muslim.",
+        "source": "HR. Muslim, no. 2564"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "بِحَسْبِ امْرِئٍ مِنْ الشَّرِّ أَنْ يَحْقِرَ أَخَاهُ الْمُسْلِمَ",
+        "source": "رواه مسلم، ٢٥٦٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Every Muslim is inviolable to another Muslim: his blood, his wealth, and his honor.",
+        "source": "Muslim, 2564"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Setiap Muslim atas Muslim yang lain adalah haram: darahnya, hartanya, dan kehormatannya.",
+        "source": "HR. Muslim, no. 2564"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "كُلُّ الْمُسْلِمِ عَلَى الْمُسْلِمِ حَرَامٌ: دَمُهُ وَمَالُهُ وَعِرْضُهُ",
+        "source": "رواه مسلم، ٢٥٦٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever relieves a believer of a distress from the distresses of this world, Allāh will relieve him of a distress from the distresses of the Day of Resurrection.",
+        "source": "Muslim, 2699"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa melapangkan satu kesusahan seorang mukmin dari kesusahan-kesusahan dunia, maka Allah akan melapangkan darinya satu kesusahan pada Hari Kiamat.",
+        "source": "HR. Muslim, no. 2699"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ نَفَّسَ عَنْ مُؤْمِنٍ كُرْبَةً مِنْ كُرَبِ الدُّنْيَا نَفَّسَ اللَّهُ عَنْهُ كُرْبَةً مِنْ كُرَبِ يَوْمِ الْقِيَامَةِ",
+        "source": "رواه مسلم، ٢٦٩٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever eases [the burden of] one in difficulty, Allāh will ease for him in this world and the Hereafter.",
+        "source": "Muslim, 2699"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa memudahkan urusan orang yang kesulitan, maka Allah akan memudahkan baginya di dunia dan di akhirat.",
+        "source": "HR. Muslim, no. 2699"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَمَنْ يَسَّرَ عَلَى مُعْسِرٍ، يَسَّرَ اللَّهُ عَلَيْهِ فِي الدُّنْيَا وَالْآخِرَةِ",
+        "source": "رواه مسلم، ٢٦٩٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever conceals [the fault of] a Muslim, Allāh will conceal him in this world and the Hereafter.",
+        "source": "Muslim, 2699"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa menutupi [aib] seorang Muslim, maka Allah akan menutupi [aibnya] di dunia dan di akhirat.",
+        "source": "HR. Muslim, no. 2699"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَمَنْ سَتَرَ مُسْلِما سَتَرَهُ اللهُ فِي الدُّنْيَا وَالْآخِرَةِ",
+        "source": "رواه مسلم، ٢٦٩٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "And Allāh is in the aid of the servant so long as the servant is in the aid of his brother.",
+        "source": "Muslim, 2699"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Dan Allah senantiasa menolong seorang hamba selama hamba tersebut menolong saudaranya.",
+        "source": "HR. Muslim, no. 2699"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَاَللَّهُ فِي عَوْنِ الْعَبْدِ مَا كَانَ الْعَبْدُ فِي عَوْنِ أَخِيهِ",
+        "source": "رواه مسلم، ٢٦٩٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "My servant does not draw near to Me with anything more beloved to Me than what I have made obligatory upon him.",
+        "source": "Al-Bukhārī, 6502"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Tidaklah hamba-Ku mendekatkan diri kepada-Ku dengan sesuatu yang lebih Aku cintai daripada apa yang telah Aku wajibkan atasnya.",
+        "source": "HR. Al-Bukhārī, no. 6502"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَمَا تَقَرَّبَ إلَيَّ عَبْدِي بِشَيْءٍ أَحَبَّ إلَيَّ مِمَّا افْتَرَضْتُهُ عَلَيْهِ",
+        "source": "رواه البخاري، ٦٥٠٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "And My servant continues to draw near to Me with voluntary deeds until I love him; and when I love him, I am his hearing with which he hears, his sight with which he sees, his hand with which he strikes, and his foot with which he walks—and if he asks Me, I will surely give him, and if he seeks refuge in Me, I will surely grant him refuge.",
+        "source": "Al-Bukhārī, 6502"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Dan hamba-Ku terus-menerus mendekatkan diri kepada-Ku dengan amalan-amalan sunnah hingga Aku mencintainya; dan apabila Aku telah mencintainya, Aku menjadi pendengarannya yang ia gunakan untuk mendengar, penglihatannya yang ia gunakan untuk melihat, tangannya yang ia gunakan untuk berbuat, dan kakinya yang ia gunakan untuk berjalan—dan jika ia meminta kepada-Ku, pasti Aku beri, dan jika ia memohon perlindungan kepada-Ku, pasti Aku lindungi.",
+        "source": "HR. Al-Bukhārī, no. 6502"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "وَلَا يَزَالُ عَبْدِي يَتَقَرَّبُ إلَيَّ بِالنَّوَافِلِ حَتَّى أُحِبَّهُ، فَإِذَا أَحْبَبْتُهُ كُنْت سَمْعَهُ الَّذِي يَسْمَعُ بِهِ، وَبَصَرَهُ الَّذِي يُبْصِرُ بِهِ، وَيَدَهُ الَّتِي يَبْطِشُ بِهَا، وَرِجْلَهُ الَّتِي يَمْشِي بِهَا، وَلَئِنْ سَأَلَنِي لَأُعْطِيَنَّهُ، وَلَئِنْ اسْتَعَاذَنِي لَأُعِيذَنَّهُ",
+        "source": "رواه البخاري، ٦٥٠٢"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Be in this world as if you were a stranger or a traveler passing through.",
+        "source": "Al-Bukhārī, 6416"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Jadilah engkau di dunia seakan-akan orang asing atau seorang pengembara.",
+        "source": "HR. Al-Bukhārī, no. 6416"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "كُنْ فِي الدُّنْيَا كَأَنَّك غَرِيبٌ أَوْ عَابِرُ سَبِيلٍ",
+        "source": "رواه البخاري، ٦٤١٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Allāh the Almighty says: 'O son of Ādam! So long as you call upon Me and place your hope in Me, I will forgive you for whatever comes from you and I will not mind.'",
+        "source": "Tirmidhī, 3540"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Allah yang Maha Tinggi berfirman: 'Wahai anak Adam! Selama engkau berdoa kepada-Ku dan berharap kepada-Ku, Aku akan mengampunimu atas apa pun yang berasal darimu dan Aku tidak peduli.'",
+        "source": "HR. Tirmidhī, no. 3540"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "قَالَ اللَّهُ تَعَالَى: 'يَا ابْنَ آدَمَ! إِنَّكَ مَا دَعَوْتنِي وَرَجَوْتنِي غَفَرْتُ لَك عَلَى مَا كَانَ مِنْك وَلَا أُبَالِي'",
+        "source": "رواه الترمذي، ٣٥٤٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Allāh the Almighty says: 'O son of Ādam! Even if your sins reached the clouds of the sky and then you sought My forgiveness, I would forgive you.'",
+        "source": "Tirmidhī, 3540"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Allah yang Maha Tinggi berfirman: 'Wahai anak Adam! Sekalipun dosa-dosamu mencapai awan di langit kemudian engkau memohon ampun kepada-Ku, niscaya Aku akan mengampunimu.'",
+        "source": "HR. Tirmidhī, no. 3540"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "قَالَ اللَّهُ تَعَالَى: يَا ابْنَ آدَمَ! لَوْ بَلَغَتْ ذُنُوبُك عَنَانَ السَّمَاءِ ثُمَّ اسْتَغْفَرْتنِي غَفَرْتُ لَك",
+        "source": "رواه الترمذي، ٣٥٤٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Allāh the Almighty says: 'Were you to come to Me with sins nearly as great as the earth and then meet Me without associating anything with Me, I would bring you forgiveness nearly as great as it.'",
+        "source": "Tirmidhī, 3540"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Allah yang Maha Tinggi berfirman: 'Seandainya engkau datang kepada-Ku dengan dosa-dosa sepenuh bumi lalu engkau menemui-Ku dalam keadaan tidak menyekutukan Aku dengan sesuatu pun, niscaya Aku akan mendatangimu dengan ampunan sepenuh bumi pula.'",
+        "source": "HR. Tirmidhī, no. 3540"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "قَالَ اللَّهُ تَعَالَى: إنَّك لَوْ أتَيْتنِي بِقُرَابِ الْأَرْضِ خَطَايَا ثُمَّ لَقِيتنِي لَا تُشْرِكُ بِي شَيْئًا لَأَتَيْتُك بِقُرَابِهَا مَغْفِرَةً",
+        "source": "رواه الترمذي، ٣٥٤٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "If you were to rely upon Allāh with true reliance, He would provide for you just as He provides for the birds: they go out in the morning with empty bellies and return in the evening with full bellies.",
+        "source": "Tirmidhī, 2344"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Seandainya kalian bertawakal kepada Allah dengan sebenar-benar tawakal, niscaya Allah akan memberi rezeki kepada kalian sebagaimana Dia memberi rezeki kepada burung: mereka berangkat pagi hari dalam keadaan perut kosong dan pulang sore hari dalam keadaan perut kenyang.",
+        "source": "HR. Tirmidhī, no. 2344"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "لو أنكم تتوكلون على الله حقَّ توكُّله ؛ لرزقكم كما يرزق الطيرَ : تغدوا خماصًا وتروح بطانًا",
+        "source": "رواه الترمذي، ٢٣٤٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Indeed, this religion is ease, and no one overburdens himself in religion except that it overcomes him; so aim rightly, draw near [to what is right], give glad tidings, and seek help in the morning, the afternoon, and a portion of the latter part of the night.",
+        "source": "Al-Bukhārī, 39"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Sesungguhnya agama ini mudah, dan tidaklah seseorang memberat-beratkan agama melainkan agama itu akan mengalahkannya; maka luruslah, mendekatlah [kepada yang benar], berilah kabar gembira, dan mohonlah pertolongan pada waktu pagi, waktu sore, dan sebagian akhir malam.",
+        "source": "HR. Al-Bukhārī, no. 39"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "إنَّ هذا الدِّينَ يُسرٌ ولنْ يُشادَّ الدِّينَ أحدٌ إلَّا غلَبه فسدِّدوا وقارِبوا وأبشِروا واستعينوا بالغَدوةِ والرَّواحِ وشيءٍ مِن الدُّلجةِ",
+        "source": "رواه البخاري، ٣٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The feet of a servant will not move on the Day of Resurrection until he is asked about his life: how he spent it; about his knowledge: how he acted upon it; about his wealth: from where he earned it and how he spent it; and about his body: how he wore it out.",
+        "source": "Tirmidhī, 2417"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Kedua kaki seorang hamba tidak akan bergeser pada Hari Kiamat hingga ia ditanya tentang umurnya: untuk apa ia habiskan; tentang ilmunya: apa yang ia amalkan darinya; tentang hartanya: dari mana ia peroleh dan ke mana ia belanjakan; dan tentang tubuhnya: untuk apa ia gunakan hingga usang.",
+        "source": "HR. Tirmidhī, no. 2417"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "لا تَزولُ قَدَمَا عَبْدٍ يومَ القيامةِ، حتَّى يُسأَلَ عن عُمُرِه؛ فيمَ أفناه؟ وعن عِلْمِه؛ فيم فعَلَ فيه؟ وعن مالِه؛ من أين اكتسَبَه؟ وفيم أنفَقَه؟ وعن جِسمِه؛ فيمَ أبلاه؟",
+        "source": "رواه الترمذي، ٢٤١٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Take advantage of five before five: your youth before your old age, your health before your sickness, your wealth before your poverty, your free time before your preoccupation, and your life before your death.",
+        "source": "Al-Hākim, 7846"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Manfaatkanlah lima perkara sebelum lima perkara: masa mudamu sebelum masa tuamu, masa sehatmu sebelum masa sakitmu, masa kayamu sebelum masa miskinmu, waktu luangmu sebelum waktu sibukmu, dan masa hidupmu sebelum matimu.",
+        "source": "HR. Al-Hākim, no. 7846"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "اغتَنِمْ خمسا قبل خمْسٍ ، شبابكَ قبل هِرمكَ ، وصِحّتكَ قبل سقمكَ ، وغِناكَ قبل فقركَ ، وفراغكَ قبل شُغلكَ ، وحياتكَ قبل موتكَ",
+        "source": "رواه الحاكم، ٧٨٤٦"
+      }
+    },
+    {
+      "en": {
+        "intro": "A man said, 'O Messenger of Allah, the laws of Islam have become too numerous for me to keep up with, so tell me something I can hold fast to [to ease upon him]'. So The Messenger of Allāh ﷺ said:",
+        "text": "Let your tongue remain moist with the remembrance of Allāh.",
+        "source": "Tirmidhī, 3375"
+      },
+      "id": {
+        "intro": "Berkata seseorang: 'Wahai Rasulullah, hukum-hukum Islam sudah terlalu banyak bagiku, maka beritahukanlah kepadaku sesuatu yang dapat aku pegang teguh [agar menjadi mudah bagiku]'. Maka Rasulullah ﷺ bersabda:",
+        "text": "Hendaklah lisanmu senantiasa basah karena berzikir mengingat Allah.",
+        "source": "HR. Tirmidhī, no. 3375"
+      },
+      "ar": {
+        "intro": "قال رجل: يا رسول الله، إن شرائع الإسلام قد كثرت عليّ، فأخبرني بشيء أتشبث به، فقال رسول الله ﷺ:",
+        "text": "شكا الرجل حاله قال: يا رسول الله! إن شعائر الإسلام قد كثرت عليَّ فأخبرني بأمر أتشبَّثُ به، قال: لا يزال لسانك رطباً من ذكر الله",
+        "source": "رواه الترمذي، ٣٣٧٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "A group from my ummah will not cease to remain victorious upon the truth; those who forsake them will not harm them.",
+        "source": "Muslim, 1920"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Akan senantiasa ada sekelompok dari umatku yang tegak di atas kebenaran; tidak akan membahayakan mereka orang-orang yang menelantarkan mereka.",
+        "source": "HR. Muslim, no. 1920"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "لا تزالُ طائفةٌ مِنْ أُمِّتي ظاهرينَ على الحقِّ أوْ على الحقِّ ظاهرينَ لا يضرُّهُمْ مَنْ خذلَهُمْ",
+        "source": "رواه مسلم، ١٩٢٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The believer is not one who taunts, nor one who curses, nor one who is obscene or foul-mouthed.",
+        "source": "Tirmidhī, 1977"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Seorang mukmin bukanlah orang yang suka mencela, bukan pula orang yang suka melaknat, bukan orang yang berbuat keji, dan bukan pula orang yang berkata kotor.",
+        "source": "HR. Tirmidhī, no. 1977"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "ليس المؤمن بالطعان، ولا اللعان، ولا الفاحش، ولا البذيء",
+        "source": "رواه الترمذي، ١٩٧٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Give glad tidings to those who walk to the mosques in the darkness of night with complete light on the Day of Resurrection.",
+        "source": "Abū Dāwūd, 561"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Berilah kabar gembira kepada orang-orang yang berjalan menuju masjid dalam kegelapan malam dengan cahaya yang sempurna pada Hari Kiamat.",
+        "source": "HR. Abū Dāwūd, no. 561"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "بشرِّ المشائينَ في الظلمِ إلى المساجدِ، بالنورِ التامِّ يومَ القيامةِ",
+        "source": "رواه أبو داود، ٥٦١"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The most beloved of deeds to Allāh are those that are most consistent, even if small.",
+        "source": "Al-Bukhārī, 6464"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Amalan yang paling dicintai oleh Allah adalah yang paling kontinu, meskipun sedikit.",
+        "source": "HR. Al-Bukhārī, no. 6464"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "أَحَبُّ الأعمالِ إلى اللهِ أدْومُها و إن قَلَّ",
+        "source": "رواه البخاري، ٦٤٦٤"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "How wonderful is the affair of the believer, for all of his affairs are good. If something pleasing befalls him, he is grateful and that is good for him; and if something harmful befalls him, he bears it with patience and that is good for him. And no one has all of their affairs in good except the believer.",
+        "source": "Muslim, 2999"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Sungguh menakjubkan perkara seorang mukmin, karena seluruh urusannya adalah baik. Jika ia ditimpa kesenangan, ia bersyukur maka itu baik baginya; dan jika ia ditimpa kesulitan, ia bersabar maka itu juga baik baginya. Dan tidak ada siapa pun yang perkaranya baik kecuali seorang mukmin.",
+        "source": "HR. Muslim, no. 2999"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "عَجِبْتُ لأمرِ المؤمنِ، إنَّ أمرَهُ كُلَّهُ خيرٌ، إن أصابَهُ ما يحبُّ حمدَ اللَّهَ وَكانَ لَهُ خيرٌ، وإن أصابَهُ ما يَكْرَهُ فصبرَ كانَ لَهُ خيرٌ، وليسَ كلُّ أحدٍ أمرُهُ كلُّهُ خيرٌ إلَّا المؤمنُ",
+        "source": "رواه مسلم، ٢٩٩٩"
+      }
+    },
+    {
+      "en": {
+        "intro": "Jābir ibn ‘Abdullāh (may Allāh be pleased with him) reported that he heard the Messenger of Allāh ﷺ say three days before his death:",
+        "text": "Let none of you die except while thinking well of Allāh, the Mighty and Majestic.",
+        "source": "Muslim, 2877"
+      },
+      "id": {
+        "intro": "Jābir bin ‘Abdullāh (semoga Allah meridainya) meriwayatkan bahwa ia mendengar Rasulullah ﷺ bersabda tiga hari sebelum wafatnya:",
+        "text": "Janganlah salah seorang di antara kalian meninggal dunia melainkan dalam keadaan berbaik sangka kepada Allah ‘Azza wa Jalla.",
+        "source": "HR. Muslim, no. 2877"
+      },
+      "ar": {
+        "intro": "عن جابر رضي الله عنه قال: سمعت رسول الله ﷺ قبل موته بثلاثة أيام يقول:",
+        "text": "لا يَمُوتَنَّ أحَدُكُم إلَّا وهو يُحسِنُ الظَّنَّ باللَّهِ عَزَّ وجَلَّ",
+        "source": "رواه مسلم، ٢٨٧٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "Anas (may Allāh be pleased with him) reported that the Prophet ﷺ entered upon a young man who was dying and asked how he found himself. He said, 'I hope in Allāh and I fear my sins.' The Prophet ﷺ said:",
+        "text": "These two do not come together in the heart of a servant in such a situation except that Allāh grants him what he hopes for and keeps him safe from what he fears.",
+        "source": "Tirmidhī, 983"
+      },
+      "id": {
+        "intro": "Anas (semoga Allah meridainya) meriwayatkan bahwa Nabi ﷺ menjenguk seorang pemuda yang sedang menjelang wafat lalu ditanyakan kepadanya bagaimana ia merasakan dirinya. Ia menjawab, 'Aku berharap kepada Allah dan aku takut akan dosa-dosaku.' Maka Nabi ﷺ bersabda:",
+        "text": "Tidaklah dua hal ini berkumpul di dalam hati seorang hamba pada keadaan seperti ini melainkan Allah akan memberinya apa yang ia harapkan dan mengamankannya dari apa yang ia takutkan.",
+        "source": "HR. Tirmidhī, no. 983"
+      },
+      "ar": {
+        "intro": "عن أنس رضي الله عنه أن النبي ﷺ دخل على شابٍّ وهو في الموتِ فقيل كيف تجِدُك قال أرجو اللهَ وأخافُ ذنوبي فقال ﷺ:",
+        "text": "لا يجتمعان في قلبِ عبدٍ في مثلِ هذا الموطنِ إلَّا أعطاه اللهُ ما يرجوه وأمَّنه ممَّا يخافُ",
+        "source": "رواه الترمذي، ٩٨٣"
+      }
+    },
+    {
+      "en": {
+        "intro": "‘Abdullāh ibn ‘Amr ibn al-‘Āṣ (may Allāh be pleased with him) reported that the Messenger of Allāh ﷺ said:",
+        "text": "Whoever stands in prayer reciting ten verses will not be written among the negligent; whoever stands reciting a hundred verses will be written among the devoutly obedient; and whoever stands reciting a thousand verses will be written among those with heaps [of reward].",
+        "source": "Abū Dāwūd, 1398"
+      },
+      "id": {
+        "intro": "‘Abdullāh bin ‘Amr bin al-‘Āṣ (semoga Allah meridainya) meriwayatkan bahwa Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa yang shalat dengan membaca sepuluh ayat, ia tidak akan dicatat termasuk orang-orang yang lalai; barang siapa shalat dengan membaca seratus ayat, ia akan dicatat termasuk orang-orang yang taat; dan barang siapa shalat dengan membaca seribu ayat, ia akan dicatat termasuk orang-orang yang memperoleh pahala berlipat ganda.",
+        "source": "HR. Abū Dāwūd, no. 1398"
+      },
+      "ar": {
+        "intro": "عن عبد الله بن عمرو بن العاص قال: قال رسول الله ﷺ:",
+        "text": "مَنْ قَامَ بِعَشْرِ آيَاتٍ لَمْ يُكْتَبْ مِنَ الْغَافِلِينَ، وَمَنْ قَامَ بِمِائَةِ آيَةٍ كُتِبَ مِنَ الْقَانِتِينَ، وَمَنْ قَامَ بِأَلْفِ آيَةٍ كُتِبَ مِنَ الْمُقَنْطِرِينَ",
+        "source": "رواه أبو داود، ١٣٩٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "Abū Umāmah al-Bāhilī (may Allāh be pleased with him) reported from the Prophet ﷺ that he said:",
+        "text": "The knots of Islam will be undone one by one. Whenever a knot is undone, people will cling to the one that follows it. The first of them to be undone will be governance, and the last of them will be prayer.",
+        "source": "Aḥmad, 22160"
+      },
+      "id": {
+        "intro": "Abū Umāmah al-Bāhilī (semoga Allah meridainya) meriwayatkan dari Nabi ﷺ bahwa beliau bersabda:",
+        "text": "Ikatan-ikatan Islam akan terurai satu per satu. Setiap kali satu ikatan terurai, orang-orang akan berpegang teguh pada ikatan yang mengikutinya. Ikatan pertama yang akan terurai adalah pemerintahan, dan yang terakhir adalah shalat.",
+        "source": "HR. Aḥmad, no. 22160"
+      },
+      "ar": {
+        "intro": "عن أبي أمامة الباهلي عن النبي ﷺ أنه قال:",
+        "text": "لَتُنْقَضَنَّ عُرَى الْإِسْلَامِ عُرْوَةً عُرْوَةً، فَكُلَّمَا انْتَقَضَتْ عُرْوَةٌ تَشَبَّثَ النَّاسُ بِالَّتِي تَلِيهَا، وَأَوَّلُهُنَّ نَقْضًا الْحُكْمُ وَآخِرُهُنَّ الصَّلَاةُ",
+        "source": "رواه أحمد، ٢٢١٦٠"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "The example of the one who remembers his Lord and the one who does not remember his Lord is like that of the living and the dead.",
+        "source": "Al-Bukhārī, 6407"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Perumpamaan orang yang mengingat Rabbnya dan orang yang tidak mengingat Rabbnya adalah seperti orang yang hidup dan orang yang mati.",
+        "source": "HR. Al-Bukhārī, no. 6407"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَثَلُ الَّذِي يَذْكُرُ رَبَّهُ وَالَّذِي لَا يَذْكُرُ رَبَّهُ مَثَلُ الْحَيِّ وَالْمَيِّتِ",
+        "source": "رواه البخاري، ٦٤٠٧"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Every good deed is charity.",
+        "source": "Muslim, 1005"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Setiap perbuatan baik adalah sedekah.",
+        "source": "HR. Muslim, no. 1005"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "كُلُّ مَعْرُوفٍ صَدَقَةٌ",
+        "source": "رواه مسلم، ١٠٠٥"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Whoever meets Allāh without associating anything with Him will enter Paradise.",
+        "source": "Al-Bukhārī, 1238"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Barang siapa menemui Allah dalam keadaan tidak menyekutukan-Nya dengan sesuatu pun, ia akan masuk surga.",
+        "source": "HR. Al-Bukhārī, no. 1238"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "مَنْ لَقِيَ اللَّهَ لَا يُشْرِكُ بِهِ شَيْئًا دَخَلَ الْجَنَّةَ",
+        "source": "رواه البخاري، ١٢٣٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "The Messenger of Allāh ﷺ said:",
+        "text": "Allāh’s right over the servants is that they worship Him and do not associate anything with Him.",
+        "source": "Al-Bukhārī, 2856"
+      },
+      "id": {
+        "intro": "Rasulullah ﷺ bersabda:",
+        "text": "Hak Allah atas para hamba adalah hendaknya mereka beribadah kepada-Nya dan tidak menyekutukan-Nya dengan sesuatu pun.",
+        "source": "HR. Al-Bukhārī, no. 2856"
+      },
+      "ar": {
+        "intro": "قال رسول الله ﷺ:",
+        "text": "حَقُّ اللَّهِ عَلَى الْعِبَادِ أَنْ يَعْبُدُوهُ وَلَا يُشْرِكُوا بِهِ شَيْئًا",
+        "source": "رواه البخاري، ٢٨٥٦"
+      }
+    },
+    {
+      "en": {
+        "heading": "Advice of Jibrīl",
+        "speaker": "The Messenger of Allāh ﷺ",
+        "meta": "reported that Jibrīl (peace be upon him) came to him and",
+        "verb": "said:",
+        "text": "O Muḥammad! Live as you wish, for indeed you will die; love whom you wish, for indeed you will part from them; and do as you wish, for indeed you will be recompensed for it. O Muḥammad! The honor of the believer is standing in night prayer, and his dignity is his self-sufficiency from people.",
+        "ref": "[Al-Ḥākim, 7921]"
+      },
+      "id": {
+        "heading": "Nasihat Jibril",
+        "speaker": "Rasulullah ﷺ",
+        "meta": "meriwayatkan bahwa Jibril ‘alayhis salām datang kepadanya lalu",
+        "verb": "berkata:",
+        "text": "Wahai Muhammad! Hiduplah sesukamu, karena sesungguhnya engkau akan mati; cintailah siapa yang engkau sukai, karena sesungguhnya engkau akan berpisah dengannya; dan berbuatlah sesukamu, karena sesungguhnya engkau akan diberi balasan atasnya. Wahai Muhammad! Kemuliaan seorang mukmin adalah shalat malamnya, dan kewibawaannya adalah ketidakbergantungannya kepada manusia.",
+        "ref": "[HR. Al-Ḥākim, no. 7921]"
+      },
+      "ar": {
+        "heading": "نصيحة حبريل",
+        "speaker": "النبي ﷺ",
+        "meta": "أن جبريل عليه السلام أتاه فقال:",
+        "verb": "",
+        "text": "أتاني جبريلُ عليه السَّلامُ فقال : يا محمَّدُ ! عِشْ ما شئتَ فإنَّك ميِّتٌ، وأحبِبْ من شئتَ فإنَّك مفارقُه، واعمَلْ ما شئتَ فإنَّك مجزِيٌّ به، ثمَّ قال : يا محمَّدُ ! شرفُ المؤمنِ قيامُه باللَّيلِ، وعِزُّه استغناؤُه عن النَّاسِ",
+        "ref": "[رواه الحاكم، ٧٩٢١]"
+      }
     }
   ],
   "scholars": [
-    {
-      "en": {
-        "heading": "The Merit of Knowledge",
-        "speaker": "Ibn Al-Qayyim",
-        "meta": "(d. 751 AH), may Allāh have mercy upon him,",
-        "verb": "said:",
-        "text": "Even if the only merit of knowledge were that it brings one closer to the Lord of the Worlds, allows one to join the realm of the angels, and grants one the companionship of the Exalted Assembly—that alone would suffice as a virtue and an honor. How much more so, then, when the glory of both this world and the Hereafter is contingent upon it and conditional upon its attainment?!",
-        "ref": "[Miftāh Dār As-Sa‘ādah, 1/286]"
-      },
-      "id": {
-        "heading": "Keutamaan Ilmu",
-        "speaker": "Ibnul Qayyim",
-        "meta": "(w. 751 H), semoga Allāh merahmatinya,",
-        "verb": "berkata:",
-        "text": "Sekalipun satu-satunya keutamaan dari ilmu adalah kedekatan dengan Rabb segala sesuatu, bergabung dengan dunia malaikat, dan persahabatan dengan majelis tertinggi, itu sudah cukup sebagai suatu kebajikan dan kehormatan. Lalu apalagi jika kemuliaan dunia dan akhirat bergantung padanya dan bersyarat pada pencapaiannya?!",
-        "ref": "[Miftāḥ Dār As-Sa‘ādah, 1/286]"
-      },
-      "ar": {
-        "heading": "فضل العلم",
-        "speaker": "ابن القيّم",
-        "meta": "(ت ٧٥١ هـ)، رحمه الله،",
-        "verb": "قال:",
-        "text": "ولو لم يكن في العلم إلا القُربُ من ربِّ العالمين، والالتحاقُ بعالَم الملائكة، وصحبةُ الملأ الأعلى؛ لكفى به فضلًا وشرفًا، فكيف وعزُّ الدُّنيا والآخرة منوطٌ به ومشروطٌ بحصوله؟!",
-        "ref": "[مفتاح دار السعادة، ١/٢٨٦]"
-      }
-    },
-    {
-      "en": {
-        "heading": "Sincerity in Seeking Knowledge",
-        "speaker": "Sufyān Ath-Thawri",
-        "meta": "(d. 161 AH), may Allāh have mercy upon him,",
-        "verb": "said:",
-        "text": "I never dealt with anything more difficult upon myself than my intention, for it constantly shifts on me.",
-        "ref": "[Al-Jāmi‘ li Akhlāq Ar-Rāwī wa Ādāb As-Sāmi‘, 2/228]"
-      },
-      "id": {
-        "heading": "Keikhlasan dalam Menuntut Ilmu",
-        "speaker": "Sufyan Ats-Tsauri",
-        "meta": "(w. 161 H), semoga Allāh merahmatinya,",
-        "verb": "berkata:",
-        "text": "Tidak ada sesuatu pun yang paling sulit kutangani pada diriku selain niatku, karena ia senantiasa berbolak-balik terhadapku.",
-        "ref": "[Al-Jāmi‘ li Akhlāq Ar-Rāwī wa Ādāb As-Sāmi‘, 2/228]"
-      },
-      "ar": {
-        "heading": "الإخلاص في طلب العلم",
-        "speaker": "سفيان الثوري",
-        "meta": "(ت ١٦١ هـ)، رحمه الله،",
-        "verb": "قال:",
-        "text": "ما عالجت شيئًا أشدّ عليّ من نيّتي، إنها تقلّب عليّ",
-        "ref": "[الجامع لأخلاق الراوي وآداب السامع، ٢/٢٢٨]"
-      }
-    },
-    {
-      "en": {
-        "heading": "Acting Upon Knowledge",
-        "speaker": "Al-Fuḍayl ibn ‘Iyāḍ",
-        "meta": "(d. 187 AH), may Allāh have mercy upon him,",
-        "verb": "said:",
-        "text": "A scholar remains ignorant until he acts upon his knowledge; once he acts upon it, he becomes a scholar.",
-        "ref": "[Iqtiḍā’ Al-‘Ilm Al-‘Amal, p. 37]"
-      },
-      "id": {
-        "heading": "Mengamalkan Ilmu",
-        "speaker": "Al-Fudhail bin 'Iyadh",
-        "meta": "(w. 187 H), semoga Allāh merahmatinya,",
-        "verb": "berkata:",
-        "text": "Seorang yang berilmu tetap bodoh hingga ia mengamalkan ilmunya; apabila ia telah mengamalkannya, maka baru ia menjadi orang yang berilmu.",
-        "ref": "[Iqtiḍā’ Al-‘Ilm Al-‘Amal, h. 37]"
-      },
-      "ar": {
-        "heading": "العمل بالعلم",
-        "speaker": "الفضيل بن عياض",
-        "meta": "(ت ١٨٧ هـ)، رحمه الله،",
-        "verb": "قال:",
-        "text": "لا يزال العالم جاهلا بما علم حتى يعمل به، فإذا عمل به كان عالما",
-        "ref": "[اقتضاء العلم العمل، ص. ٣٧]"
-      }
-    },
-    {
+  {
     "en": {
-        "heading": "Humility",
-        "speaker": "Al-Aḥnaf ibn Qays",
-        "meta": "(d. 67 AH), may Allāh have mercy upon him,",
-        "verb": "said:",
-        "text": "How strange that a son of Adam should be arrogant, when he has emerged from the urinary tract twice!",
-        "ref": "[At-Tawāḍu‘ wa Al-Khumul, p. 251]"
-        },
+      "heading": "The Merit of Knowledge",
+      "speaker": "Ibn Al-Qayyim",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Even if the only merit of knowledge were that it brings one closer to the Lord of the Worlds, allows one to join the realm of the angels, and grants one the companionship of the Exalted Assembly—that alone would suffice as a virtue and an honor. How much more so, then, when the glory of both this world and the Hereafter is contingent upon it and conditional upon its attainment?!",
+      "ref": "[Miftāh Dār As-Sa‘ādah, 1/286]"
+    },
     "id": {
-        "heading": "Kerendahan Hati",
-        "speaker": "Al-Aḥnaf ibn Qays",
-        "meta": "(w. 67 H), semoga Allāh merahmatinya,",
-        "verb": "berkata:",
-        "text": "Betapa anehnya seorang anak Adam menjadi sombong, padahal dia telah keluar dari saluran kemih dua kali!",
-        "ref": "[At-Tawāḍu‘ wa Al-Khumul, h. 251]"
-        },
-    "ar": {
-        "heading": "التواضع",
-        "speaker": "الأخنف بن قيس",
-        "meta": "(ت ٦٧ هـ)، رحمه الله،",
-        "verb": "قال:",
-        "text": "عجبا لابن آدم يتكبر وقد خرج من مجرى البول مرتين!",
-        "ref": "[التواضع والخمول، ص. ٢٥١]"
-        }
+      "heading": "Keutamaan Ilmu",
+      "speaker": "Ibnul Qayyim",
+      "meta": "(w. 751 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Sekalipun satu-satunya keutamaan dari ilmu adalah kedekatan dengan Rabb segala sesuatu, bergabung dengan dunia malaikat, dan persahabatan dengan majelis tertinggi, itu sudah cukup sebagai suatu kebajikan dan kehormatan. Lalu apalagi jika kemuliaan dunia dan akhirat bergantung padanya dan bersyarat pada pencapaiannya?!",
+      "ref": "[Miftāḥ Dār As-Sa‘ādah, 1/286]"
     },
-    {
-    "en": {
-        "heading": "Acting Upon Knowledge",
-        "speaker": "Adh-Dhahabi",
-        "meta": "(d. 748 AH), may Allāh have mercy upon him,",
-        "verb": "said:",
-        "text": "They (the scholars) were only granted a little knowledge; and today, from that little, only a small portion remains—held by a few—and even fewer among them act upon what they know. So Sufficient Allāh is for us, and He is the best Protector.",
-        "ref": "[Tadhkirat al-Huffāẓ, 3/157]"
-        },
-    "id" : {
-        "heading": "Mengamalkan Ilmu",
-        "speaker": "Adz-Dzahabi",
-        "meta": "(w. 748 H), semoga Allāh merahmatinya,",
-        "verb": "berkata:",
-        "text": "Mereka (para ulama) tidaklah diberikan ilmu kecuali sedikit; dan hari ini, dari sedikit itu, hanya tersisa sebagian kecil—yang dipegang oleh segelintir orang—dan lebih sedikit lagi di antara mereka yang mengamalkan apa yang mereka ketahui. Maka cukuplah Allāh bagi kita, dan Dialah sebaik-baik Pelindung.",
-        "ref": "[Tadhkirat al-Huffāẓ, 3/157]"
-        },
     "ar": {
-        "heading": "العمل بالعلم",
-        "speaker": "الذهبي",
-        "meta": "(ت ٧٤٨ هـ)، رحمه الله،",
-        "verb": "قال:",
-        "text": " وما أوتوا من العلم إلا قليلًا، وأمّا اليوم فما بقي من العلوم القليلة إلا القليل، في أناس قليل، ما أقلّ من يعمل منهم بذلك القليل، فحسبنا الله ونعم الوكيل",
-        "ref": "[تذكرة الحفاظ، ٣/١٥٧]"
-        }
+      "heading": "فضل العلم",
+      "speaker": "ابن القيم",
+      "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ولو لم يكن في العلم إلا القُربُ من ربِّ العالمين، والالتحاقُ بعالَم الملائكة، وصحبةُ الملأ الأعلى؛ لكفى به فضلًا وشرفًا، فكيف وعزُّ الدُّنيا والآخرة منوطٌ به ومشروطٌ بحصوله؟!",
+      "ref": "[مفتاح دار السعادة، ١/٢٨٦]"
     }
-  ]
+  },
+  {
+    "en": {
+      "heading": "Sincerity in Seeking Knowledge",
+      "speaker": "Sufyān Ath-Thawrī",
+      "meta": "(d. 161 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "I never dealt with anything more difficult upon myself than my intention, for it constantly shifts on me.",
+      "ref": "[Al-Jāmi‘ li Akhlāq Ar-Rāwī wa Ādāb As-Sāmi‘, 2/228]"
+    },
+    "id": {
+      "heading": "Keikhlasan dalam Menuntut Ilmu",
+      "speaker": "Sufyān Ats-Tsaurī",
+      "meta": "(w. 161 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Tidak ada sesuatu pun yang paling sulit kutangani pada diriku selain niatku, karena ia senantiasa berbolak-balik terhadapku.",
+      "ref": "[Al-Jāmi‘ li Akhlāq Ar-Rāwī wa Ādāb As-Sāmi‘, 2/228]"
+    },
+    "ar": {
+      "heading": "الإخلاص في طلب العلم",
+      "speaker": "سفيان الثوري",
+      "meta": "(ت. ١٦١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ما عالجت شيئًا أشدّ عليّ من نيّتي، إنها تقلّب عليّ",
+      "ref": "[الجامع لأخلاق الراوي وآداب السامع، ٢/٢٢٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Acting Upon Knowledge",
+      "speaker": "Al-Fuḍayl ibn ‘Iyāḍ",
+      "meta": "(d. 187 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "A scholar remains ignorant until he acts upon his knowledge; once he acts upon it, he becomes a scholar.",
+      "ref": "[Iqtiḍā’ Al-‘Ilm Al-‘Amal, p. 37]"
+    },
+    "id": {
+      "heading": "Mengamalkan Ilmu",
+      "speaker": "Al-Fudhail bin 'Iyadh",
+      "meta": "(w. 187 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Seorang yang berilmu tetap bodoh hingga ia mengamalkan ilmunya; apabila ia telah mengamalkannya, maka baru ia menjadi orang yang berilmu.",
+      "ref": "[Iqtiḍā’ Al-‘Ilm Al-‘Amal, h. 37]"
+    },
+    "ar": {
+      "heading": "العمل بالعلم",
+      "speaker": "الفضيل بن عياض",
+      "meta": "(ت. ١٨٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "لا يزال العالم جاهلا بما علم حتى يعمل به، فإذا عمل به كان عالما",
+      "ref": "[اقتضاء العلم العمل، ص. ٣٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Humility",
+      "speaker": "Al-Aḥnaf ibn Qays",
+      "meta": "(d. 67 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "How strange that a son of Adam should be arrogant, when he has emerged from the urinary tract twice!",
+      "ref": "[At-Tawāḍu‘ wa Al-Khumul, p. 251]"
+    },
+    "id": {
+      "heading": "Kerendahan Hati",
+      "speaker": "Al-Aḥnaf ibn Qays",
+      "meta": "(w. 67 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Betapa anehnya seorang anak Adam menjadi sombong, padahal dia telah keluar dari saluran kemih dua kali!",
+      "ref": "[At-Tawāḍu‘ wa Al-Khumul, h. 251]"
+    },
+    "ar": {
+      "heading": "التواضع",
+      "speaker": "الأخنف بن قيس",
+      "meta": "(ت. ٦٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "عجبا لابن آدم يتكبر وقد خرج من مجرى البول مرتين!",
+      "ref": "[التواضع والخمول، ص. ٢٥١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Acting Upon Knowledge",
+      "speaker": "Adh-Dhahabi",
+      "meta": "(d. 748 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "They (the scholars) were only granted a little knowledge; and today, from that little, only a small portion remains—held by a few—and even fewer among them act upon what they know. So Sufficient Allāh is for us, and He is the best Protector.",
+      "ref": "[Tadhkirat al-Huffāẓ, 3/157]"
+    },
+    "id": {
+      "heading": "Mengamalkan Ilmu",
+      "speaker": "Adz-Dzahabi",
+      "meta": "(w. 748 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Mereka (para ulama) tidaklah diberikan ilmu kecuali sedikit; dan hari ini, dari sedikit itu, hanya tersisa sebagian kecil—yang dipegang oleh segelintir orang—dan lebih sedikit lagi di antara mereka yang mengamalkan apa yang mereka ketahui. Maka cukuplah Allah bagi kita, dan Dialah sebaik-baik Pelindung.",
+      "ref": "[Tadhkirat al-Huffāẓ, 3/157]"
+    },
+    "ar": {
+      "heading": "العمل بالعلم",
+      "speaker": "الذهبي",
+      "meta": "(ت. ٧٤٨ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": " وما أوتوا من العلم إلا قليلًا، وأمّا اليوم فما بقي من العلوم القليلة إلا القليل، في أناس قليل، ما أقلّ من يعمل منهم بذلك القليل، فحسبنا الله ونعم الوكيل",
+      "ref": "[تذكرة الحفاظ، ٣/١٥٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Mindfulness of Time",
+      "speaker": "Ibn ‘Umar",
+      "meta": "(d. 73 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "When evening comes, do not wait for morning; and when morning comes, do not wait for evening. Take from your health for your sickness, and from your life for your death.",
+      "ref": "[Ṣaḥīḥ al-Al-Bukhārī, commentary on ḥadīth 6416]"
+    },
+    "id": {
+      "heading": "Menjaga Waktu",
+      "speaker": "Ibnu ‘Umar",
+      "meta": "(w. 73 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Apabila engkau memasuki waktu sore, janganlah menunggu waktu pagi; dan apabila engkau memasuki waktu pagi, janganlah menunggu waktu sore. Ambillah dari masa sehatmu untuk masa sakitmu, dan dari masa hidupmu untuk matimu.",
+      "ref": "[Ṣaḥīḥ al-Al-Bukhārī, catatan pada hadis no. 6416]"
+    },
+    "ar": {
+      "heading": "اغتنام الوقت",
+      "speaker": "ابن عمر",
+      "meta": "(ت. ٧٣ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "إذَا أَمْسَيْتَ فَلَا تَنْتَظِرْ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلَا تَنْتَظِرْ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِك لِمَرَضِك، وَمِنْ حَيَاتِك لِمَوْتِك",
+      "ref": "[صحيح البخاري، تعليق الحديث ٦٤١٦]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Following Guidance Over Blind Imitation",
+      "speaker": "‘Abdullāh ibn Mas‘ūd",
+      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "Let not even one of you follow another man in matters of religion, for if he believes, he believes, and if he disbelieves, he disbelieves. And if you really must follow someone, then follow those who have died, for the one who is alive is not safe from fitnah.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/104]"
+    },
+    "id": {
+      "heading": "Mengikuti Petunjuk daripada Taklid Buta",
+      "speaker": "‘Abdullāh bin Mas‘ūd",
+      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Janganlah seorang pun di antara kalian mengikuti orang lain dalam urusan agama, karena jika ia beriman, maka ia beriman, dan jika ia kafir, maka ia kafir. Dan jika kalian benar-benar harus mengikuti seseorang, maka ikutilah orang-orang yang telah meninggal, karena orang yang masih hidup tidak aman dari cobaan.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/104]"
+    },
+    "ar": {
+      "heading": "عدم التقليد في الدين والاقتداء بالهدى",
+      "speaker": "عبد الله بن مسعود",
+      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "ألا لا يُقَلِّدَنَّ أحَدُكم دينَه رَجُلًا؛ إن آمَنَ آمَنَ، وإن كَفَر كَفَر، وإنْ كُنتُم لا بُدَّ مُقتَدين، فاقتَدوا بالميِّتِ؛ فإنَّ الحَيَّ لا يُؤمَنُ عليه الفِتنةُ",
+      "ref": "[شرح أصول الاعتقاد، ١/١٠٤]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Safety from Desires",
+      "speaker": "Ibn ‘Umar",
+      "meta": "(d. 73 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "I have never rejoiced more in anything related to Islam than in the fact that my heart has not been influenced by any of these desires.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/147]"
+    },
+    "id": {
+      "heading": "Selamat dari Hawa Nafsu",
+      "speaker": "Ibnu ‘Umar",
+      "meta": "(w. 73 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Aku tidak pernah merasa lebih gembira dalam hal apa pun yang berkaitan dengan Islam selain kenyataan bahwa hatiku tidak terpengaruh oleh hawa nafsu ini.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/147]"
+    },
+    "ar": {
+      "heading": "السلامة من الأهواء",
+      "speaker": "ابن عمر",
+      "meta": "(ت. ٧٣ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "مَا فَرِحْتُ بِشَيْءٍ مِنَ الْإِسْلَامِ أَشَدَّ فَرَحًا بِأَنَّ قَلْبِي لَمْ يَدْخُلْهُ شَيْءٌ مِنْ هَذِهِ الْأَهْوَاءِ",
+      "ref": "[شرح أصول الاعتقاد، ١/١٤٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Steadfastness in the Religion",
+      "speaker": "Ḥudhayfah",
+      "meta": "(d. 36 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "Beware of inconsistency in the religion of Allāh, for the religion of Allāh is one.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/101]"
+    },
+    "id": {
+      "heading": "Istiqamah dalam Agama Allah",
+      "speaker": "Ḥudzaifah",
+      "meta": "(w. 36 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Waspadalah terhadap ketidakkonsistenan dalam agama Allah, karena agama Allah itu satu.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/101]"
+    },
+    "ar": {
+      "heading": "الاستقامة في الدين",
+      "speaker": "حذيفة",
+      "meta": "(ت. ٣٦ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "وَإِيَّاكَ وَالتَّلَوُّنَ فِي دِينِ اللَّهِ تَعَالَى، فَإِنَّ دِينَ اللَّهِ وَاحِدٌ",
+      "ref": "[شرح أصول الاعتقاد، ١/١٠١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Following the Sunnah",
+      "speaker": "Al-Awzā‘ī",
+      "meta": "(d. 157 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "We follow the Sunnah wherever it leads.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/71]"
+    },
+    "id": {
+      "heading": "Mengikuti Sunnah",
+      "speaker": "Al-Awzā‘ī",
+      "meta": "(w. 157 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Kami mengikuti Sunnah ke mana pun ia mengarahkan kami.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/71]"
+    },
+    "ar": {
+      "heading": "اتباع السنة",
+      "speaker": "الأوزاعي",
+      "meta": "(ت. ١٥٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "نَدُورُ مَعَ السُّنَّةِ حَيْثُ دَارَتْ",
+      "ref": "[شرح أصول الاعتقاد، ١/٧١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "How Few Are Ahl as-Sunnah wal-Jamā‘ah",
+      "speaker": "Sufyān Ath-Thawrī",
+      "meta": "(d. 161 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Treat the people of the Sunnah well, for they are the strangers.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/71]"
+    },
+    "id": {
+      "heading": "Sedikitnya Ahlus Sunnah wal Jama‘ah",
+      "speaker": "Sufyān Ats-Tsawrī",
+      "meta": "(w. 161 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Perlakukanlah orang-orang Sunnah dengan baik, karena merekalah orang-orang asing.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/71]"
+    },
+    "ar": {
+      "heading": "قلة أهل السنة والجماعة",
+      "speaker": "سفيان الثوري",
+      "meta": "(ت. ١٦١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "اسْتَوْصُوا بِأَهْلِ السُّنَّةِ خَيْرًا، فَإِنَّهُمْ غُرَبَاءُ",
+      "ref": "[شرح أصول الاعتقاد، ١/٧١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Gentleness Upon the People of the Sunnah",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(d. 110 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "O people of the Sunnah, be gentle, may Allāh have mercy on you, for you are among the fewest of people.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/61]"
+    },
+    "id": {
+      "heading": "Sikap Lemah Lembut bagi Ahlus Sunnah",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(w. 110 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Wahai pengikut Sunnah, bersikaplah lemah lembut, semoga Allah merahmati kalian, karena kalian termasuk golongan manusia yang paling sedikit.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/61]"
+    },
+    "ar": {
+      "heading": "الترفق لأهل السنة",
+      "speaker": "الحسن البصري",
+      "meta": "(ت. ١١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "يَا أَهْلَ السُّنَّةِ تَرَفَّقُوا رَحِمَكُمُ اللَّهُ، فَإِنَّكُمْ مِنْ أَقَلِّ النَّاسِ",
+      "ref": "[شرح أصول الاعتقاد، ١/٦١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Strangeness of the Sunna",
+      "speaker": "Yūnus ibn ‘Ubayd",
+      "meta": "(d. 140 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Nothing is stranger than the Sunnah, and even stranger is he who knows it.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/64]"
+    },
+    "id": {
+      "heading": "Asingnya Sunnah",
+      "speaker": "Yūnus bin ‘Ubaid",
+      "meta": "(w. 140 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Tidak ada sesuatu pun yang lebih asing daripada Sunnah, dan lebih asing lagi orang yang mengetahuinya.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/64]"
+    },
+    "ar": {
+      "heading": "السنة غريبة",
+      "speaker": "يونس بن عبيد",
+      "meta": "(ت. ١٤٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "لَيْسَ شَيْءٌ أَغْرَبَ مِنَ السُّنَّةِ، وَأَغْرَبُ مِنْهَا مَنْ يَعْرِفُهَا",
+      "ref": "[شرح أصول الاعتقاد، ١/٦٤]"
+    }
+  },
+  {
+    "en": {
+      "heading": "How Few Are Ahl as-Sunnah wal-Jamā‘ah",
+      "speaker": "Sufyān Ath-Thawrī",
+      "meta": "(d. 161 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "How few is Ahl as-Sunnah wal-Jamā‘ah!",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/64]"
+    },
+    "id": {
+      "heading": "Sedikitnya Ahlus Sunnah wal Jama‘ah",
+      "speaker": "Sufyān Ats-Tsawrī",
+      "meta": "(w. 161 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Betapa sedikitnya Ahlus Sunnah wal Jama‘ah!",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/64]"
+    },
+    "ar": {
+      "heading": "قلة أهل السنة والجماعة",
+      "speaker": "سفيان الثوري",
+      "meta": "(ت. ١٦١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "مَا أَقَلَّ أَهْلَ السُّنَّةِ وَالْجَمَاعَةِ",
+      "ref": "[شرح أصول الاعتقاد، ١/٦٤]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Loss of a Person of the Sunnah",
+      "speaker": "Ayyūb As-Sakhtiyānī",
+      "meta": "(d. 131 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "When I hear of the death of a man from Ahl as-Sunnah, it is as if I have lost one of my limbs.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/66]"
+    },
+    "id": {
+      "heading": "Kehilangan Seorang Ahlus Sunnah",
+      "speaker": "Ayyūb As-Sakhtiyānī",
+      "meta": "(w. 131 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ketika aku mendengar kabar kematian seorang pria dari Ahlus Sunnah, rasanya seperti aku kehilangan salah satu anggota tubuhku.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/66]"
+    },
+    "ar": {
+      "heading": "فقد الرجل من أهل السنة",
+      "speaker": "أيوب السختياني",
+      "meta": "(ت. ١٣١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "إني أُخْبَر بموت الرجل من أهل السنة فكأني أفقد بعض أعضائي",
+      "ref": "[شرح أصول الاعتقاد، ١/٦٦]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Who Is the Sunnī?",
+      "speaker": "Abū Bakr ibn ‘Ayyāsh",
+      "meta": "(d. 193 AH), may Allāh have mercy upon him,",
+      "verb": "was asked, 'Who is the Sunnī?' He replied:",
+      "text": "The one who, when desires are mentioned, does not lean towards any of it.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/72]"
+    },
+    "id": {
+      "heading": "Siapakah Orang Sunnī?",
+      "speaker": "Abū Bakr bin ‘Ayyāsy",
+      "meta": "(w. 193 H), semoga Allah merahmatinya,",
+      "verb": "ditanya, 'Siapakah orang Sunnī?' Beliau menjawab:",
+      "text": "Orang yang, ketika disebutkan hawa nafsu, tidak condong memihak kepadanya sedikit pun.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/72]"
+    },
+    "ar": {
+      "heading": "من السني؟",
+      "speaker": "أبو بكر بن عياش",
+      "meta": "(ت. ١٩٣ هـ)، رحمه الله،",
+      "verb": "سئل من السني فقال:",
+      "text": "الَّذِي إِذَا ذُكِرَتِ الْأَهْوَاءُ لَمْ يَتَعَصَّبْ لِشَيْءٍ مِنْهَا",
+      "ref": "[شرح أصول الاعتقاد، ١/٧٢]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Most Direct Path to Paradise",
+      "speaker": "Shādh ibn Yaḥyā",
+      "meta": "(d. 150 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "There is no path more direct to Paradise than the path of one who follows the Sunnah (al-āthār).",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/98]"
+    },
+    "id": {
+      "heading": "Jalan Terlurus Menuju Surga",
+      "speaker": "Syādz bin Yaḥyā",
+      "meta": "(w. 150 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Tidak ada jalan yang lebih lurus menuju Surga selain jalan orang yang mengikuti Sunnah (al-āthār).",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/98]"
+    },
+    "ar": {
+      "heading": "أقصد طريق إلى الجنة",
+      "speaker": "شاذ بن يحيى",
+      "meta": "(ت. ١٥٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "لَيْسَ طَرِيقٌ أَقْصَدَ إِلَى الْجَنَّةِ مِنْ طَرِيقِ مَنْ سَلَكَ الْآثَارَ",
+      "ref": "[شرح أصول الاعتقاد، ١/٩٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The True Jamā‘ah",
+      "speaker": "‘Abdullāh ibn Mas‘ūd",
+      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "The majority of the community is the one that separates from Al-Jamā‘ah. The true Jamā‘ah is that which conforms to obedience to Allāh, even if you are alone.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/121]"
+    },
+    "id": {
+      "heading": "Hakikat 'Al-Jamā‘ah'",
+      "speaker": "‘Abdullāh bin Mas‘ūd",
+      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Mayoritas masyarakat adalah orang-orang yang memisahkan diri dari Al-Jamā‘ah. Al-Jamā‘ah yang sejati adalah kelompok yang taat kepada Allah, meskipun engkau sendirian.",
+      "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/121]"
+    },
+    "ar": {
+      "heading": "حقيقة الجماعة",
+      "speaker": "عبد الله بن مسعود",
+      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "إِنَّ جُمْهُورَ الْجَمَاعَةِ هِيَ الَّتِي تُفَارِقُ الْجَمَاعَةَ، إِنَّمَا الْجَمَاعَةُ مَا وَافَقَ طَاعَةَ اللَّهِ وَإِنْ كُنْتَ وَحْدَكَ",
+      "ref": "[شرح أصول الاعتقاد، ١/١٢١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Shyness and Arrogance",
+      "speaker": "Mujāhid",
+      "meta": "(d. 104 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Neither the shy nor the arrogant will learn knowledge.",
+      "ref": "Al-Bukhārī, 1/38]"
+    },
+    "id": {
+      "heading": "Malu dan Sombong",
+      "speaker": "Mujāhid",
+      "meta": "(w. 104 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Tidak akan memperoleh ilmu baik orang yang pemalu maupun orang yang sombong.",
+      "ref": "[HR. Al-Bukhārī, 1/38]"
+    },
+    "ar": {
+      "heading": "الخجل والتكبر",
+      "speaker": "مجاهد",
+      "meta": "(ت. ١٠٤ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "لَا يَتَعَلَّمُ الْعِلْمَ مُسْتَحْيٍ وَلَا مُسْتَكْبِرٌ",
+      "ref": "[رواه البخاري، ١/٣٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Gentleness",
+      "speaker": "Ash-Sha‘bī",
+      "meta": "(d. 104 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "He whose face is gentle, his knowledge is gentle.",
+      "ref": "[Ad-Dārimī, 568]"
+    },
+    "id": {
+      "heading": "Kelembutan",
+      "speaker": "Asy-Sya‘bī",
+      "meta": "(w. 104 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Barangsiapa berwajah lembut, maka ilmunya pun lembut.",
+      "ref": "[HR. ad-Dārimī, no. 568]"
+    },
+    "ar": {
+      "heading": "رق الوجه",
+      "speaker": "الشعبي",
+      "meta": "(ت. ١٠٤ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "مَنْ رَقَّ وَجْهُهُ، رَقَّ عِلْمُهُ",
+      "ref": "[رواه الدارمي، ٥٦٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "True Knowledge",
+      "speaker": "‘Abdullāh ibn Mas‘ūd",
+      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "Knowledge is not by abundant narration, rather it is khashyah (fear of Allāh).",
+      "ref": "[Az-Zuhd, p. 198]"
+    },
+    "id": {
+      "heading": "Ilmu yang Sebenarnya",
+      "speaker": "‘Abdullāh bin Mas‘ūd",
+      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Ilmu itu bukanlah dengan banyaknya riwayat, melainkan hanyalah rasa takut (khasyyah) kepada Allah.",
+      "ref": "[Az-Zuhd, h. 198]"
+    },
+    "ar": {
+      "heading": "حقيقة العلم",
+      "speaker": "عبد الله بن مسعود",
+      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "ليس العلم بكثرة الرواية، وإنما هو الخشية.",
+      "ref": "[الزهد، ص. ١٩٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Call of Knowledge",
+      "speaker": "‘Alī ibn Abī Ṭālib",
+      "meta": "(d. 40 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "Knowledge calls out to action; if it responds, [it stays], and otherwise it departs.",
+      "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, p. 35]"
+    },
+    "id": {
+      "heading": "Seruan Ilmu",
+      "speaker": "‘Alī bin Abī Ṭālib",
+      "meta": "(w. 40 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Ilmu menyeru kepada amal; jika amal menyambutnya [ia pun menetap], dan jika tidak, ia pun pergi.",
+      "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, h. 35]"
+    },
+    "ar": {
+      "heading": "هتف العلم",
+      "speaker": "علي بن أبي طالب",
+      "meta": "(ت. ٤٠ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "هتف العلم بالعمل، فإن أجابه، وإلا ارتحل.",
+      "ref": "[اقتضاء العلم العمل، ص. ٣٥]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Unacted-Upon Knowledge",
+      "speaker": "Abū Hurayrah",
+      "meta": "(d. 59 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "The likeness of knowledge that is not acted upon is like a treasure from which nothing is spent in the path of Allāh, Mighty and Majestic.",
+      "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, p. 24]"
+    },
+    "id": {
+      "heading": "Ilmu yang Tidak Diamalkan",
+      "speaker": "Abū Hurairah",
+      "meta": "(w. 59 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Perumpamaan ilmu yang tidak diamalkan adalah seperti harta simpanan yang tidak dinafkahkan di jalan Allah ‘Azza wa Jalla.",
+      "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, h. 24]"
+    },
+    "ar": {
+      "heading": "مثل علم لا يعمل به",
+      "speaker": "أبو هريرة",
+      "meta": "(ت. ٥٩ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "مثل علم لا يعمل به كمثل كنز لا ينفق منه في سبيل الله ﷻ.",
+      "ref": "[اقتضاء العلم العمل، ص. ٢٤]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Stages of Knowledge",
+      "speaker": "‘Abdullāh ibn al-Mubārak",
+      "meta": "(d. 181 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "The beginning of knowledge is intention, then listening, then understanding, then memorization, then acting upon it, and then spreading it.",
+      "ref": "[Jāmi‘ Bayān al-‘Ilm wa Faḍlih, 1/476]"
+    },
+    "id": {
+      "heading": "Tingkatan dalam Menuntut Ilmu",
+      "speaker": "‘Abdullāh bin al-Mubārak",
+      "meta": "(w. 181 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Awal mula ilmu adalah niat, kemudian mendengarkan, lalu memahami, lalu menghafal, lalu mengamalkan, dan kemudian menyebarkannya.",
+      "ref": "[Jāmi‘ Bayān al-‘Ilm wa Faḍlih, 1/476]"
+    },
+    "ar": {
+      "heading": "مراتب طلب العلم",
+      "speaker": "عبد الله بن المبارك",
+      "meta": "(ت. ١٨١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "أول العلم النية ثم الاستماع ثم الفهم ثم الحفظ ثم العمل ثم النشر.",
+      "ref": "[جامع بيان العلم وفضله، ١/٤٧٦]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Increase in Knowledge Without Guidance",
+      "speaker": "It was said",
+      "meta": "",
+      "verb": "",
+      "text": "Whoever increases in knowledge without increasing in guidance only increases in distance from Allāh; and whoever increases in knowledge without increasing in zuhd in this world only increases in distance from Allāh.",
+      "ref": "[Reported from the Salaf]"
+    },
+    "id": {
+      "heading": "Bertambah Ilmu Tanpa Hidayah",
+      "speaker": "Dikatakan",
+      "meta": "",
+      "verb": "",
+      "text": "Barang siapa bertambah ilmunya namun tidak bertambah hidayahnya, maka ia tidak bertambah di sisi Allah melainkan semakin jauh; dan barang siapa bertambah ilmunya namun tidak bertambah zuhudnya di dunia, maka ia tidak bertambah dari Allah melainkan semakin jauh.",
+      "ref": "[Dinukil dari para Salaf]"
+    },
+    "ar": {
+      "heading": "زيادة العلم بلا هداية",
+      "speaker": "قيل",
+      "meta": "",
+      "verb": "",
+      "text": "من زاد علمه ولم يزد هدى فلم يزد عند الله إلا بعدا. ومن ازداد علما ولم يزدد في الدنيا زهدا لم يزدد من الله إلا بعدا.",
+      "ref": "[مما قيل عن السلف]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Hold Fast to the Sunnah, Athar, and Ḥadīth",
+      "speaker": "Aḥmad ibn Ḥanbal",
+      "meta": "(d. 241 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Upon you is the Sunnah, upon you is the athar, upon you is the ḥadīth; do not write down the opinion of so-and-so and so-and-so.",
+      "ref": "[Ṭabaqāt al-Ḥanābilah, 1/120]"
+    },
+    "id": {
+      "heading": "Berpegang Teguh pada Sunnah, Atsar, dan Hadis",
+      "speaker": "Aḥmad bin Ḥanbal",
+      "meta": "(w. 241 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Wajib atas kalian berpegang pada Sunnah, wajib atas kalian berpegang pada atsar, wajib atas kalian berpegang pada hadis; janganlah kalian menulis pendapat si fulan dan si fulan.",
+      "ref": "[Ṭabaqāt al-Ḥanābilah, 1/120]"
+    },
+    "ar": {
+      "heading": "التمسك بالسنة والأثر والحديث",
+      "speaker": "الإمام أحمد بن حنبل",
+      "meta": "(ت. ٢٤١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "عليكم بالسنة، عليكم بالأثر، عليكم بالحديث، لا تكتبوا رأي فلان ورأي فلان.",
+      "ref": "[طبقات الحنابلة، ١/١٢٠]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Making Du‘ā’ for the Imām (Ruler)",
+      "speaker": "Al-Fuḍayl bin ‘Iyāḍ",
+      "meta": "(d. 187 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "If I had an answered du‘ā’, I would not make it except for the Imām. Whenever I make it for myself, it does not go beyond me, and whenever I make it for the Imām—meaning it becomes general—the rectification of the Imām is the rectification of the servants and the lands.",
+      "ref": "[Ḥilyat al-Awliyā’, 8/91–92]"
+    },
+    "id": {
+      "heading": "Mendoakan Imām (Pemimpin)",
+      "speaker": "Al-Fuḍail bin ‘Iyāḍ",
+      "meta": "(w. 187 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Seandainya aku memiliki satu doa yang mustajab, niscaya aku tidak akan menjadikannya melainkan untuk pemimpin (imām). Apabila aku memanjatkannya untuk diriku sendiri, manfaatnya tidak melampaui diriku; dan apabila aku memanjatkannya untuk pemimpin—yakni manfaatnya merata—maka kebaikan pemimpin adalah kebaikan bagi para hamba dan negeri.",
+      "ref": "[Ḥilyat al-Awliyā’, 8/91–92]"
+    },
+    "ar": {
+      "heading": "الدعاء للإمام",
+      "speaker": "الفضيل بن عياض",
+      "meta": "(ت. ١٨٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "لو أن لي دعوة مستجابة ما صيرتها إلا في الإمام؛ متى ما صيرتها في نفسي لم تجاوزني، ومتى صيرتها في الإمام فصلاح الإمام صلاح العباد والبلاد.",
+      "ref": "[حلية الأولياء، ٨/٩١–٩٢]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Bitterness of Learning and the Humiliation of Ignorance",
+      "speaker": "Imām Muḥammad ibn Idrīs Ash-Shāfi‘ī",
+      "meta": "(d. 204 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Whoever does not taste the bitterness of learning for an hour will swallow the humiliation of ignorance his whole life; and whoever misses learning during his youth, say four takbīrs over him for his demise.",
+      "ref": "[Reported from Imām ash-Shāfi‘ī]"
+    },
+    "id": {
+      "heading": "Pahitnya Belajar dan Hinanya Kebodohan",
+      "speaker": "Imam Muḥammad bin Idrīs Asy-Syāfi‘ī",
+      "meta": "(w. 204 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Barang siapa tidak merasakan pahitnya belajar walau sesaat, ia akan menelan hinanya kebodohan sepanjang hidupnya; dan barang siapa luput belajar di masa mudanya, maka bertakbirlah empat kali atasnya karena wafatnya.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "مر التعلم وذل الجهل",
+      "speaker": "الإمام محمد بن إدريس الشافعي",
+      "meta": "(ت. ٢٠٤ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ومن لم يذق مر التعلم ساعةً تجرع ذل الجهل طول حياته؛ ومن فاته التعليم وقت شبابه فكبر عليه أربعا لوفاته.",
+      "ref": "[منقول عنه]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Worship in Youth and Wisdom in Old Age",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(d. 110 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Whoever excels in worshipping Allāh in his youth, Allāh, Blessed and Exalted, will grant him wisdom when he reaches old age.",
+      "ref": "[Al-Mujālasah wa Jawāhir al-‘Ilm, 2/190]"
+    },
+    "id": {
+      "heading": "Ibadah di Masa Muda dan Hikmah di Masa Tua",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(w. 110 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Barang siapa memperbaiki ibadahnya kepada Allah di masa mudanya, maka Allah Tabārak wa Ta‘ālā akan menganugerahkannya hikmah ketika ia lanjut usia.",
+      "ref": "[Al-Mujālasah wa Jawāhir al-‘Ilm, 2/190]"
+    },
+    "ar": {
+      "heading": "عبادة في صفر السن حكمة عند كبره",
+      "speaker": "الحسن البصري",
+      "meta": "(ت. ١١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "من أحسن عبادة الله في شبيبته؛ لقاه الله تبارك وتعالى الحكمة عند كبر سنه.",
+      "ref": "[المجالسة وجواهر العلم، ٢/١٩٠]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Aim of Knowledge",
+      "speaker": "Abū Ḥātim",
+      "meta": "(d. 277 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "A person of sound intellect does not occupy himself with seeking knowledge except with the intention of acting upon it, for whoever pursues it for other than what we have described increases in pride and arrogance while abandoning and wasting action.",
+      "ref": "[Rawḍat al-‘Uqalā’, p. 35]"
+    },
+    "id": {
+      "heading": "Tujuan Ilmu",
+      "speaker": "Abū Ḥātim",
+      "meta": "(w. 277 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Orang yang berakal tidak menyibukkan diri dalam menuntut ilmu melainkan dengan maksud mengamalkannya, karena siapa yang mencarinya selain karena tujuan tersebut akan bertambah sombong dan angkuh serta meninggalkan dan menyia-nyiakan amal.",
+      "ref": "[Rawḍat al-‘Uqalā’, h. 35]"
+    },
+    "ar": {
+      "heading": "قصد العلم",
+      "speaker": "أبو حاتم",
+      "meta": "(ت. ٢٧٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "العاقل لا يشتغل في طلب العلم إلا وقصده العمل به؛ لأن من سعى فيه لغير ما وصفنا ازداد فخرا وتجبرا وللعمل تركا وتضييعا.",
+      "ref": "[روضة العقلاء، ص. ٣٥]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Greatest Reward",
+      "speaker": "‘Umar, the freed slave of Ghufrah",
+      "meta": "may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "When the veil is lifted for the people on the Day of Resurrection, revealing the rewards of their deeds, they will not see any deed with a greater reward than the remembrance of Allāh. Then some people will be filled with regret and say: 'There was nothing easier for us than remembering Allāh.'",
+      "ref": "[Al-Wābil aṣ-Ṣayyib, p. 78]"
+    },
+    "id": {
+      "heading": "Ganjaran Terbesar",
+      "speaker": "‘Umar, maulā Ghufrah",
+      "meta": "semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Apabila disingkapkan penutup bagi manusia pada Hari Kiamat tentang pahala amal-amal mereka, mereka tidak melihat suatu amal yang lebih utama pahalanya daripada zikir, lalu menyesallah sebagian kaum dan berkata: 'Tidak ada sesuatu pun yang lebih mudah bagi kami daripada zikir.'",
+      "ref": "[Al-Wābil aṣ-Ṣayyib, h. 78]"
+    },
+    "ar": {
+      "heading": "اعظم الجزاء",
+      "speaker": "عمر مولى غفرة",
+      "meta": "رحمه الله،",
+      "verb": "قال:",
+      "text": "إذا انكشف الغطاء للناس يوم القيامة عن ثواب أعمالهم، لم يروا عملًا أفضل ثوابًا من الذكر، فيتحسَّر عند ذلك أقوام، فيقولون: ما كان شيء أيسر علينا من الذكر.",
+      "ref": "[الوابل الصيب، ص. ٧٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Heart as a Bird",
+      "speaker": "Ibn Al-Qayyim",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "The heart, in its journey to Allāh, Majestic is He, is like that of a bird: love is its head, and fear and hope are its two wings. When the head and two wings are sound, the bird flies gracefully. If the head is severed, the bird dies; if the bird loses one of its wings, it then becomes a target for every hunter or predator.",
+      "ref": "[Madārij as-Sālikīn, 1/390]"
+    },
+    "id": {
+      "heading": "Hati Seperti Burung",
+      "speaker": "Ibnul Qayyim",
+      "meta": "(w. 751 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Hati dalam perjalanannya menuju Allah ‘Azza wa Jalla ibarat seekor burung: cinta adalah kepalanya, sedangkan takut dan harap adalah kedua sayapnya. Jika kepala dan kedua sayapnya sehat, burung itu terbang dengan indah. Jika kepalanya terputus, burung itu mati; dan jika kehilangan salah satu sayapnya, ia menjadi sasaran setiap pemburu atau binatang pemangsa.",
+      "ref": "[Madārij as-Sālikīn, 1/390]"
+    },
+    "ar": {
+      "heading": "القلب كالطائر",
+      "speaker": "ابن القيم",
+      "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "القلب في سيره إلى الله عز وجل بمنزلة الطائر؛ فالمحبة رأسه، والخوف والرجاء جناحاه، فمتى سلم الرأس والجناحان فالطائر جيد الطيران، ومتى قطع الرأس فموت الطائر، ومتى فقد الجناحان فإنه معرض لكل صائد وكاسر.",
+      "ref": "[مدارج السالكين، ١/٣٩٠]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Grief",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(d. 110 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "If a servant’s sins become numerous and he has no deeds that will expiate them, Allāh afflicts him with worries and grief, making them an expiation for his sins.",
+      "ref": "[Aḥsan aṣ-Ṣāliḥīn, 2957]"
+    },
+    "id": {
+      "heading": "Kesedihan",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(w. 110 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Apabila dosa seorang hamba telah banyak dan tidak ada pada amalnya sesuatu yang menghapuskannya, maka ditimpakan kepadanya kesedihan dan gundah sehingga menjadi kafarat bagi dosa-dosanya.",
+      "ref": "[Aḥsan aṣ-Ṣāliḥīn, 2957]"
+    },
+    "ar": {
+      "heading": "الحزن",
+      "speaker": "الحسن البصري",
+      "meta": "(ت. ١١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "إذا كثرت ذنوب العبد فلم يكن في عمله ما يكفرها سُلِّط عليه الغموم فتكون كفارةً لذنوبه.",
+      "ref": "[أحسن الصالحين، ٢٩٥٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Three Signs of Sincerity",
+      "speaker": "Dhū al-Nūn",
+      "meta": "(d. 245 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Three things are among the signs of sincerity: equalness of praise and blame from the general people, forgetting to see deeds within deeds, and seeking the reward of the deed in the Hereafter.",
+      "ref": "[Bustān al-‘Ārifīn, p. 27]"
+    },
+    "id": {
+      "heading": "Tiga Tanda Keikhlasan",
+      "speaker": "Dzū an-Nūn",
+      "meta": "(w. 245 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Tiga hal termasuk tanda keikhlasan: sama saja pujian dan celaan dari orang banyak, lupa melihat amal di dalam amal, serta mengharapkan balasan amal di akhirat.",
+      "ref": "[Bustān al-‘Ārifīn, h. 27]"
+    },
+    "ar": {
+      "heading": "ثلاث من علامات الإخلاص",
+      "speaker": "ذو النون",
+      "meta": "(ت. ٢٤٥ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ثلاث من علامات الإخلاص: استواء المدح والذم من العامة، ونسيان رؤية الأعمال في الأعمال، واقتضاء ثواب العمل في الآخرة.",
+      "ref": "[بستان العارفين، ص. ٢٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Virtue of the Qur’ān and Knowledge",
+      "speaker": "An-Nawawī",
+      "meta": "(d. 676 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "It is recommended to remind him of the virtue of that so it becomes a cause for his energy and increased desire, detaches him from the worldly life, turns him away from relying on it or being deluded by it, and reminds him of the virtue of occupying oneself with the Qur’ān and other sacred sciences, for that is the path of the gnostics and righteous servants of Allāh, and that is the rank of the Prophets, peace be upon them.",
+      "ref": "[At-Tibyān, p. 39]"
+    },
+    "id": {
+      "heading": "Keutamaan Al-Qur’an dan Ilmu",
+      "speaker": "An-Nawawī",
+      "meta": "(w. 676 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Sepatutnya diingatkan kepadanya keutamaan hal tersebut agar menjadi pendorong semangat dan bertambahnya keinginan, menjadikannya zuhud terhadap dunia, memalingkannya dari bersandar atau terpedaya dengannya, serta mengingatkan keutamaan menyibukkan diri dengan Al-Qur’an dan ilmu-ilmu syar‘i lainnya, karena itulah jalan orang-orang yang mengenal Allah dan hamba-hamba-Nya yang saleh, serta kedudukan para Nabi ‘alayhimus salām.",
+      "ref": "[At-Tibyān, h. 39]"
+    },
+    "ar": {
+      "heading": "فضل القرآن والعلم",
+      "speaker": "النووي",
+      "meta": "(ت. ٦٧٦ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "وينبغي أن يذكره فضيلة ذلك ليكون سببا في نشاطه وزيادة في رغبته، ويزهده في الدنيا ويصرفه عن الركون إليها والاغترار بها، ويذكره فضيلة الاشتغال بالقرآن وسائر العلوم الشرعية، وهو طريق العارفين وعباد الله الصالحين، وأن ذلك رتبة الأنبياء عليهم الصلاة والسلام.",
+      "ref": "[التبيان، ص. ٣٩]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Humility of a Scholar Before Allāh",
+      "speaker": "Ayyūb As-Sakhtiyānī",
+      "meta": "(d. 131 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "It was fitting for a scholar to place dust upon his head out of humility before Allāh.",
+      "ref": "[Al-Muṣannaf by Ibn Abī Shaybah, 20/101, no. 38426]"
+    },
+    "id": {
+      "heading": "Kerendahan Hati Seorang ‘Ālim di Hadapan Allah",
+      "speaker": "Ayyūb As-Sakhtiyānī",
+      "meta": "(w. 131 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Sepatutnya seorang yang berilmu meletakkan debu di atas kepalanya sebagai bentuk tawaduk kepada Allah.",
+      "ref": "[Al-Muṣannaf karya Ibn Abī Syaibah, 20/101, no. 38426]"
+    },
+    "ar": {
+      "heading": "تذلل العالم أمام الله",
+      "speaker": "أيوب السختياني",
+      "meta": "(ت. ١٣١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "كان ينبغي للعالم أن يضع التراب على رأسه تواضعا للَّه.",
+      "ref": "[المصنف لابن أبي شيبة، ٢٠/١٠١، برقم ٣٨٤٢٦]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Intention in Seeking Knowledge",
+      "speaker": "Sufyān Ath-Thawrī",
+      "meta": "(d. 161 AH), may Allāh be pleased with them,",
+      "verb": "said:",
+      "text": "We sought knowledge for other than Allāh, yet it refused to be except for Allāh.",
+      "ref": "[Reported from him]"
+    },
+    "id": {
+      "heading": "Niat dalam Menuntut Ilmu",
+      "speaker": "Sufyān Ats-Tsawrī",
+      "meta": "(w. 161 H), semoga Allah meridai mereka,",
+      "verb": "berkata:",
+      "text": "Kami menuntut ilmu bukan karena Allah, lalu ilmu itu enggan menjadi melainkan karena Allah.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "النية في طلب العلم",
+      "speaker": "سفيان الثوري",
+      "meta": "(ت. ١٦١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": " طلبنا العلم لغير الله فأبى أن يكون إلا لله",
+      "ref": "[منقول عنه]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Who Do We Take Knowledge From?",
+      "speaker": "An-Nawawī",
+      "meta": "(d. 676 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Knowledge should not be taken except from one whose competence is established, whose religious commitment is apparent, whose knowledge is verified, and whose integrity is well known. And Mālik ibn Anas and others among the Salaf said: 'This knowledge is religion, so look closely at whom you take your religion from.'",
+      "ref": "[At-Tibyān, p. 47]"
+    },
+    "id": {
+      "heading": "Dari Siapa Kita Mengambil Ilmu?",
+      "speaker": "An-Nawawī",
+      "meta": "(w. 676 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ilmu tidak diambil kecuali dari orang yang telah jelas kelayakannya, tampak keagamaannya, kokoh pengetahuannya, dan terkenal penjagaan dirinya. Mālik bin Anas dan para salaf lainnya berkata: 'Ilmu ini adalah agama, maka perhatikanlah dari siapa kalian mengambil agama kalian.'",
+      "ref": "[At-Tibyān, h. 47]"
+    },
+    "ar": {
+      "heading": "ممن نتلقى العلم؟",
+      "speaker": "النووي",
+      "meta": "(ت. ٦٧٦ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ولا يتعلم إلا ممن تكملت أهليته وظهرت ديانته وتحققت معرفته واشتهرت صيانته؛ فقد قال مالك بن أنس وغيره من السلف: هذا العلم دين فانظروا عمن تأخذون دينكم.",
+      "ref": "[التبيان، ص. ٤٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Reverence Before One’s Teacher",
+      "speaker": "Ar-Rabī‘ ibn Sulaymān",
+      "meta": "(d. 270 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "I did not dare to drink water while Ash-Shāfi‘ī was looking at me, out of awe/reverence for him.",
+      "ref": "[Manāqib ash-Shāfi‘ī, 2/145]"
+    },
+    "id": {
+      "heading": "Adab terhadap Guru",
+      "speaker": "Ar-Rabī‘ bin Sulaimān",
+      "meta": "(w. 270 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Aku tidak berani minum air sementara Asy-Syāfi‘ī memandangku, karena segan (wibawa) kepadanya.",
+      "ref": "[Manāqib asy-Syāfi‘ī, 2/145]"
+    },
+    "ar": {
+      "heading": "ما اجترأت أن أشرب الماء والشافعي ينظر إلي هيبة له",
+      "speaker": "الربيع بن سليمان",
+      "meta": "(ت. ٢٧٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ما اجترأت أن أشرب الماء والشافعي ينظر إلي هيبة له.",
+      "ref": "[مناقب الشافعي، ٢/١٤٥]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Curing Self-Admiration and Envy",
+      "speaker": "An-Nawawī",
+      "meta": "(d. 676 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "The way to repel self-admiration is to remind oneself that whatever one has attained was not by one’s own strength or power, but rather a grace from Allāh, and one should not admire something he did not invent himself that Allāh placed in him. And the way to repel envy is to know that Allāh’s wisdom dictated placing that virtue in the other person.",
+      "ref": "[At-Tibyān, p. 52]"
+    },
+    "id": {
+      "heading": "Mengobati ‘Ujub dan Hasad",
+      "speaker": "An-Nawawī",
+      "meta": "(w. 676 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Cara menolak ‘ujub adalah mengingatkan diri sendiri bahwa apa yang ia capai bukan karena daya dan kekuatannya, melainkan karunia dari Allah, dan tidak sepatutnya ia mengagumi sesuatu yang tidak ia ciptakan sendiri melainkan Allah yang menanamkannya. Dan cara menolak hasad adalah mengetahui bahwa hikmah Allah menghendaki pemberian keutamaan tersebut kepada orang lain.",
+      "ref": "[At-Tibyān, h. 52]"
+    },
+    "ar": {
+      "heading": "وطريقه في نفي العجب والحسد",
+      "speaker": "النووي",
+      "meta": "(ت. ٦٧٦ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "وطريقه في نفي العجب أن يذكر نفسه أنه لم يحصل ما حصله بحوله وقوته وإنما هو فضل من الله، ولا ينبغي أن يعجب بشيء لم يخترعه بل أودعه الله تعالى فيه؛ وطريقه في نفي الحسد أن يعلم أن حكمة الله تعالى اقتضت جعل هذه الفضيلة في هذا.",
+      "ref": "[التبيان، ص. ٥٢]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Qualities of the People of the Qur’ān",
+      "speaker": "‘Abdullāh ibn Mas‘ūd",
+      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "verb": "said:",
+      "text": "The carrier of the Qur’ān should be known by his night when people are sleeping, by his day when people are not fasting, by his sorrow when people are rejoicing, by his weeping when people are laughing, by his silence when people are mingling heedlessly, and by his humility when people are strutting in pride. He should be tearful, sorrowful, forbearing, wise, and quiet, not loud, shouting, or harsh.",
+      "ref": "[Al-Muṣannaf, 20/73, no. 38323]"
+    },
+    "id": {
+      "heading": "Sifat-Sifat Ahlul Qur’an",
+      "speaker": "‘Abdullāh bin Mas‘ūd",
+      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Sepatutnya penghafal/pembawa Al-Qur’an dikenal melalui malamnya ketika manusia sedang tidur, siangnya ketika manusia tidak berpuasa, kesedihannya ketika manusia bergembira, tangisannya ketika manusia tertawa, diamnya ketika manusia larut dalam pembicaraan kosong, dan kekhusyukannya ketika manusia menyombongkan diri. Hendaklah ia penyedih, penyantun, bijaksana, dan pendiam, bukan orang yang berteriak-teriak, gaduh, atau keras perangainya.",
+      "ref": "[Al-Muṣannaf, 20/73, no. 38323]"
+    },
+    "ar": {
+      "heading": "صفات أهل القرآن",
+      "speaker": "عبد الله بن مسعود",
+      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "verb": "قال:",
+      "text": "ينبغي لحامل القرآن أن يُعرف بليله إذا الناس نائمون، وبنهاره إذا الناس مفطرون، وبحزنه إذا الناس يفرحون، وببكائه إذا الناس يضحكون، وبصمته إذا الناس يخلّطون، وبخشوعه إذا الناس يختالون، وينبغي لحامل القرآن أن يكون باكيا محزونا حليما حكيما سكيتا، ولا ينبغي لحامل القرآن أن يكون لا صخابا ولا صياحا ولا حديدا.",
+      "ref": "[المصنف، ٢٠/٧٣، برقم ٣٨٣٢٣]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Sleeping Till Dawn",
+      "speaker": "Some of the memorizers of the Qur’ān",
+      "meta": "may Allāh have mercy upon them,",
+      "verb": "said:",
+      "text": "I marvel at a body and at health, and at a young man who sleeps until dawn while death’s sudden snatching is not secure in the darkness of night when it travels.",
+      "ref": "[Tārīkh Dimashq, 49/55]"
+    },
+    "id": {
+      "heading": "Tidur Hingga Subuh",
+      "speaker": "Sebagian penghafal Al-Qur’an",
+      "meta": "semoga Allah merahmati mereka,",
+      "verb": "berkata:",
+      "text": "Aku heran melihat tubuh dan kesehatan, serta pemuda yang tidur hingga subuh padahal sambaran kematian tidak pernah aman di kegelapan malam ketika ia berjalan.",
+      "ref": "[Tārīkh Dimasyq, 49/55]"
+    },
+    "ar": {
+      "heading": "النوم حتى الفجر",
+      "speaker": "بعض حفاظ القرآن",
+      "meta": "رحمه الله،",
+      "verb": "قال:",
+      "text": "عجبت من جسم ومن صحة * ومن فتى نام إلى الفجر والموت لا تؤمن خطفاته * في ظلم الليل إذا يسري.",
+      "ref": "[تاريخ دمشق، ٤٩/٥٥]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Reflecting Upon the Qur'ān",
+      "speaker": "An-Nawawī",
+      "meta": "(d. 676 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "A group of the Salaf spent the night reciting a single verse, reflecting upon it and repeating it until morning, and groups among the Salaf swooned upon recitation while others died while reciting.",
+      "ref": "[At-Tibyān, p. 83]"
+    },
+    "id": {
+      "heading": "Mentadaburi Al-Qur'an",
+      "speaker": "An-Nawawī",
+      "meta": "(w. 676 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Sebagian kaum salaf bermalam membaca satu ayat, mentadaburinya dan mengulang-ulangnya hingga pagi, dan sebagian dari mereka jatuh pingsan saat membaca serta ada yang wafat ketika sedang membaca.",
+      "ref": "[At-Tibyān, h. 83]"
+    },
+    "ar": {
+      "heading": "تدبر القرآن",
+      "speaker": "النووي",
+      "meta": "(ت. ٦٧٦ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "وقد بات جماعة من السلف يتلون آية واحدة يتدبرونها ويرددونها إلى الصباح، وقد صعق جماعة من السلف عند القراءة ومات جماعات حال القراءة.",
+      "ref": "[التبيان، ص. ٨٣]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Remedies for the Heart",
+      "speaker": "Ibrāhīm Al-Khawwāṣ",
+      "meta": "(d. 291 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "The medicine for the heart consists of five things: reciting the Qur’ān with reflection, an empty stomach, night prayer, humble supplication at pre-dawn, and sitting in the company of the righteous.",
+      "ref": "[Ḥilyat Al-Awliya', 10/327]"
+    },
+    "id": {
+      "heading": "Obat bagi Hati",
+      "speaker": "Ibrāhīm Al-Khawwāṣ",
+      "meta": "(w. 291 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Obat hati ada lima perkara: membaca Al-Qur’an dengan tadabur, mengosongkan perut, shalat malam, merendahkan diri berdoa di waktu sahur, dan duduk bersama orang-orang saleh.",
+      "ref": "[Ḥilyat Al-Awliya', 10/327]"
+    },
+    "ar": {
+      "heading": "دواء القلب",
+      "speaker": "إبراهيم الخواص",
+      "meta": "(ت. ٢٩١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "دواء القلب خمسة أشياء: قراءة القرآن بالتدبر، وخلاء البطن، وقيام الليل، والتضرع عند السحر، ومجالسة الصالحين.",
+      "ref": "[حلية الأولياء، ١٠/٣٢٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Feeling Alienated",
+      "speaker": "Al-Fuḍayl ibn ibn ‘Iyāḍ",
+      "meta": "(d. 187 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Do not feel lonely or alienated on the paths of guidance because of the fewness of its people, and do not be deluded by the multitude of those who perish.",
+      "ref": "[At-Tabyīn, p. 331]"
+    },
+    "id": {
+      "heading": "Merasa Asing",
+      "speaker": "Al-Fuḍail bin ‘Iyāḍ",
+      "meta": "(w. 187 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Janganlah engkau merasa asing pada jalan-jalan hidayah karena sedikitnya orang yang menempuhnya, dan janganlah engkau terpedaya oleh banyaknya orang yang binasa.",
+      "ref": "[At-Tabyīn, h. 331]"
+    },
+    "ar": {
+      "heading": "الاستيحاش",
+      "speaker": "الفضيل بن عياض",
+      "meta": "(ت. ١٨٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "لَا تستوحش طرق الْهدى لقلَّة أَهلهَا وَلَا تغترن بِكَثْرَة الهالكين.",
+      "ref": "[التبيين، ص. ٣٣١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Riyā’, Shirk, and True Sincerity",
+      "speaker": "Al-Fuḍayl ibn ibn ‘Iyāḍ",
+      "meta": "(d. 187 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Abandoning a deed for the sake of people is riyā’, and doing a deed for the sake of people is shirk; and ikhlāṣ is for Allāh to deliver you from both of them.",
+      "ref": "[Reported from him]"
+    },
+    "id": {
+      "heading": "Riya, Syirik, dan Hakikat Ikhlas",
+      "speaker": "Al-Fuḍail bin ‘Iyāḍ",
+      "meta": "(w. 187 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Meninggalkan amal karena manusia adalah riya, dan beramal karena manusia adalah syirik; sedangkan ikhlas adalah Allah menyelamatkanmu dari keduanya.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "الرياء، الشرك، وحقيقة الإخلاص",
+      "speaker": "الفضيل بن عياض",
+      "meta": "(ت. ١٨٧ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "تَرْكُ الْعَمَلِ لِأَجْلِ النَّاسِ رِيَاءٌ، وَالْعَمَلُ لِأَجْلِ النَّاسِ شِرْكٌ، وَالْإِخْلَاصُ أَنْ يُخَلِّصَكَ اللَّهُ مِنْهُمَا.",
+      "ref": "[منقول عنه]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Defining Ikhlāṣ",
+      "speaker": "Sa‘īd ibn Jubayr",
+      "meta": "(d. 95 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Ikhlāṣ is for a servant to make his religion and his deed purely for Allāh, so that he neither associates partners with Him in his religion nor shows off with his deed.",
+      "ref": "[Reported from him]"
+    },
+    "id": {
+      "heading": "Makna Ikhlas",
+      "speaker": "Sa‘īd bin Jubair",
+      "meta": "(w. 95 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ikhlas adalah seorang hamba memurnikan agama dan amalnya bagi Allah, sehingga ia tidak menyekutukan-Nya dalam agamanya dan tidak berbuat riya dengan amalnya.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "تعريف الإخلاص",
+      "speaker": "سعيد بن جبير",
+      "meta": "(ت. ٩٥ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "الْإِخْلَاصُ أَنْ يُخْلِصَ الْعَبْدُ دِينَهُ وَعَمَلَهُ فَلَا يُشْرِكَ بِهِ فِي دِينِهِ وَلَا يُرَائِيَ بِعَمَلِهِ.",
+      "ref": "[منقول عنه]"
+    }
+  },
+  {
+    "en": {
+      "heading": "All Movements and Stillness Purely for Allāh Alone",
+      "speaker": "Sahl ibn ‘Abdullāh At-Tustarī",
+      "meta": "(d. 283 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "The discerning ones examined the definition of ikhlāṣ and found nothing other than this: that his movements and stillness, in secret and in public, be for Allāh alone without partner, mixed with nothing—neither from the self, nor desire, nor the worldly life.",
+      "ref": "[Al-Bayhaqī in aṣ-Ṣaghīr, 1/11, no. 8]"
+    },
+    "id": {
+      "heading": "Semua Gerak dan Diam Semata-Mata untuk Allah",
+      "speaker": "Sahl bin ‘Abdullāh At-Tustarī",
+      "meta": "(w. 283 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Orang-orang yang tajam pandangannya meneliti tafsir ikhlas dan tidak menemukan selain ini: bahwa gerak dan diamnya—baik secara sembunyi maupun terang-terangan—semata-mata karena Allah semata tanpa sekutu, tidak tercampuri apa pun, baik nafsu, hawa nafsu, maupun dunia.",
+      "ref": "[HR. Al-Baihaqī dalam aṣ-Ṣaghīr, 1/11, no. 8]"
+    },
+    "ar": {
+      "heading": "جميع الحركة والسكون لله",
+      "speaker": "سهل بن عبد الله التستري",
+      "meta": "(ت. ٢٨٣ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "نَظَرَ الْأَكْيَاسُ فِي تَفْسِيرِ الْإِخْلَاصِ فَلَمْ يَجِدُوا غَيْرَ هَذَا أَنْ تَكُونَ حَرَكَاتُهُ وَسُكُونُهُ فِي سِرِّهِ وَعَلَانِيَتِهِ لِلَّهِ وَحْدَهُ لَا شَرِيكَ لَهُ لَا يُمَازِجُهُ شَيْءٌ لَا نَفْسٌ وَلَا هَوًى وَلَا دُنْيَا.",
+      "ref": "[رواه البيهقي في الصغير، ١/١١، برقم ٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Definition of the Righteous Man",
+      "speaker": "An-Nawawī",
+      "meta": "(d. 676 AH), may Allāh have mercy upon him,",
+      "verb": "said in defining the righteous man:",
+      "text": "The righteous man is the one who fulfills the rights of Allāh, the Exalted, and the rights of the servants.",
+      "ref": "[At-Tibyān, p. 218]"
+    },
+    "id": {
+      "heading": "Definisi Orang yang Saleh",
+      "speaker": "An-Nawawī",
+      "meta": "(w. 676 H), semoga Allah merahmatinya,",
+      "verb": "berkata dalam mendefinisikan orang saleh:",
+      "text": "Orang yang saleh adalah orang yang menunaikan hak-hak Allah Ta‘ālā dan hak-hak sesama hamba.",
+      "ref": "[At-Tibyān, h. 218]"
+    },
+    "ar": {
+      "heading": "تعريف الصالح",
+      "speaker": "النووي",
+      "meta": "(ت. ٦٧٦ هـ)، رحمه الله،",
+      "verb": "قال في تعريف الرجل الصالح:",
+      "text": "الرجل الصالح هو القائم بحقوق الله تعالى وحقوق العباد.",
+      "ref": "[التبيان، ص. ٢١٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Best of Gifts and the Worst of Calamities",
+      "speaker": "Some of the Salaf",
+      "meta": "",
+      "verb": "said:",
+      "text": "The best of gifts is intellect, and the worst of calamities is ignorance.",
+      "ref": "[Al-Muntakhab, p. 53]"
+    },
+    "id": {
+      "heading": "Sebaik-Baik Pemberian dan Seburuk-Buruk Musibah",
+      "speaker": "Sebagian Salaf",
+      "meta": "",
+      "verb": "berkata:",
+      "text": "Sebaik-baik pemberian adalah akal, dan seburuk-buruk musibah adalah kebodohan.",
+      "ref": "[Al-Muntakhab, h. 53]"
+    },
+    "ar": {
+      "heading": "خير المواهب وشر المصائب",
+      "speaker": "بعض السلف",
+      "meta": "",
+      "verb": "قال:",
+      "text": "خير المواهب العقل، وشر المصائب الجهل.",
+      "ref": "[المنتخب، ص. ٥٣]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Consequence of Knowledge",
+      "speaker": "Shaykh al-Islām Ibn Taymiyyah",
+      "meta": "(d. 728 AH), may Allāh have mercy upon him,",
+      "verb": "said regarding the verse 'That is for whoever fears his Lord':",
+      "text": "This indicates that everyone who fears Allāh is a scholar, which is true, and it does not indicate that every scholar fears Him; however, since knowledge of Him necessitates khashyah when there is no opposing factor, its absence is evidence of weakness in the root, because if it were strong it would repel what opposes it.",
+      "ref": "[Majmū‘ al-Fatāwā, 7/539]"
+    },
+    "id": {
+      "heading": "Konsekuensi Ilmu",
+      "speaker": "Syaikhul Islām Ibnu Taimiyyah",
+      "meta": "(w. 728 H), semoga Allah merahmatinya,",
+      "verb": "berkata mengenai ayat 'yang demikian itu adalah bagi orang yang takut kepada Rabbnya':",
+      "text": "Ini menunjukkan bahwa setiap orang yang takut kepada Allah adalah orang berilmu, dan itu benar, namun tidak menunjukkan bahwa setiap orang berilmu takut kepada-Nya; akan tetapi karena ilmu tentang-Nya meniscayakan adanya rasa takut ketika tidak ada penghalang, maka ketiadaannya menjadi dalil lemahnya pangkal, karena seandainya kuat niscaya akan menolak penghalang tersebut.",
+      "ref": "[Majmū‘ al-Fatāwā, 7/539]"
+    },
+    "ar": {
+      "heading": "مقتضى العلم",
+      "speaker": "شيخ الإسلام ابن تيمية",
+      "meta": "(ت. ٧٢٨ هـ)، رحمه الله،",
+      "verb": "قال في الآية (ذلك لمن خشي ربه):",
+      "text": "هذا يدل على أن كل من خشي الله فهو عالم، وهو حق، ولا يدل على أن كل عالم يخشاه، لكن لما كان العلم به موجبا للخشية عند عدم المعارض كان عدمه دليلا على ضعف الأصل، إذ لو قوي لدفع المعارض.",
+      "ref": "[الفتاوى، ٧/٥٣٩]"
+    }
+  },
+  {
+    "en": {
+      "heading": "What is Knowledge?",
+      "speaker": "Ash-Shāfi‘ī",
+      "meta": "(d. 204 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Knowledge is not what is memorized; knowledge is what benefits.",
+      "ref": "[Ḥilyat Al-Awliya', 9/123]"
+    },
+    "id": {
+      "heading": "Apa Itu Ilmu?",
+      "speaker": "Asy-Syāfi‘ī",
+      "meta": "(w. 204 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ilmu bukanlah apa yang dihafal; ilmu adalah apa yang bermanfaat.",
+      "ref": "[Ḥilyat Al-Awliya', 9/123]"
+    },
+    "ar": {
+      "heading": "ما هو العلم؟",
+      "speaker": "الشافعي",
+      "meta": "(ت. ٢٠٤ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "ليس العلم ما حفظ، العلم ما نفع.",
+      "ref": "[حلية الأولياء، ٩/١٢٣]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Holding Firm to the Sunnah",
+      "speaker": "Shaykh Ṣāliḥ Al-Fawzān",
+      "meta": "may Allāh preserve him,",
+      "verb": "said:",
+      "text": "Tribulations are like a flood, and no one is saved from them except the one who holds firmly to the Sunnah, and you cannot hold firmly to the Sunnah unless you know it.",
+      "ref": "[Sharḥ Kitāb al-‘Ubūdiyyah, p. 3]"
+    },
+    "id": {
+      "heading": "Berpegang Teguh pada Sunnah",
+      "speaker": "Syaikh Ṣāliḥ Al-Fawzān",
+      "meta": "semoga Allah menjaganya,",
+      "verb": "berkata:",
+      "text": "Fitnah itu seperti banjir bandang, dan tidak ada yang selamat darinya melainkan orang yang berpegang teguh pada Sunnah, dan engkau tidak mungkin berpegang teguh pada Sunnah kecuali jika engkau mengetahuinya.",
+      "ref": "[Syarḥ Kitāb al-‘Ubūdiyyah, h. 3]"
+    },
+    "ar": {
+      "heading": "التمسك بالسنة",
+      "speaker": "الشيخ صالح الفوزان",
+      "meta": "حفظه الله تعالى،",
+      "verb": "قال:",
+      "text": "الفتن مثل الطوفان، ولا ينجى منها إلا المستمسك بالسنة، ولا يمكن أن تستمسك بالسنة إلا إذا عرفتها.",
+      "ref": "[شرح كتاب العبودية، ٣]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Procrastination",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(d. 110 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Beware of procrastination, for you are in your present day and not in your tomorrow.",
+      "ref": "[Reported from him]"
+    },
+    "id": {
+      "heading": "Menunda-Nunda",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(w. 110 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Waspadalah terhadap menunda-nunda, karena engkau berada pada harimu ini dan bukan pada esok harimu.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "التسويف",
+      "speaker": "الحسن البصري",
+      "meta": "(ت. ١١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "إِيَّاكَ وَالتَّسْوِيفَ؛ فَإِنَّكَ بِيَوْمِكَ وَلَسْتَ بِغَدِكَ.",
+      "ref": "[منقول عنه]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Learning Verses Along With Meaning and Action",
+      "speaker": "Aṭ-Ṭabarī",
+      "meta": "(d. 310 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "A man among us, when he learned ten verses, would not go beyond them until he knew their meanings and acted upon them.",
+      "ref": "[Reported from him]"
+    },
+    "id": {
+      "heading": "Mempelajari Ayat beserta Makna dan Pengamalannya",
+      "speaker": "Aṭ-Ṭabarī",
+      "meta": "(w. 310 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Seseorang di antara kami apabila mempelajari sepuluh ayat, ia tidak melampauinya hingga mengetahui maknanya dan mengamalkannya.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "تعلُّم الآيات وفهم معانيها والعمل بها",
+      "speaker": "الطبري",
+      "meta": "(ت. ٣١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "كَانَ الرَّجُلُ مِنَّا إِذَا تَعَلَّمَ عَشْرَ آيَاتٍ لَمْ يُجَاوِزْهُنَّ حَتَّى يَعْرِفَ مَعَانِيهُنَّ، وَالْعَمَلَ بِهِنَّ.",
+      "ref": "[منقول عنه]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Knowledge Is Traveled To",
+      "speaker": "Mālik ibn Anas",
+      "meta": "(d. 179 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Knowledge is traveled to and does not come on its own.",
+      "ref": "[Reported from him]"
+    },
+    "id": {
+      "heading": "Ilmu Didatangi dan Tidak Mendatangi",
+      "speaker": "Mālik bin Anas",
+      "meta": "(w. 179 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ilmu itu didatangi dan tidak mendatangi.",
+      "ref": "[Dinukil darinya]"
+    },
+    "ar": {
+      "heading": "العلم يؤتى ولا يأتي",
+      "speaker": "مالك بن أنس",
+      "meta": "(ت. ١٧٩ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "الْعِلْمُ يُؤْتَى وَلَا يَأْتِي.",
+      "ref": "[منقول عن]"
+    }
+  },
+  {
+    "en": {
+      "heading": "True Rest",
+      "speaker": "Aḥmad ibn Ḥanbal",
+      "meta": "(d. 241 AH), may Allāh have mercy upon him,",
+      "verb": "was asked, 'When does the servant find the taste of rest?' He said:",
+      "text": "With the very first foot that he places in Paradise.",
+      "ref": "[Ṭabaqāt al-Ḥanābilah, 1/292]"
+    },
+    "id": {
+      "heading": "Istirahat yang Sebenarnya",
+      "speaker": "Aḥmad ibn Ḥanbal",
+      "meta": "(w. 241 H), semoga Allah merahmatinya,",
+      "verb": "ditanya, 'Kapan seorang hamba merasakan nikmatnya istirahat?' Beliau menjawab:",
+      "text": "Pada langkah kaki pertama yang ia pijakkan di Surga.",
+      "ref": "[Ṭabaqāt al-Ḥanābilah, 1/292]"
+    },
+    "ar": {
+      "heading": "الراحة الحقيقية",
+      "speaker": "أحمد",
+      "meta": "(ت. ٢٤١ هـ)، رحمه الله،",
+      "verb": "سئل: متى يجد العبد طعم الراحة؟ فقال:",
+      "text": "عِنْدَ أَوَّلِ قَدَمٍ يَضَعُهَا فِي الْجَنَّةِ",
+      "ref": "[طبقات الحنابلة، ١/٢٩٢]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Three Days",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(d. 110 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "This world is only three days: yesterday has gone with all that it held, and tomorrow you may never reach it. So today is yours, so act in it!",
+      "ref": "[Az-Zuhd Al-Kabīr, 485]"
+    },
+    "id": {
+      "heading": "Tiga Hari",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(w. 110 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Dunia itu hanyalah tiga hari: kemarin telah pergi dengan semua yang ia miliki, dan esok hari engkau bisa jadi tidak dapatkan. Maka hari ini milikmu, maka beramalah di dalamnya!",
+      "ref": "[Az-Zuhd Al-Kabīr, no. 485]"
+    },
+    "ar": {
+      "heading": "ثلاثة أيام",
+      "speaker": "الحسن البصري",
+      "meta": "(ت. ١١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "الدنيا ثلاثة أيام، أما أمس فقد ذهب بما فيه، وأما غد فلعلك أن لا تدركه. فاليوم لك فاعمل فيه!",
+      "ref": "[الزهد الكبير، ٤٨٥]"
+    }
+  },
+  {
+    "en": {
+      "heading": "The Rational Person",
+      "speaker": "Ibn Al-Qayyim",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "How can someone be considered rational if they trade Paradise—with everything it contains—for the sake of a fleeting moment's desire?!",
+      "ref": "[Al-Fawā'id, p. 45]"
+    },
+    "id": {
+      "heading": "Orang yang Berakal",
+      "speaker": "Ibnul Qayyim",
+      "meta": "(w. 751 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Bagaimana mungkin seseorang dianggap berakal jika ia menjual surga dan segala isinya demi kesenangan sesaat?!",
+      "ref": "[Al-Fawā'id, h. 45]"
+    },
+    "ar": {
+      "heading": "العاقل",
+      "speaker": "ابن القيم",
+      "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "text": "كيف يكون عاقلا من باع الجنة بما فيها بشهوة ساعة؟!",
+      "ref": "[الفوائد، ص. ٤٥]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Standing in Front of Allāh",
+      "speaker": "Ibn Al-Qayyim",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "text": "A servant faces two encounters with Allāh: one while standing before Him in prayer, and another when meeting Him on the Day of Judgment. Whoever fulfills the requirements of the first encounter will find the second one made easier for them.",
+      "ref": "[Al-Fawā'id, p. 291]"
+    },
+    "id": {
+      "heading": "Berdiri di Hadapan Allah",
+      "speaker": "Ibnul Qayyim",
+      "meta": "(w. 751 H), semoga Allah merahmatinya,",
+      "text": "Seorang hamba akan mengalami dua pertemuan dengan Allah: satu saat berdiri di hadapan-Nya dalam salat, dan satu lagi saat bertemu dengan-Nya pada Hari Kiamat. Siapa pun yang memenuhi ketentuan bagi pertemuan pertama akan mendapati pertemuan kedua menjadi lebih mudah baginya.",
+      "ref": "[Al-Fawā'id, h. 291]"
+    },
+    "ar": {
+      "heading": "القيام أمام الله",
+      "speaker": "ابن القيم",
+      "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "text": "للعبد بين يدي الله موقفان: موقف بين يديه في الصلاة، وموقف بين يديه يوم لقائه. فمن قام بحق الموقف الأول هون عليه الموقف الآخر، ومن استهان بهذا الموقف ولم يوفه حقه شدد عليه ذلك الموقف",
+      "ref": "[الفوائد، ص. ٢٩١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "No Replacement",
+      "speaker": "Ibn Al-Qayyim",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "text": "For anything that a servant loses there is a replacement, but the one who loses Allāh will never find anything to replace Him.",
+      "ref": "[Ad-Dā' wa Ad-Dawā', p. 201]"
+    },
+    "id": {
+      "heading": "Tidak Ada Pengganti",
+      "speaker": "Ibnul Qayyim",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "text": "Untuk setiap hal yang hilang dari seorang hamba pasti ada penggantinya, tapi ia yang kehilangan Allah tidak akan pernah mendapatkan apa pun untuk menggantikan-Nya.",
+      "ref": "[Ad-Dā' wa Ad-Dawā', h. 201]"
+    },
+    "ar": {
+      "heading": "عدم العوض",
+      "speaker": "ابن القيم",
+      "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "text": "فمن كل شيء يفوت العبد عوض، وإذا فاته الله لم يعوض عنه شيء البتة.",
+      "ref": "[الداء والدواء، ص. ٢٠١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Blessed Knowledge",
+      "speaker": "Muqbil ibn Hādī al-Wādi‘ī",
+      "meta": "(d. 1422 AH), may Allāh have mercy upon him,",
+      "text": "If you wish for Allāh to bless your knowledge, you must be diligent in conveying it to others.",
+      "ref": "[Ghārat Al-Ashriṭah, 2/98]"
+    },
+    "id": {
+      "heading": "Ilmu yang Diberkahi",
+      "speaker": "Muqbil bin Hādī al-Wādi‘ī",
+      "meta": "(w. 1422 H), semoga Allah merahmatinya",
+      "text": "Jika engkau ingin Allah memberkahi ilmumu, maka engkau harus bersemangat untuk menyampaikannya.",
+      "ref": "[Ghārat Al-Asyriṭah, 2/98]"
+    },
+    "ar": {
+      "heading": "العلم المبارك",
+      "speaker": "مقبل بن هادي الوادعي",
+      "meta": "(ت. ١٤٢٢ هـ)، رحمه الله،",
+      "text": "إذا أردت أن يبارك الله لك في علمك، فعليك أن تحرص على تبليغه",
+      "ref": "[غارة الأشرطة، ٢/٩٨]"
+    }
+  }
+]
 }
