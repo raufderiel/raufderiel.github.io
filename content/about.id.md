@@ -3,6 +3,7 @@ title = 'Tentang'
 date = 2026-10-15
 draft = false
 omit_header_text = true
+description: "Perkenalan singkat mengenai pembuat situs ini."
 +++
 <h1 id="title">Tentang</h1>
 <div class="profile-card">

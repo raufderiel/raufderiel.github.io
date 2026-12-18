@@ -1,5 +1,6 @@
 ---
 title: "Home"
+description: "A three-language website for Islamic articles, motivations, and reflections, based upon the teachings of the Qur'ān and Sunnah."
 ---
 <h1><em>Assalamu'alaikum,</em></h1>
 <div class="card-row">

@@ -3,14 +3,25 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>
-      {{- if .IsHome -}}
-        {{ .Site.Title }}
-      {{- else -}}
-        {{ .Title }}
-      {{- end -}}
-    </title>
+    {{- $title := cond .IsHome .Site.Title .Title -}}
+    {{- $desc := .Description | default (.Summary | plainify) | default .Site.Params.description -}}
+    <title>{{ $title }}</title>
     {{ partial "head-additions.html" . }}
+
+    <!-- Standard Meta -->
+    <meta name="description" content="{{ $desc }}">
+
+    <!-- Open Graph (WhatsApp, Facebook, Discord, Telegram, LinkedIn) -->
+    <meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+    <meta property="og:url" content="{{ .Permalink }}">
+    <meta property="og:title" content="{{ $title }}">
+    <meta property="og:description" content="{{ $desc }}">
+    <meta property="og:site_name" content="{{ .Site.Title }}">
+
+    <!-- Twitter / X text card -->
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="{{ $title }}">
+    <meta name="twitter:description" content="{{ $desc }}">
   </head>
   <body data-posts-base="{{ "posts/" | relURL }}">
     {{ partial "site-header.html" . }}

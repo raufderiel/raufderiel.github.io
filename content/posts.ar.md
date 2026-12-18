@@ -2,6 +2,7 @@
 title: "مقالات"
 date: 2026-12-18
 draft: false
+description: "المقالات التي قام بنشرها على العلن."
 ---
 
 <article class="card post-item" data-title="السلفية: هي الصراط المستقيم" data-summary="منهج السلف هو الصراط المستقيم" data-date="2026-12-18" data-tags="manhaj,aqidah">

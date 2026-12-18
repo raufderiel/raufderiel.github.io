@@ -2,6 +2,7 @@
 title: "Posts"
 date: 2026-12-18
 draft: false
+description: "Posts that have been publicized by him."
 ---
 
 <article class="card post-item" data-title="salafiyyah the straight path" data-summary="the salafi manhaj is the straight path" data-date="2026-12-18" data-tags="manhaj,aqidah">

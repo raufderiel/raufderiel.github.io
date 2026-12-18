@@ -7,6 +7,7 @@ theme = 'ananke'
 [params]
     background_color_class = "none"
     site_logo = "/images/Profile.png"
+    description = "A three-language website for Islamic articles, motivations, and reflections, based upon the teachings of the Qur'ān and Sunnah."
 
 [params.ananke]
     custom_css = ["/css/custom.css"]

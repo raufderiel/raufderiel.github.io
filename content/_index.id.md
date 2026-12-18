@@ -1,5 +1,6 @@
 ---
 title: "Beranda"
+description: "Sebuah situs web dalam tiga bahasa yang menyajikan artikel, motivasi, dan renungan Islami, berdasarkan ajaran Al-Qur'an dan Sunnah."
 ---
 <h1><em>Assalamu'alaikum,</em></h1>
 <div class="card-row">

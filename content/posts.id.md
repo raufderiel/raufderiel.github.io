@@ -2,6 +2,7 @@
 title: "Tulisan"
 date: 2026-12-18
 draft: false
+description: "Tulisan-tulisan yang telah dipublikasikan olehnya."
 ---
 
 <article class="card post-item" data-title="salafiyyah: jalan yang lurus" data-summary="manhaj salaf ialah jalan yang lurus" data-date="2026-12-18" data-tags="manhaj,aqidah">
