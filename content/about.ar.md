@@ -3,7 +3,7 @@ title = 'نبذة عني'
 date = 2026-10-15
 draft = false
 omit_header_text = true
-description: "نبذة مختصرة عن صاحب هذا الموقع."
+description: = "نبذة مختصرة عن صاحب هذا الموقع."
 +++
 <h1 id="title">نبذة عني</h1>
 <div class="profile-card">
