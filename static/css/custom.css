@@ -1257,3 +1257,261 @@ article a.ba:hover {
     width: 100% !important;
   }
 }
+
+/* ==========================================================================
+   9. POSTS CONTROLS & CARD GRID HUB
+   ========================================================================== */
+.posts-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  align-items: center;
+  margin-top: 20px !important;
+  margin-bottom: 24px !important;
+  padding: 16px 20px !important;
+  height: auto !important;
+}
+
+.posts-search-input {
+  flex: 1 1 240px;
+  min-width: 0;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  outline: none;
+}
+
+.posts-search-input:focus,
+.posts-sort-select:focus {
+  border-color: var(--heading-color);
+}
+
+.posts-sort-select {
+  flex: 0 0 auto;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  border: 1px solid var(--border-color);
+  border-radius: 10px;
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  cursor: pointer;
+  outline: none;
+}
+
+/* Responsive Card Grid across the page */
+.posts-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+  gap: 20px;
+  width: 100%;
+  margin-top: 0;
+}
+
+.post-item {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  margin-top: 0 !important;
+  padding: 22px 24px !important;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.posts-page .post-meta time {
+  display: inline-block !important;
+}
+
+.post-item-title {
+  margin: 0 0 10px 0 !important;
+  font-size: 1.3rem !important;
+  line-height: 1.35 !important;
+}
+
+.post-item-title a {
+  color: var(--heading-color) !important;
+}
+
+.post-excerpt {
+  flex-grow: 1;
+  font-size: 0.95rem !important;
+  line-height: 1.6;
+  color: var(--text-color);
+  margin-bottom: 18px !important;
+}
+
+.post-read-link {
+  align-self: flex-start;
+  margin-top: auto !important;
+}
+
+/* Keep intro/placeholder cards spanning the full row */
+.posts-intro {
+  grid-column: 1 / -1;
+  height: auto !important;
+  margin-top: 0 !important;
+}
+
+/* RTL Support */
+[dir="rtl"] .posts-page,
+[dir="rtl"] .post-item,
+[dir="rtl"] .posts-intro {
+  text-align: right;
+}
+
+[dir="rtl"] .post-read-link {
+  align-self: flex-start;
+}
+
+/* Mobile Adjustments */
+@media (max-width: 600px) {
+  .posts-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .posts-search-input,
+  .posts-sort-select {
+    width: 100%;
+  }
+
+  .posts-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+.posts-list .post-item,
+.posts-list article.post-item:first-child {
+  display: flex !important;
+  flex-direction: column !important;
+  height: 100% !important;
+  margin-top: 0 !important;
+  padding: 22px 24px !important;
+}
+
+.post-meta {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+}
+
+/* Reader body, underline, quotes & footnotes */
+#single-post-body p {
+  line-height: 1.75 !important;
+  margin-bottom: 14px !important;
+}
+
+.text-underline {
+  text-decoration: underline !important;
+  text-underline-offset: 3px;
+}
+
+#single-post-body blockquote {
+  margin: 18px 0;
+  padding: 12px 18px;
+  border-left: 4px solid var(--heading-color);
+  background-color: rgba(100, 116, 139, 0.08);
+  border-radius: 0 10px 10px 0;
+}
+
+[dir="rtl"] #single-post-body blockquote {
+  border-left: none;
+  border-right: 4px solid var(--heading-color);
+  border-radius: 10px 0 0 10px;
+}
+
+.fn-ref a {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--heading-color) !important;
+  padding: 0 2px;
+}
+
+.post-footnotes {
+  margin-top: 28px;
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+.post-footnotes ol {
+  padding-left: 20px;
+  margin: 10px 0 0 0;
+}
+
+[dir="rtl"] .post-footnotes ol {
+  padding-left: 0;
+  padding-right: 20px;
+}
+
+.post-footnotes li {
+  margin-bottom: 8px;
+  line-height: 1.55;
+}
+
+.fn-backref {
+  margin-left: 6px;
+  color: var(--heading-color) !important;
+}
+
+html.is-reading-post #posts-hub-view {
+  display: none !important;
+}
+
+.para-indent {
+  text-indent: 2em;
+}
+
+/* Post tags & category filter bar */
+.post-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.post-tag {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background-color: rgba(30, 64, 175, 0.12);
+  color: var(--heading-color);
+  border: 1px solid rgba(30, 64, 175, 0.22);
+}
+
+.posts-category-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+
+.category-chip {
+  padding: 6px 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-color, #cbd5e1);
+  background-color: var(--card-bg, #ffffff);
+  color: var(--menu-text, #333);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.category-chip.is-active {
+  background-color: var(--heading-color, #1e3a8a);
+  color: #ffffff;
+  border-color: var(--heading-color, #1e3a8a);
+}
+
+[lang="ar"] ol,
+[dir="rtl"] ol {
+  list-style-type: arabic-indic;
+}

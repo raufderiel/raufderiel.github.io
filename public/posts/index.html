@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="en" dir="ltr">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Posts</title>
@@ -21,7 +21,7 @@
   })();
 </script>
   </head>
-  <body>
+  <body data-posts-base="/posts/">
     <header style="background-color: var(--header-bg, rgb(2, 2, 83)); padding: 0.75rem 1rem; position: relative; z-index: 100;">
   <div class="nav-container center" style="max-width: 80rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; width: 100%; box-sizing: border-box;">
     
@@ -143,17 +143,85 @@
     });
   });
 </script>
-    <main role="main">
+    <main role="main" class="mw8 center ph3 ph4-ns">
       
-  <main class="mw8 center ph3 ph4-ns">
-    <article class="pv4">
-      <h1 id="oops">Oops!</h1>
-<h2 id="looks-like-this-page-is-still-under-development">Looks like this page is still under development.</h2>
-<p>For finished content, please head over to the &lsquo;About&rsquo; page.
-We are sorry for the inconvenience. Feel free to leave feedback via my socials!</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
-    </article>
-  </main>
+  <article class="pv4 posts-page">
+    
+      <script>
+        if (new URLSearchParams(window.location.search).get("id")) {
+          document.documentElement.classList.add("is-reading-post");
+        }
+      </script>
+
+      <div id="posts-hub-view">
+        <h1 id="title">Posts</h1>
+
+        <div class="card posts-controls">
+          <input
+            type="search"
+            id="posts-search"
+            class="posts-search-input"
+            placeholder="Search posts..."
+            aria-label="Search posts..."
+          />
+          <select id="posts-sort" class="posts-sort-select" aria-label="Sort posts">
+            <option value="latest">Latest</option>
+            <option value="oldest">Oldest</option>
+            <option value="az">A-Z</option>
+            <option value="za">Z-A</option>
+          </select>
+        </div>
+
+        <div id="posts-category-bar" class="posts-category-bar" role="group" aria-label="Filter by category">
+          <button type="button" class="category-chip is-active" data-category="all">
+            All
+          </button>
+        </div>
+
+        <div id="posts-list" class="posts-list">
+          <article class="card post-item" data-title="salafiyyah the straight path" data-summary="the salafi manhaj is the straight path" data-date="2026-12-18" data-tags="manhaj,aqidah">
+    <div class="post-meta">
+        <time datetime="2026-12-18">9 Rajab 1448 · 18 December 2026</time>
+    </div>
+    <h2 class="post-item-title"><a href="/posts/?id=1">Salafiyyah: The Straight Path</a></h2>
+    <p class="post-excerpt">Authentic proof from the Qur'an and the Sunnah that following the Salaf's methodology in religion is truly the Straight Path.</p>
+    <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=1">Read more</a>
+</article>
+        </div>
+
+        <div id="posts-no-match" class="card" style="display: none;">
+          <p>No posts match your search.</p>
+        </div>
+      </div>
+
+      <div id="post-reader-view" style="display: none;">
+        <div style="margin-bottom: 16px;">
+          <a class="home-btn home-btn-secondary" href="/posts/">← Back to posts</a>
+        </div>
+        <div class="card" style="height: auto !important; margin-top: 0 !important;">
+          <div id="single-post-date" class="post-meta"></div>
+          <div id="single-post-tags" class="post-tags"></div>
+          <h1 id="single-post-title" style="margin-top: 0 !important; margin-bottom: 18px !important;"></h1>
+          <div id="single-post-body"></div>
+        </div>
+      </div>
+
+      <script src="/js/posts-filter.js" defer></script>
+      <script src="/js/post-reader.js" defer></script>
+    
+  </article>
 
     </main>
   </body>

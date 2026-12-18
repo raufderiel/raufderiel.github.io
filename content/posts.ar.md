@@ -1,9 +1,14 @@
 ---
-title: "المنشورات"
-date: 2026-10-15
+title: "مقالات"
+date: 2026-12-18
 draft: false
 ---
-# عذراً!
-## يبدو أن هذه الصفحة لا تزال قيد التطوير.
-للاطلاع على المحتوى الجاهز، يرجى زيارة صفحة "نبذة عني".
-نعتذر عن هذا الإزعاج. لا تتردد في مشاركة ملاحظاتك عبر حساباتي على وسائل التواصل الاجتماعي!
+
+<article class="card post-item" data-title="السلفية: هي الصراط المستقيم" data-summary="منهج السلف هو الصراط المستقيم" data-date="2026-12-18" data-tags="manhaj,aqidah">
+    <div class="post-meta">
+        <time datetime="2026-12-18">٩ رجب ١٤٤٨ · ١٨ ديسمبر ٢٠٢٦</time>
+    </div>
+    <h2 class="post-item-title"><a href="/ar/posts/?id=1">السلفية: الصراط المستقيم</a></h2>
+    <p class="post-excerpt">أدلة صحيحة من القرآن والسنة على أن اتباع منهج السلف في الدين هو الصراط المستقيم الحقيقي.</p>
+    <a class="home-btn home-btn-secondary post-read-link" href="/ar/posts/?id=1">اقرأ المزيد...</a>
+</article>

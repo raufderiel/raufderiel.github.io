@@ -2,92 +2,92 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
   xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>http://localhost:1313/id/</loc>
+    <loc>https://raufderiel.github.io/id/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://raufderiel.github.io/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="https://raufderiel.github.io/id/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ar"
+                href="https://raufderiel.github.io/ar/"
+                />
+  </url><url>
+    <loc>https://raufderiel.github.io/id/posts/</loc>
+    <lastmod>2026-12-18T00:00:00+00:00</lastmod>
+    <xhtml:link
+                rel="alternate"
+                hreflang="en-US"
+                href="https://raufderiel.github.io/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="id-ID"
+                href="https://raufderiel.github.io/id/posts/"
+                />
+    <xhtml:link
+                rel="alternate"
+                hreflang="ar"
+                href="https://raufderiel.github.io/ar/posts/"
+                />
+  </url><url>
+    <loc>https://raufderiel.github.io/id/about/</loc>
     <lastmod>2026-10-15T00:00:00+00:00</lastmod>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/"
+                href="https://raufderiel.github.io/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="id-ID"
-                href="http://localhost:1313/id/"
+                href="https://raufderiel.github.io/id/about/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ar"
-                href="http://localhost:1313/ar/"
+                href="https://raufderiel.github.io/ar/about/"
                 />
   </url><url>
-    <loc>http://localhost:1313/id/posts/</loc>
-    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+    <loc>https://raufderiel.github.io/id/categories/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/posts/"
+                href="https://raufderiel.github.io/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="id-ID"
-                href="http://localhost:1313/id/posts/"
+                href="https://raufderiel.github.io/id/categories/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ar"
-                href="http://localhost:1313/ar/posts/"
+                href="https://raufderiel.github.io/ar/categories/"
                 />
   </url><url>
-    <loc>http://localhost:1313/id/about/</loc>
-    <lastmod>2026-10-15T00:00:00+00:00</lastmod>
+    <loc>https://raufderiel.github.io/id/tags/</loc>
     <xhtml:link
                 rel="alternate"
                 hreflang="en-US"
-                href="http://localhost:1313/about/"
+                href="https://raufderiel.github.io/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="id-ID"
-                href="http://localhost:1313/id/about/"
+                href="https://raufderiel.github.io/id/tags/"
                 />
     <xhtml:link
                 rel="alternate"
                 hreflang="ar"
-                href="http://localhost:1313/ar/about/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/categories/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/categories/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ar"
-                href="http://localhost:1313/ar/categories/"
-                />
-  </url><url>
-    <loc>http://localhost:1313/id/tags/</loc>
-    <xhtml:link
-                rel="alternate"
-                hreflang="en-US"
-                href="http://localhost:1313/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="id-ID"
-                href="http://localhost:1313/id/tags/"
-                />
-    <xhtml:link
-                rel="alternate"
-                hreflang="ar"
-                href="http://localhost:1313/ar/tags/"
+                href="https://raufderiel.github.io/ar/tags/"
                 />
   </url>
 </urlset>

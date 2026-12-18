@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-  <head><script src="/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=livereload" data-no-instant defer></script>
+  <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>المنشورات</title>
+    <title>مقالات</title>
     <link rel="stylesheet" href="/css/custom.css">
 <link rel="icon" type="image/x-icon" href="/Profile.png">
 <script src="/js/tabs.js" defer></script>
@@ -21,7 +21,7 @@
   })();
 </script>
   </head>
-  <body>
+  <body data-posts-base="/posts/">
     <header style="background-color: var(--header-bg, rgb(2, 2, 83)); padding: 0.75rem 1rem; position: relative; z-index: 100;">
   <div class="nav-container center" style="max-width: 80rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; width: 100%; box-sizing: border-box;">
     
@@ -143,17 +143,85 @@
     });
   });
 </script>
-    <main role="main">
+    <main role="main" class="mw8 center ph3 ph4-ns">
       
-  <main class="mw8 center ph3 ph4-ns">
-    <article class="pv4">
-      <h1 id="عذرا">عذراً!</h1>
-<h2 id="يبدو-أن-هذه-الصفحة-لا-تزال-قيد-التطوير">يبدو أن هذه الصفحة لا تزال قيد التطوير.</h2>
-<p>للاطلاع على المحتوى الجاهز، يرجى زيارة صفحة &ldquo;نبذة عني&rdquo;.
-نعتذر عن هذا الإزعاج. لا تتردد في مشاركة ملاحظاتك عبر حساباتي على وسائل التواصل الاجتماعي!</p>
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
 
-    </article>
-  </main>
+  <article class="pv4 posts-page">
+    
+      <script>
+        if (new URLSearchParams(window.location.search).get("id")) {
+          document.documentElement.classList.add("is-reading-post");
+        }
+      </script>
+
+      <div id="posts-hub-view">
+        <h1 id="title">مقالات</h1>
+
+        <div class="card posts-controls">
+          <input
+            type="search"
+            id="posts-search"
+            class="posts-search-input"
+            placeholder="ابحث في المقالات..."
+            aria-label="ابحث في المقالات..."
+          />
+          <select id="posts-sort" class="posts-sort-select" aria-label="Sort posts">
+            <option value="latest">الأحدث</option>
+            <option value="oldest">الأقدم</option>
+            <option value="az">أ - ي</option>
+            <option value="za">ي - أ</option>
+          </select>
+        </div>
+
+        <div id="posts-category-bar" class="posts-category-bar" role="group" aria-label="Filter by category">
+          <button type="button" class="category-chip is-active" data-category="all">
+            الكل
+          </button>
+        </div>
+
+        <div id="posts-list" class="posts-list">
+          <article class="card post-item" data-title="السلفية: هي الصراط المستقيم" data-summary="منهج السلف هو الصراط المستقيم" data-date="2026-12-18" data-tags="manhaj,aqidah">
+    <div class="post-meta">
+        <time datetime="2026-12-18">٩ رجب ١٤٤٨ · ١٨ ديسمبر ٢٠٢٦</time>
+    </div>
+    <h2 class="post-item-title"><a href="/ar/posts/?id=1">السلفية: الصراط المستقيم</a></h2>
+    <p class="post-excerpt">أدلة صحيحة من القرآن والسنة على أن اتباع منهج السلف في الدين هو الصراط المستقيم الحقيقي.</p>
+    <a class="home-btn home-btn-secondary post-read-link" href="/ar/posts/?id=1">اقرأ المزيد...</a>
+</article>
+        </div>
+
+        <div id="posts-no-match" class="card" style="display: none;">
+          <p>لا توجد مقالات تطابق بحثك.</p>
+        </div>
+      </div>
+
+      <div id="post-reader-view" style="display: none;">
+        <div style="margin-bottom: 16px;">
+          <a class="home-btn home-btn-secondary" href="/ar/posts/">العودة إلى المقالات →</a>
+        </div>
+        <div class="card" style="height: auto !important; margin-top: 0 !important;">
+          <div id="single-post-date" class="post-meta"></div>
+          <div id="single-post-tags" class="post-tags"></div>
+          <h1 id="single-post-title" style="margin-top: 0 !important; margin-bottom: 18px !important;"></h1>
+          <div id="single-post-body"></div>
+        </div>
+      </div>
+
+      <script src="/js/posts-filter.js" defer></script>
+      <script src="/js/post-reader.js" defer></script>
+    
+  </article>
 
     </main>
   </body>

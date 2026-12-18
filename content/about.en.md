@@ -109,7 +109,7 @@ omit_header_text = true
                     <h2>Local Scholars of Foreign Graduates</h2>
                     <ol>
                         <li>Ustādh Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., M.Ed. | <i>Graduate of the Islamic University of Medina</i></li>
-                        <li>Ustādh <strong>Rojul Fayadh</strong>, B.A. | <i>Graduate of the Islamic University of Medina</i></li>
+                        <li>Ustādh <strong>Rojul Fayad</strong>, B.A. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Muhammad Ghozi Farhan</strong>, B.A., M.A. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Kifaa Hul Banna</strong>, Lc. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Alfian Nashih Ulwan</strong>, B.A. | <i>Graduate of the International University of Africa Khartoum</i></li>
@@ -159,7 +159,7 @@ omit_header_text = true
                         <p>The correct way of performing acts of worship and other practical branches of Islām.</p>
                         <ol>
                             <li>Al-Fiqh Al-Muyassar <small><i>(by a group of Saudi scholars)</i></small></li>
-                            <li>Mulakkhas Fiqh Al-Mawārith <small><i>(by Rojul Fayad)</i></small></li>
+                            <li>Mulakkhas Fiqh Al-Mawārīth <small><i>(by Rojul Fayad)</i></small></li>
                             <li>Explanation of Al-Qawā'id Al-Fiqhiyyah <small><i>(by As-Sa‘di)</i></small></li>
                             <li>Al-'Uṣūl min ‘Ilm Al-'Uṣūl <small><i>(by Ibn Al-‘Uthaymīn)</i></small></li>
                         </ol>

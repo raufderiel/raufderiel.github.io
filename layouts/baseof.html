@@ -12,9 +12,9 @@
     </title>
     {{ partial "head-additions.html" . }}
   </head>
-  <body>
+  <body data-posts-base="{{ "posts/" | relURL }}">
     {{ partial "site-header.html" . }}
-    <main role="main">
+    <main role="main" class="mw8 center ph3 ph4-ns">
       {{ block "main" . }}{{ end }}
     </main>
   </body>

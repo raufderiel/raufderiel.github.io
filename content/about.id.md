@@ -109,7 +109,7 @@ omit_header_text = true
                     <h2>Ulama Lokal Lulusan Luar Negeri</h2>
                     <ol>
                         <li>Ustaz Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., M.Pd. | <i>Lulusan Universitas Islam Madinah</i></li>
-                        <li>Ustaz <strong>Rojul Fayadh</strong>, Lc. | <i>Lulusan Universitas Islam Madinah</i></li>
+                        <li>Ustaz <strong>Rojul Fayad</strong>, Lc. | <i>Lulusan Universitas Islam Madinah</i></li>
                         <li>Ustaz <strong>Muhammad Ghozi Farhan</strong>, B.A., M.A. | <i>Lulusan Universitas Islam Madinah</i></li>
                         <li>Ustaz <strong>Kifaa Hul Banna</strong>, Lc., M.A. | <i>Lulusan Universitas Islam Madinah</i></li>
                         <li>Ustaz <strong>Alfian Nashih Ulwan</strong>, B.A. | <i>Lulusan Universitas Internasional Afrika Khartoum</i></li>
@@ -159,7 +159,7 @@ omit_header_text = true
                         <p>Jalan yang benar dalam melaksanakan ibadah dan cabang-cabang amalan lainnya dari Islām.</p>
                         <ol>
                             <li>Al-Fiqh Al-Muyassar <small><i>(oleh sekelompok ulama Saudi)</i></small></li>
-                            <li>Mulakkhas Fiqh Al-Mawārith <small><i>(oleh Rojul Fayad)</i></small></li>
+                            <li>Mulakkhas Fiqh Al-Mawārīth <small><i>(oleh Rojul Fayad)</i></small></li>
                             <li>Syarah Al-Qawā'id Al-Fiqhiyyah <small><i>(oleh As-Sa‘di)</i></small></li>
                             <li>Al-'Uṣūl min ‘Ilm Al-'Uṣūl <small><i>(oleh Ibnu Al-‘Utsaimīn)</i></small></li>
                         </ol>

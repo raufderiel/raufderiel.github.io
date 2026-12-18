@@ -2830,7 +2830,7 @@
       "heading": "Definition of the Righteous Man",
       "speaker": "An-Nawawī",
       "meta": "(d. 676 AH), may Allāh have mercy upon him,",
-      "verb": "said in defining the righteous man:",
+      "verb": "said:",
       "text": "The righteous man is the one who fulfills the rights of Allāh, the Exalted, and the rights of the servants.",
       "ref": "[At-Tibyān, p. 218]"
     },
@@ -2838,7 +2838,7 @@
       "heading": "Definisi Orang yang Saleh",
       "speaker": "An-Nawawī",
       "meta": "(w. 676 H), semoga Allah merahmatinya,",
-      "verb": "berkata dalam mendefinisikan orang saleh:",
+      "verb": "berkata:",
       "text": "Orang yang saleh adalah orang yang menunaikan hak-hak Allah Ta‘ālā dan hak-hak sesama hamba.",
       "ref": "[At-Tibyān, h. 218]"
     },
@@ -2846,7 +2846,7 @@
       "heading": "تعريف الصالح",
       "speaker": "النووي",
       "meta": "(ت. ٦٧٦ هـ)، رحمه الله،",
-      "verb": "قال في تعريف الرجل الصالح:",
+      "verb": "قال:",
       "text": "الرجل الصالح هو القائم بحقوق الله تعالى وحقوق العباد.",
       "ref": "[التبيان، ص. ٢١٨]"
     }
@@ -3106,6 +3106,7 @@
       "heading": "العاقل",
       "speaker": "ابن القيم",
       "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "verb": "قال:",
       "text": "كيف يكون عاقلا من باع الجنة بما فيها بشهوة ساعة؟!",
       "ref": "[الفوائد، ص. ٤٥]"
     }
@@ -3115,6 +3116,7 @@
       "heading": "Standing in Front of Allāh",
       "speaker": "Ibn Al-Qayyim",
       "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
       "text": "A servant faces two encounters with Allāh: one while standing before Him in prayer, and another when meeting Him on the Day of Judgment. Whoever fulfills the requirements of the first encounter will find the second one made easier for them.",
       "ref": "[Al-Fawā'id, p. 291]"
     },
@@ -3122,6 +3124,7 @@
       "heading": "Berdiri di Hadapan Allah",
       "speaker": "Ibnul Qayyim",
       "meta": "(w. 751 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
       "text": "Seorang hamba akan mengalami dua pertemuan dengan Allah: satu saat berdiri di hadapan-Nya dalam salat, dan satu lagi saat bertemu dengan-Nya pada Hari Kiamat. Siapa pun yang memenuhi ketentuan bagi pertemuan pertama akan mendapati pertemuan kedua menjadi lebih mudah baginya.",
       "ref": "[Al-Fawā'id, h. 291]"
     },
@@ -3129,6 +3132,7 @@
       "heading": "القيام أمام الله",
       "speaker": "ابن القيم",
       "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "verb": "قال:",
       "text": "للعبد بين يدي الله موقفان: موقف بين يديه في الصلاة، وموقف بين يديه يوم لقائه. فمن قام بحق الموقف الأول هون عليه الموقف الآخر، ومن استهان بهذا الموقف ولم يوفه حقه شدد عليه ذلك الموقف",
       "ref": "[الفوائد، ص. ٢٩١]"
     }
@@ -3138,6 +3142,7 @@
       "heading": "No Replacement",
       "speaker": "Ibn Al-Qayyim",
       "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
       "text": "For anything that a servant loses there is a replacement, but the one who loses Allāh will never find anything to replace Him.",
       "ref": "[Ad-Dā' wa Ad-Dawā', p. 201]"
     },
@@ -3145,6 +3150,7 @@
       "heading": "Tidak Ada Pengganti",
       "speaker": "Ibnul Qayyim",
       "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "berkata:",
       "text": "Untuk setiap hal yang hilang dari seorang hamba pasti ada penggantinya, tapi ia yang kehilangan Allah tidak akan pernah mendapatkan apa pun untuk menggantikan-Nya.",
       "ref": "[Ad-Dā' wa Ad-Dawā', h. 201]"
     },
@@ -3152,6 +3158,7 @@
       "heading": "عدم العوض",
       "speaker": "ابن القيم",
       "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "verb": "قال:",
       "text": "فمن كل شيء يفوت العبد عوض، وإذا فاته الله لم يعوض عنه شيء البتة.",
       "ref": "[الداء والدواء، ص. ٢٠١]"
     }
@@ -3161,6 +3168,7 @@
       "heading": "Blessed Knowledge",
       "speaker": "Muqbil ibn Hādī al-Wādi‘ī",
       "meta": "(d. 1422 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
       "text": "If you wish for Allāh to bless your knowledge, you must be diligent in conveying it to others.",
       "ref": "[Ghārat Al-Ashriṭah, 2/98]"
     },
@@ -3168,6 +3176,7 @@
       "heading": "Ilmu yang Diberkahi",
       "speaker": "Muqbil bin Hādī al-Wādi‘ī",
       "meta": "(w. 1422 H), semoga Allah merahmatinya",
+      "verb": "berkata:",
       "text": "Jika engkau ingin Allah memberkahi ilmumu, maka engkau harus bersemangat untuk menyampaikannya.",
       "ref": "[Ghārat Al-Asyriṭah, 2/98]"
     },
@@ -3175,8 +3184,60 @@
       "heading": "العلم المبارك",
       "speaker": "مقبل بن هادي الوادعي",
       "meta": "(ت. ١٤٢٢ هـ)، رحمه الله،",
+      "verb": "قال:",
       "text": "إذا أردت أن يبارك الله لك في علمك، فعليك أن تحرص على تبليغه",
       "ref": "[غارة الأشرطة، ٢/٩٨]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Sowing and Reaping",
+      "speaker": "Ibn Rajab Al-Ḥanbalī",
+      "meta": "(d. 795 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "Through their words and deeds, human beings sow both good and bad; on the Day of Resurrection, they shall reap what they have sown. Whoever sows good—whether in word or deed—shall reap honor while whoever sows evil—whether in word or deed—shall reap, in the hereafter, nothing but regret.",
+      "ref": "[Jāmi‘ Al-‘Ulūm Wa Al-Ḥikam, 2/147]"
+    },
+    "id": {
+      "heading": "Menanam dan Menuai",
+      "speaker": "Ibnu Rajab Al-Ḥanbalī",
+      "meta": "(w. 795 AH), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Seseorang menabur perbuatan baik dan buruk melalui ucapan dan perbuatannya, dan kemudian menuai apa yang telah ditaburnya pada Hari Kiamat. Barangsiapa menabur kebaikan dalam ucapan atau perbuatan, ia akan menuai kehormatan, dan barangsiapa menabur kejahatan dalam ucapan atau perbuatan, ia akan menuai penyesalan esok hari.",
+      "ref": "[Jāmi‘ Al-‘Ulūm Wa Al-Ḥikam, 2/147]"
+    },
+    "ar": {
+      "heading": "الزراعة والحصاد",
+      "speaker": "ابن رجب الحنبلي",
+      "meta": "(ت. ٧٩٥ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "الإنسان يزرع بقوله وعمله الحسنات والسيئات، ثم يحصد يوم القيامة ما زرع، فمن زرع خيرا من قول أو عمل ، حصد الكرامة، ومن زرع شرا من قول أو عمل ، حصد غدا الندامة",
+      "ref": "[جامع العلوم والحكم، ٢/١٤٧]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Guarding the Tongue",
+      "speaker": "‘Umar ibn ‘Abd Al-Azīz",
+      "meta": "(d. 101 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "One who spends the night in prayer and the day in fasting—if he does not guard his tongue, he will be bankrupt on the Day of Judgement.",
+      "ref": "[At-Taḥmīd, 17/443]"
+    },
+    "id": {
+      "heading": "Menjaga Lisan",
+      "speaker": "‘Umar bin ‘Abdulaziz",
+      "meta": "(w. 101 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Orang yang salat di malam hari dan berpuasa di siang hari, jika ia tidak menjaga lisannya, maka ia akan bangkrut pada Hari Kiamat.",
+      "ref": "[At-Taḥmīd, 17/443]"
+    },
+    "ar": {
+      "heading": "حفظ اللسان",
+      "speaker": "عمر بن عبد العزيز",
+      "meta": "(ت ١٠١ هـ)، رحمه الله،",
+      "text": "قائم الليل وصائم النهار إن لم يحفظ لسانه أفلس يوم القيامة",
+      "ref": "[التحميد، ١٧/٤٤٣]"
     }
   }
 ]

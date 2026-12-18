@@ -1,7 +1,74 @@
 {{ define "main" }}
-  <main class="mw8 center ph3 ph4-ns">
-    <article class="pv4">
+  {{ $isPosts := and .File (eq .File.ContentBaseName "posts") }}
+  {{ $lang := .Site.Language.Lang }}
+  {{ $searchPlaceholder := cond (eq $lang "id") "Cari tulisan..." (cond (eq $lang "ar") "ابحث في المقالات..." "Search posts...") }}
+  {{ $sortLatest := cond (eq $lang "id") "Terbaru" (cond (eq $lang "ar") "الأحدث" "Latest") }}
+  {{ $sortOldest := cond (eq $lang "id") "Terlama" (cond (eq $lang "ar") "الأقدم" "Oldest") }}
+  {{ $sortAZ := cond (eq $lang "id") "A-Z" (cond (eq $lang "ar") "أ - ي" "A-Z") }}
+  {{ $sortZA := cond (eq $lang "id") "Z-A" (cond (eq $lang "ar") "ي - أ" "Z-A") }}
+  {{ $noMatchMsg := cond (eq $lang "id") "Tidak ada tulisan yang cocok dengan pencarian Anda." (cond (eq $lang "ar") "لا توجد مقالات تطابق بحثك." "No posts match your search.") }}
+  {{ $backLabel := cond (eq $lang "id") "← Kembali ke daftar tulisan" (cond (eq $lang "ar") "العودة إلى المقالات →" "← Back to posts") }}
+  {{ $hubUrl := cond (eq $lang "id") "/id/posts/" (cond (eq $lang "ar") "/ar/posts/" "/posts/") }}
+  {{ $allCategoriesLabel := cond (eq $lang "id") "Semua" (cond (eq $lang "ar") "الكل" "All") }}
+
+  <article class="pv4{{ if $isPosts }} posts-page{{ end }}">
+    {{ if $isPosts }}
+      <script>
+        if (new URLSearchParams(window.location.search).get("id")) {
+          document.documentElement.classList.add("is-reading-post");
+        }
+      </script>
+
+      <div id="posts-hub-view">
+        <h1 id="title">{{ .Title }}</h1>
+
+        <div class="card posts-controls">
+          <input
+            type="search"
+            id="posts-search"
+            class="posts-search-input"
+            placeholder="{{ $searchPlaceholder }}"
+            aria-label="{{ $searchPlaceholder }}"
+          />
+          <select id="posts-sort" class="posts-sort-select" aria-label="Sort posts">
+            <option value="latest">{{ $sortLatest }}</option>
+            <option value="oldest">{{ $sortOldest }}</option>
+            <option value="az">{{ $sortAZ }}</option>
+            <option value="za">{{ $sortZA }}</option>
+          </select>
+        </div>
+
+        <div id="posts-category-bar" class="posts-category-bar" role="group" aria-label="Filter by category">
+          <button type="button" class="category-chip is-active" data-category="all">
+            {{ $allCategoriesLabel }}
+          </button>
+        </div>
+
+        <div id="posts-list" class="posts-list">
+          {{ .Content }}
+        </div>
+
+        <div id="posts-no-match" class="card" style="display: none;">
+          <p>{{ $noMatchMsg }}</p>
+        </div>
+      </div>
+
+      <div id="post-reader-view" style="display: none;">
+        <div style="margin-bottom: 16px;">
+          <a class="home-btn home-btn-secondary" href="{{ $hubUrl }}">{{ $backLabel }}</a>
+        </div>
+        <div class="card" style="height: auto !important; margin-top: 0 !important;">
+          <div id="single-post-date" class="post-meta"></div>
+          <div id="single-post-tags" class="post-tags"></div>
+          <h1 id="single-post-title" style="margin-top: 0 !important; margin-bottom: 18px !important;"></h1>
+          <div id="single-post-body"></div>
+        </div>
+      </div>
+
+      <script src="{{ "js/posts-filter.js" | relURL }}" defer></script>
+      <script src="{{ "js/post-reader.js" | relURL }}" defer></script>
+    {{ else }}
       {{ .Content }}
-    </article>
-  </main>
+    {{ end }}
+  </article>
 {{ end }}
