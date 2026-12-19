@@ -14,45 +14,14 @@ description: "موقع إلكتروني بثلاث لغات يضم مقالات 
             <a href="/ar/posts/" class="home-btn home-btn-secondary">تصفح المقالات</a>
             </div>
         </div>
-        <!-- <img src="/images/Profile.png" width="250" height="250" alt="الصورة الشخصية" class="home-hero-image"> -->
     </div>
     <div class="card" id="votd"></div>
 </div>
 <h1>درر العلماء</h1>
 <div class="card home-hero" id="scholar-quote"></div>
 <h1>الأحدث</h1>
-<div class="home-hero card new">
-  <strong>قريباً، إن شاء الله!</strong>
-    <!-- <div class="card-row new-articles">
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-    </div> -->
-</div>
+    <div class="card-row new-articles" id="latest-articles"></div>
 <h1>المختارة</h1>
-<div class="home-hero card featured">
-  <strong>قريباً، إن شاء الله!</strong>
-    <!-- <div class="card-row featured-articles">
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-    </div> -->
-</div>
+    <div class="card-row new-articles" id="latest-articles"></div>
+
+<script src="/js/home-previews.js" defer></script>

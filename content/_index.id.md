@@ -14,45 +14,14 @@ description: "Sebuah situs web dalam tiga bahasa yang menyajikan artikel, motiva
             <a href="/id/posts/" class="home-btn home-btn-secondary">Baca Tulisan</a>
             </div>
         </div>
-        <!-- <img src="/images/Profile.png" width="250" height="250" alt="Foto Profil" class="home-hero-image"> -->
     </div>
     <div class="card" id="votd"></div>
 </div>
 <h1>Permata Dari Para Ulama</h1>
 <div class="card home-hero" id="scholar-quote"></div>
 <h1>Terbaru</h1>
-<div class="home-hero card new">
-  <strong>Segera Hadir, In Syaa Allah!</strong>
-    <!-- <div class="card-row new-articles">
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-    </div> -->
-</div>
+    <div class="card-row new-articles" id="latest-articles"></div>
 <h1>Pilihan</h1>
-<div class="home-hero card featured">
-  <strong>Segera Hadir, In Syaa Allah!</strong>
-    <!-- <div class="card-row featured-articles">
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-        <div class="card">
-            <h3>Lorem</h3>
-            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
-        </div>
-    </div> -->
-</div>
+    <div class="card-row new-articles" id="latest-articles"></div>
+
+<script src="/js/home-previews.js" defer></script>

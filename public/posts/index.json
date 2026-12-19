@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "date": "2026-12-18",
+    "featured": true,
+    "url": {
+      "en": "/posts/?id=1&lang=en",
+      "id": "/posts/?id=1&lang=id",
+      "ar": "/posts/?id=1&lang=ar"
+    },
+    "translations": {
+      "en": {
+        "hijriDate": "9 Rajab 1448",
+        "gregorianDate": "18 December 2026",
+        "title": "Salafiyyah: The Straight Path",
+        "description": "Authentic proof from the Qur'an and the Sunnah that following the Salaf's methodology in religion is truly the Straight Path.",
+        "cta": "Read more"
+      },
+      "id": {
+        "hijriDate": "9 Rajab 1448",
+        "gregorianDate": "18 Desember 2026",
+        "title": "Salafiyah: Jalan yang Lurus",
+        "description": "Dalil autentik dari Al-Qur'an dan Sunnah bahwa mengikuti manhaj Salaf dalam beragama adalah Jalan yang Lurus.",
+        "cta": "Baca selengkapnya"
+      },
+      "ar": {
+        "hijriDate": "9 رجب 1448",
+        "gregorianDate": "18 ديسمبر 2026",
+        "title": "السلفية: الصراط المستقيم",
+        "description": "أدلة صحيحة من الكتاب والسنة على أن اتباع منهج السلف في الدين هو الصراط المستقيم.",
+        "cta": "اقرأ المزيد"
+      }
+    }
+  }
+]

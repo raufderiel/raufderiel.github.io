@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>Tags on Rauf Deriel | Situs Resmi</title>
-		<link>https://raufderiel.github.io/id/tags/</link>
+		<link>http://localhost:1313/id/tags/</link>
 		<description>Recent content in Tags on Rauf Deriel | Situs Resmi</description>
 		<generator>Hugo</generator>
 		<language>id-ID</language>
@@ -10,6 +10,6 @@
 		
 		
 		
-			<atom:link href="https://raufderiel.github.io/id/tags/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="http://localhost:1313/id/tags/index.xml" rel="self" type="application/rss+xml" />
 	</channel>
 </rss>
