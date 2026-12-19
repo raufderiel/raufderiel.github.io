@@ -19,5 +19,5 @@ description: "Tulisan-tulisan yang telah dipublikasikan olehnya."
     </div>
     <h2 class="post-item-title"><a href="/id/posts/?id=2">Bulan Rajab</a></h2>
     <p class="post-excerpt">Penjelasan berbasis ilmu mengenai hal-hal yang berkaitan dengan Bulan-Bulan Haram, khususnya bulan Rajab.</p>
-    <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=2">Baca selengkapnya...</a>
+    <a class="home-btn home-btn-secondary post-read-link" href="/id/posts/?id=2">Baca selengkapnya...</a>
 </article>
