@@ -22,6 +22,6 @@ description: "Sebuah situs web dalam tiga bahasa yang menyajikan artikel, motiva
 <h1>Terbaru</h1>
     <div class="card-row new-articles" id="latest-articles"></div>
 <h1>Pilihan</h1>
-    <div class="card-row new-articles" id="latest-articles"></div>
+    <div class="card-row new-articles" id="featured-articles"></div>
 
 <script src="/js/home-previews.js" defer></script>

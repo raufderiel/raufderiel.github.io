@@ -4,9 +4,9 @@
     "date": "2026-12-18",
     "featured": true,
     "url": {
-      "en": "/posts/?id=1&lang=en",
-      "id": "/posts/?id=1&lang=id",
-      "ar": "/posts/?id=1&lang=ar"
+      "en": "/posts/?id=1",
+      "id": "/id/posts/?id=1",
+      "ar": "/ar/posts/?id=1"
     },
     "translations": {
       "en": {
@@ -24,10 +24,43 @@
         "cta": "Baca selengkapnya"
       },
       "ar": {
-        "hijriDate": "9 رجب 1448",
-        "gregorianDate": "18 ديسمبر 2026",
+        "hijriDate": "٩ رجب ١٤٤٨",
+        "gregorianDate": "١٨ ديسمبر ٢٠٢٦",
         "title": "السلفية: الصراط المستقيم",
         "description": "أدلة صحيحة من الكتاب والسنة على أن اتباع منهج السلف في الدين هو الصراط المستقيم.",
+        "cta": "اقرأ المزيد"
+      }
+    }
+  },
+  {
+    "id": "2",
+    "date": "2026-12-19",
+    "featured": true,
+    "url": {
+    "en": "/posts/?id=2",
+      "id": "/id/posts/?id=2",
+      "ar": "/ar/posts/?id=2"
+    },
+    "translations": {
+      "en": {
+        "hijriDate": "10 Rajab 1448",
+        "gregorianDate": "19 December 2026",
+        "title": "The Month of Rajab",
+        "description": "A knowledge-based explanation regarding the matters of the Sacred Months, specifically the month of Rajab.",
+        "cta": "Read more"
+      },
+      "id": {
+        "hijriDate": "10 Rajab 1448",
+        "gregorianDate": "19 Desember 2026",
+        "title": "Bulan Rajab",
+        "description": "Penjelasan berbasis ilmu mengenai hal-hal yang berkaitan dengan bulan-bulan haram, khususnya bulan Rajab.",
+        "cta": "Baca selengkapnya"
+      },
+      "ar": {
+        "hijriDate": "١٠ رجب ١٤٤٨",
+        "gregorianDate": "١٩ ديسمبر ٢٠٢٦",
+        "title": "شهر رجب",
+        "description": "توضيحٌ قائمٌ على العلم حول مسائل الأشهر الحُرُم وما تعلق بها، وخاصةً شهر رجب.",
         "cta": "اقرأ المزيد"
       }
     }

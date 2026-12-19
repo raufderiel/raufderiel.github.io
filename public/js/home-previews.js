@@ -3,10 +3,18 @@ document.addEventListener("DOMContentLoaded", async () => {
   const featuredContainer = document.getElementById("featured-articles");
   if (!latestContainer || !featuredContainer) return;
 
-  const rawLang = (document.documentElement.lang || "en").toLowerCase();
-  const lang = ["en", "id", "ar"].includes(rawLang.slice(0, 2))
-    ? rawLang.slice(0, 2)
-    : "en";
+  function detectLang() {
+    const path = window.location.pathname.toLowerCase();
+    if (path === "/id" || path.startsWith("/id/")) return "id";
+    if (path === "/ar" || path.startsWith("/ar/")) return "ar";
+
+    const rawLang = (document.documentElement.lang || "en").toLowerCase();
+    return ["en", "id", "ar"].includes(rawLang.slice(0, 2))
+      ? rawLang.slice(0, 2)
+      : "en";
+  }
+
+  const lang = detectLang();
 
   const defaults = {
     en: { empty: "Coming Soon, In Shaa Allah!", cta: "Read more" },

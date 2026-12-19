@@ -252,8 +252,7 @@ main .pv5 {
 }
 
 main header,
-main section:first-child,
-main article:first-child {
+main section:first-child {
   margin-top: 0 !important;
   padding-top: 0 !important;
   min-height: 0 !important;
@@ -1594,6 +1593,6 @@ html.is-reading-post #posts-hub-view {
   margin-top: 12px;
 }
 
-.post-item .post-meta {
-  margin-top: 20px;
+#latest-articles.new-articles, #featured-articles.featured-articles {
+  padding-top: 22px !important;
 }

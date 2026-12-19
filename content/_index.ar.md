@@ -22,6 +22,6 @@ description: "موقع إلكتروني بثلاث لغات يضم مقالات 
 <h1>الأحدث</h1>
     <div class="card-row new-articles" id="latest-articles"></div>
 <h1>المختارة</h1>
-    <div class="card-row new-articles" id="latest-articles"></div>
+    <div class="card-row new-articles" id="featured-articles"></div>
 
 <script src="/js/home-previews.js" defer></script>
