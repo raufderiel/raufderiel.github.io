@@ -17,7 +17,7 @@ description: "المقالات التي قام بنشرها على العلن."
     <div class="post-meta">
         <time datetime="2026-12-19">١٠ رجب ١٤٤٨ · ١٩ ديسمبر ٢٠٢٦</time>
     </div>
-    <h2 class="post-item-title"><a href="/posts/?id=2">شهر رجب</a></h2>
+    <h2 class="post-item-title"><a href="/ar/posts/?id=2">شهر رجب</a></h2>
     <p class="post-excerpt">توضيحٌ قائمٌ على العلم حول مسائل الأشهر الحُرُم وما تعلق بها، وخاصةً شهر رجب.</p>
     <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=2">اقرأ المزيد...</a>
 </article>
