@@ -21,3 +21,11 @@ description: "المقالات التي قام بنشرها على العلن."
     <p class="post-excerpt">توضيحٌ قائمٌ على العلم حول مسائل الأشهر الحُرُم وما تعلق بها، وخاصةً شهر رجب.</p>
     <a class="home-btn home-btn-secondary post-read-link" href="/ar/posts/?id=2">اقرأ المزيد...</a>
 </article>
+<article class="card post-item" data-title="احتفالات عيد الميلاد ورأس السنة" data-summary="حكم الاحتفال بعيد الميلاد ورأس السنة" data-date="2026-12-21" data-tags="manhaj,aqidah,warning,seasonal,modern">
+    <div class="post-meta">
+        <time datetime="2026-12-21">12 رجب 1448 هـ · 21 ديسمبر 2026 م</time>
+    </div>
+    <h2 class="post-item-title"><a href="/ar/posts/?id=3">الاحتفال بعيد الميلاد ورأس السنة</a></h2>
+    <p class="post-excerpt">حكم الاحتفال بعيد الميلاد ورأس السنة، وارتداء ما يختص بهما من مظاهر، وتهنئة الكفار بأعيادهم</p>
+    <a class="home-btn home-btn-secondary post-read-link" href="/ar/posts/?id=3">اقرأ المزيد...</a>
+</article>

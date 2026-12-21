@@ -21,3 +21,11 @@ description: "Posts that have been publicized by him."
     <p class="post-excerpt">A knowledge-based explanation regarding the matters of the Sacred Months, specifically the month of Rajab.</p>
     <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=2">Read more...</a>
 </article>
+<article class="card post-item" data-title="christmas and new year celebrations" data-summary="the ruling on celebrating christmas and new year's" data-date="2026-12-21" data-tags="manhaj,aqidah,warning,seasonal,modern">
+    <div class="post-meta">
+        <time datetime="2026-12-21">12 Rajab 1448 · 21 December 2026</time>
+    </div>
+    <h2 class="post-item-title"><a href="/posts/?id=3">Christmas & New Year's Celebrations</a></h2>
+    <p class="post-excerpt">The ruling on celebrating Christmas & New Year's, wearing related attributes, and congratulating the disbelievers on their festivals.</p>
+    <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=3">Read more...</a>
+</article>

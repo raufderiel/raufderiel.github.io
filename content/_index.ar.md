@@ -19,9 +19,9 @@ description: "موقع إلكتروني بثلاث لغات يضم مقالات 
 </div>
 <h1>درر العلماء</h1>
 <div class="card home-hero" id="scholar-quote"></div>
-<h1>الأحدث</h1>
-    <div class="card-row new-articles" id="latest-articles"></div>
 <h1>المختارة</h1>
     <div class="card-row new-articles" id="featured-articles"></div>
+<h1>الأحدث</h1>
+    <div class="card-row new-articles" id="latest-articles"></div>
 
 <script src="/js/home-previews.js" defer></script>

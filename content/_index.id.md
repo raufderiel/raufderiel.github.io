@@ -19,9 +19,9 @@ description: "Sebuah situs web dalam tiga bahasa yang menyajikan artikel, motiva
 </div>
 <h1>Permata Dari Para Ulama</h1>
 <div class="card home-hero" id="scholar-quote"></div>
-<h1>Terbaru</h1>
-    <div class="card-row new-articles" id="latest-articles"></div>
 <h1>Pilihan</h1>
     <div class="card-row new-articles" id="featured-articles"></div>
+<h1>Terbaru</h1>
+    <div class="card-row new-articles" id="latest-articles"></div>
 
 <script src="/js/home-previews.js" defer></script>

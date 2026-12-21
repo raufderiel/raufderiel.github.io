@@ -14,21 +14,21 @@
         "gregorianDate": "18 December 2026",
         "title": "Salafiyyah: The Straight Path",
         "description": "Authentic proof from the Qur'an and the Sunnah that following the Salaf's methodology in religion is truly the Straight Path.",
-        "cta": "Read more"
+        "cta": "Read more..."
       },
       "id": {
         "hijriDate": "9 Rajab 1448",
         "gregorianDate": "18 Desember 2026",
         "title": "Salafiyah: Jalan yang Lurus",
         "description": "Dalil autentik dari Al-Qur'an dan Sunnah bahwa mengikuti manhaj Salaf dalam beragama adalah Jalan yang Lurus.",
-        "cta": "Baca selengkapnya"
+        "cta": "Baca selengkapnya..."
       },
       "ar": {
         "hijriDate": "٩ رجب ١٤٤٨",
         "gregorianDate": "١٨ ديسمبر ٢٠٢٦",
         "title": "السلفية: الصراط المستقيم",
         "description": "أدلة صحيحة من الكتاب والسنة على أن اتباع منهج السلف في الدين هو الصراط المستقيم.",
-        "cta": "اقرأ المزيد"
+        "cta": "اقرأ المزيد..."
       }
     }
   },
@@ -38,8 +38,8 @@
     "featured": true,
     "url": {
     "en": "/posts/?id=2",
-      "id": "/id/posts/?id=2",
-      "ar": "/ar/posts/?id=2"
+    "id": "/id/posts/?id=2",
+    "ar": "/ar/posts/?id=2"
     },
     "translations": {
       "en": {
@@ -47,21 +47,54 @@
         "gregorianDate": "19 December 2026",
         "title": "The Month of Rajab",
         "description": "A knowledge-based explanation regarding the matters of the Sacred Months, specifically the month of Rajab.",
-        "cta": "Read more"
+        "cta": "Read more..."
       },
       "id": {
         "hijriDate": "10 Rajab 1448",
         "gregorianDate": "19 Desember 2026",
         "title": "Bulan Rajab",
         "description": "Penjelasan berbasis ilmu mengenai hal-hal yang berkaitan dengan bulan-bulan haram, khususnya bulan Rajab.",
-        "cta": "Baca selengkapnya"
+        "cta": "Baca selengkapnya..."
       },
       "ar": {
         "hijriDate": "١٠ رجب ١٤٤٨",
         "gregorianDate": "١٩ ديسمبر ٢٠٢٦",
         "title": "شهر رجب",
         "description": "توضيحٌ قائمٌ على العلم حول مسائل الأشهر الحُرُم وما تعلق بها، وخاصةً شهر رجب.",
-        "cta": "اقرأ المزيد"
+        "cta": "اقرأ المزيد..."
+      }
+    }
+  },
+  {
+    "id": "3",
+    "date": "2026-12-21",
+    "featured": true,
+    "url": {
+      "en": "/posts/?id=3",
+      "id": "/id/posts/?id=3",
+      "ar": "/ar/posts?id=3"
+    },
+    "translations": {
+      "en": {
+        "hijriDate": "12 Rajab 1448",
+        "gregorianDate": "21 December 2026",
+        "title": "Christmas & New Year's Celebrations",
+        "description": "The ruling on celebrating Christmas & New Year's, wearing related attributes, and congratulating the disbelievers on their festivals.",
+        "cta": "Read more..."
+      },
+      "id": {
+        "hijriDate": "12 Rajab 1448",
+        "gregorianDate": "21 Desember 2026",
+        "title": "Perayaan Natal & Tahun Baru",
+        "description": "Hukum merayakan Natal & Tahun Baru, mengenakan atribut yang berkaitan dengannya, serta mengucapkan selamat kepada orang-orang kafir atas perayaan mereka.",
+        "cta": "Baca selengkapnya..."
+      },
+      "ar": {
+        "hijriDate": "١٠ رجب ١٤٤٨",
+        "gregorianDate": "١٩ ديسمبر ٢٠٢٦",
+        "title": "الاحتفال بعيد الميلاد ورأس السنة",
+        "description": "حكم الاحتفال بعيد الميلاد ورأس السنة، وارتداء ما يختص بهما من مظاهر، وتهنئة الكفار بأعيادهم",
+        "cta": "اقرأ المزيد..."
       }
     }
   }
