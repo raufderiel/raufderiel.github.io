@@ -13,7 +13,7 @@ description: "المقالات التي قام بنشرها على العلن."
     <p class="post-excerpt">أدلة صحيحة من القرآن والسنة على أن اتباع منهج السلف في الدين هو الصراط المستقيم الحقيقي.</p>
     <a class="home-btn home-btn-secondary post-read-link" href="/ar/posts/?id=1">اقرأ المزيد...</a>
 </article>
-<article class="card post-item" data-title="شهر رجب" data-summary="شهر رجب الحرام والبدع فيها وتوضيح" data-date="2026-12-19" data-tags="fiqh">
+<article class="card post-item" data-title="شهر رجب" data-summary="شهر رجب الحرام والبدع فيها وتوضيح" data-date="2026-12-19" data-tags="fiqh,virtue,warning,action,seasonal">
     <div class="post-meta">
         <time datetime="2026-12-19">١٠ رجب ١٤٤٨ · ١٩ ديسمبر ٢٠٢٦</time>
     </div>

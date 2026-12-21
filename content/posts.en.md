@@ -13,7 +13,7 @@ description: "Posts that have been publicized by him."
     <p class="post-excerpt">Authentic proof from the Qur'an and the Sunnah that following the Salaf's methodology in religion is truly the Straight Path.</p>
     <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=1">Read more...</a>
 </article>
-<article class="card post-item" data-title="month of rajab" data-summary="the sacred month of rajab innovations and explanations" data-date="2026-12-19" data-tags="fiqh">
+<article class="card post-item" data-title="month of rajab" data-summary="the sacred month of rajab innovations and explanations" data-date="2026-12-19" data-tags="fiqh,virtue,warning,action,seasonal">
     <div class="post-meta">
         <time datetime="2026-12-19">10 Rajab 1448 · 19 December 2026</time>
     </div>

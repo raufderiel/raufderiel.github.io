@@ -28,10 +28,50 @@ document.addEventListener("DOMContentLoaded", function () {
       id: "Fikih",
       ar: "الفقه"
     },
-    akhlaq: {
+    manners: {
       en: "Character & Manners",
       id: "Adab & Akhlak",
       ar: "الآداب والأخلاق"
+    },
+    modern: {
+      en: "Modern Issues",
+      id: "Isu-Isu Kekinian",
+      ar: "مسائل معاصرة"
+    },
+    heart: {
+      en: "Heart & Soul",
+      id: "Hati & Jiwa",
+      ar: "القلب والنفس"
+    },
+    virtue: {
+      en: "Virtues",
+      id: "Keutamaan",
+      ar: "الفضائل",
+    },
+    warning: {
+      en: "Warnings",
+      id: "Peringatan",
+      ar: "التحاذير"
+    },
+    action: {
+      en: "Actions",
+      id: "Amalan",
+      ar: "الأعمال"
+    },
+    sirah: {
+      en: "Prophetic Biography",
+      id: "Siroh Nabawiyah",
+      ar: "السيرة النبوية"
+    },
+    seasonal: {
+      en: "Seasonal",
+      id: "Musiman",
+      ar: "موسمي"
+    },
+    quran: {
+      en: "Qur'ān",
+      id: "Al-Qur'an",
+      ar: "القرآن"
     }
   };
 
