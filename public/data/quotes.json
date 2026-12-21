@@ -20,6 +20,40 @@
     {
       "en": {
         "intro": "Allāh The Almighty says:",
+        "text": "And repent to Allāh, all of you, O believers, that you may be successful.",
+        "source":"An-Nūr 24: 31"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Dan bertobatlah kamu sekalian kepada Allah, hai orang-orang yang beriman supaya kamu beruntung.",
+        "source": "An-Nūr 24: 31"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "وَتُوبُوٓا۟ إِلَى ٱللَّهِ جَمِيعًا أَيُّهَ ٱلْمُؤْمِنُونَ لَعَلَّكُمْ تُفْلِحُونَ",
+        "source": "النور: ٣١"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
+        "text": "O you who believe! Repent to Allāh with a sincere repentance!",
+        "source": "At-Taḥrīm 66: 8"
+      },
+      "id": {
+        "intro": "Allah yang Maha Tinggi berfirman:",
+        "text": "Hai orang-orang yang beriman, bertobatlah kepada Allah dengan tobat yang semurni-murninya!",
+        "source": "At-Taḥrīm 66: 8"
+      },
+      "ar": {
+        "intro": "قال الله تعالى:",
+        "text": "يَـٰٓأَيُّهَا ٱلَّذِينَ ءَامَنُوا۟ تُوبُوٓا۟ إِلَى ٱللَّهِ تَوْبَةً نَّصُوحًا",
+        "source": "التحريم: ٨"
+      }
+    },
+    {
+      "en": {
+        "intro": "Allāh The Almighty says:",
         "text": "And say, 'My Lord, increase me in knowledge.'",
         "source": "Ṭā Hā 20: 114"
       },
@@ -3239,6 +3273,9 @@
       "text": "قائم الليل وصائم النهار إن لم يحفظ لسانه أفلس يوم القيامة",
       "ref": "[التحميد، ١٧/٤٤٣]"
     }
+  },
+  {
+    
   }
 ]
 }
