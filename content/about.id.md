@@ -132,7 +132,6 @@ description = "Perkenalan singkat mengenai pembuat situs ini."
                         <li>Ustaz Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., M.Pd. | <i>Lulusan Universitas Islam Madinah</i></li>
                         <li>Ustaz <strong>Rojul Fayad</strong>, Lc. | <i>Lulusan Universitas Islam Madinah</i></li>
                         <li>Ustaz <strong>Muhammad Ghozi Farhan</strong>, B.A., M.A. | <i>Lulusan Universitas Islam Madinah</i></li>
-                        <li>Ustaz <strong>Kifaa Hul Banna</strong>, Lc., M.A. | <i>Lulusan Universitas Islam Madinah</i></li>
                         <li>Ustaz <strong>Alfian Nashih Ulwan</strong>, B.A. | <i>Lulusan Universitas Internasional Afrika Khartoum</i></li>
                     </ol>
                 </div>

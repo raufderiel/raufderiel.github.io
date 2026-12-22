@@ -129,10 +129,9 @@ description = "A brief introduction to the owner of this site."
                 <div class="card">
                     <h2>Local Scholars of Foreign Graduates</h2>
                     <ol>
-                        <li>Ustādh Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., M.Ed. | <i>Graduate of the Islamic University of Medina</i></li>
+                        <li>Ustādh Dr. (H.C.) <strong>Fachrudin Nu'man</strong>, Lc., M.Pd. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Rojul Fayad</strong>, B.A. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Muhammad Ghozi Farhan</strong>, B.A., M.A. | <i>Graduate of the Islamic University of Medina</i></li>
-                        <li>Ustādh <strong>Kifaa Hul Banna</strong>, Lc. | <i>Graduate of the Islamic University of Medina</i></li>
                         <li>Ustādh <strong>Alfian Nashih Ulwan</strong>, B.A. | <i>Graduate of the International University of Africa Khartoum</i></li>
                     </ol>
                 </div>
@@ -141,7 +140,7 @@ description = "A brief introduction to the owner of this site."
                     <ol>
                         <li>Ustādh <strong>Ashlah Ghifari</strong>, B.A. | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
                         <li>Ustādh <strong>Aang Ruyani</strong>, B.Sh., M.S.I., M.A. | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
-                        <li>Ustādh <strong>Ridwan Syahrudin</strong>, B.Sh, M.Ed | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
+                        <li>Ustādh <strong>Ridwan Syahrudin</strong>, B.Sh, M.Pd | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
                         <li>Ustādh <strong>Soval Yunus</strong>, B.A. | <i>Graduate of the Jakarta Institute of Islamic and Arabic Sciences</i></li>
                         <li>Ustādh <strong>Isfaul Choiry</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
                         <li>Ustādh <strong>Alvi Rahmatullah</strong>, S.Pd. | <i>Graduate of the Jember Imam Syafi'i College of Islamic Studies</i></li>
