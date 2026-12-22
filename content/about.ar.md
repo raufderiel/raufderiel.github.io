@@ -18,7 +18,7 @@ description = "نبذة مختصرة عن صاحب هذا الموقع."
                 </div>
             </div>
             <div style="text-align: right;">
-                <div class="info-row" id="summary"><i>عامّيٌّ سلفي، طالب العلم، وداعيةٌ طموح إلى سبيل الله.</i></div>
+                <div class="info-row" id="summary"><i>عامّيٌّ سلفي، طالب العلم، كاتب، وداعيةٌ طموح إلى سبيل الله.</i></div>
                 <div class="info-row"><strong>الموطن</strong> إندونيسيا</div>
                 <div class="info-row" id="lang">
                     <strong>اللغات</strong>

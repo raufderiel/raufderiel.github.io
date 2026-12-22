@@ -18,7 +18,7 @@ description = "A brief introduction to the owner of this site."
                 </div>
             </div>
             <div style="text-align: left;">
-                <div class="info-row" id="summary"><i>A Salafi layman, seeker of knowledge, aspiring Dā‘ī to the Path of Allāh.</i></div>
+                <div class="info-row" id="summary"><i>A Salafi layman, seeker of knowledge, writer, aspiring Dā‘ī to the Path of Allāh.</i></div>
                 <div class="info-row"><strong>Origin</strong> Indonesia</div>
                 <div class="info-row" id="lang">
                     <strong>Languages</strong>
