@@ -63,6 +63,10 @@ div {
   font-family: inherit !important;
 }
 
+.card a, a:visited, a:hover, a:active {
+  color: inherit;
+}
+
 p {
   font-size: 1rem !important;
   margin-top: 0 !important;
@@ -388,7 +392,7 @@ article a.ba:hover {
 .socials a,
 .socials a:hover,
 .socials-icons a {
-  text-decoration: none !important;
+  text-decoration: underline !important;
   border-bottom: none !important;
   box-shadow: none !important;
 }
