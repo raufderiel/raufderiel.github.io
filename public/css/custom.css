@@ -1327,7 +1327,7 @@ article a.ba:hover {
 }
 
 .post-item {
-  display: flex !important;
+  display: flex;
   flex-direction: column !important;
   height: 100% !important;
   margin-top: 0 !important;
@@ -1405,7 +1405,7 @@ article a.ba:hover {
 
 .posts-list .post-item,
 .posts-list article.post-item:first-child {
-  display: flex !important;
+  display: flex;
   flex-direction: column !important;
   height: 100% !important;
   margin-top: 0 !important;

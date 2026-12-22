@@ -5,83 +5,46 @@ document.addEventListener("DOMContentLoaded", function () {
   const noMatchEl = document.getElementById("posts-no-match");
   const categoryBar = document.getElementById("posts-category-bar");
 
-  if (!searchInput || !sortSelect || !listContainer) return;
+  if (!listContainer) return;
 
-  const lang = document.documentElement.lang || "en";
-  const items = Array.from(listContainer.querySelectorAll(".post-item"));
+  const rawLang = (document.documentElement.lang || "en").toLowerCase();
+  const path = window.location.pathname.toLowerCase();
+  const lang = path.startsWith("/id/")
+    ? "id"
+    : path.startsWith("/ar/")
+      ? "ar"
+      : ["en", "id", "ar"].includes(rawLang.slice(0, 2))
+        ? rawLang.slice(0, 2)
+        : "en";
+
   let activeCategory = "all";
 
-  // Add new categories here once: slug -> { en, id, ar }
   const CATEGORY_LABELS = {
-    manhaj: {
-      en: "Manhaj",
-      id: "Manhaj",
-      ar: "المنهج"
-    },
-    aqidah: {
-      en: "Aqidah",
-      id: "Aqidah",
-      ar: "العقيدة"
-    },
-    fiqh: {
-      en: "Fiqh",
-      id: "Fikih",
-      ar: "الفقه"
-    },
-    manners: {
-      en: "Character & Manners",
-      id: "Adab & Akhlak",
-      ar: "الآداب والأخلاق"
-    },
-    modern: {
-      en: "Modern Issues",
-      id: "Isu-Isu Kekinian",
-      ar: "مسائل معاصرة"
-    },
-    heart: {
-      en: "Heart & Soul",
-      id: "Hati & Jiwa",
-      ar: "القلب والنفس"
-    },
-    virtue: {
-      en: "Virtues",
-      id: "Keutamaan",
-      ar: "الفضائل",
-    },
-    warning: {
-      en: "Warnings",
-      id: "Peringatan",
-      ar: "التحاذير"
-    },
-    action: {
-      en: "Actions",
-      id: "Amalan",
-      ar: "الأعمال"
-    },
-    sirah: {
-      en: "Prophetic Biography",
-      id: "Siroh Nabawiyah",
-      ar: "السيرة النبوية"
-    },
-    seasonal: {
-      en: "Seasonal",
-      id: "Musiman",
-      ar: "موسمي"
-    },
-    quran: {
-      en: "Qur'ān",
-      id: "Al-Qur'an",
-      ar: "القرآن"
-    }
+    manhaj: { en: "Manhaj", id: "Manhaj", ar: "المنهج" },
+    aqidah: { en: "Aqidah", id: "Aqidah", ar: "العقيدة" },
+    fiqh: { en: "Fiqh", id: "Fikih", ar: "الفقه" },
+    manners: { en: "Character & Manners", id: "Adab & Akhlak", ar: "الآداب والأخلاق" },
+    modern: { en: "Modern Issues", id: "Isu-Isu Kekinian", ar: "مسائل معاصرة" },
+    heart: { en: "Heart & Soul", id: "Hati & Jiwa", ar: "القلب والنفس" },
+    virtue: { en: "Virtues", id: "Keutamaan", ar: "الفضائل" },
+    warning: { en: "Warnings", id: "Peringatan", ar: "التحاذير" },
+    action: { en: "Actions", id: "Amalan", ar: "الأعمال" },
+    sirah: { en: "Prophetic Biography", id: "Siroh Nabawiyah", ar: "السيرة النبوية" },
+    seasonal: { en: "Seasonal", id: "Musiman", ar: "موسمي" },
+    quran: { en: "Qur'ān", id: "Al-Qur'an", ar: "القرآن" }
+  };
+
+  const ALL_LABELS = {
+    en: "All",
+    id: "Semua",
+    ar: "الكل"
   };
 
   function getCategoryLabel(slug) {
     const cleanSlug = (slug || "").trim().toLowerCase();
+    if (cleanSlug === "all") return ALL_LABELS[lang] || ALL_LABELS.en;
     const entry = CATEGORY_LABELS[cleanSlug];
-    if (entry) {
-      return entry[lang] || entry.en || cleanSlug;
-    }
-    return cleanSlug;
+    return entry ? (entry[lang] || entry.en || cleanSlug) : cleanSlug;
   }
 
   function parseTags(raw) {
@@ -91,47 +54,79 @@ document.addEventListener("DOMContentLoaded", function () {
       .filter(Boolean);
   }
 
-  // Sync card tag badges to trilingual labels and collect unique categories
-  const uniqueCategories = new Set();
+  function getItems() {
+    return Array.from(listContainer.querySelectorAll(".post-item"));
+  }
 
-  items.forEach((item) => {
-    const slugs = parseTags(item.dataset.tags);
-    const badgeEls = Array.from(item.querySelectorAll(".post-tag"));
-
-    slugs.forEach((slug, idx) => {
-      uniqueCategories.add(slug);
-      if (badgeEls[idx]) {
-        badgeEls[idx].textContent = getCategoryLabel(slug);
-      }
-    });
-  });
-
-  // Render all category filter buttons at the hub
-  if (categoryBar) {
-    uniqueCategories.forEach((slug) => {
-      const btn = document.createElement("button");
-      btn.type = "button";
-      btn.className = "category-chip";
-      btn.dataset.category = slug;
-      btn.textContent = getCategoryLabel(slug);
-      categoryBar.appendChild(btn);
-    });
-
-    categoryBar.addEventListener("click", function (e) {
-      const btn = e.target.closest(".category-chip");
-      if (!btn) return;
-
-      activeCategory = btn.dataset.category || "all";
+  function setActiveCategory(slug) {
+    activeCategory = (slug || "all").trim().toLowerCase();
+    if (categoryBar) {
       categoryBar.querySelectorAll(".category-chip").forEach((chip) => {
-        chip.classList.toggle("is-active", chip === btn);
+        chip.classList.toggle("is-active", chip.dataset.category === activeCategory);
       });
-      updatePosts();
+    }
+    updatePosts();
+  }
+
+  function initTagsAndChips() {
+    const items = getItems();
+    const uniqueCategories = new Set();
+
+    items.forEach((item) => {
+      const slugs = parseTags(item.dataset.tags);
+      const badgeEls = Array.from(item.querySelectorAll(".post-tag"));
+
+      slugs.forEach((slug, idx) => {
+        uniqueCategories.add(slug);
+        if (badgeEls[idx]) {
+          badgeEls[idx].textContent = getCategoryLabel(slug);
+          badgeEls[idx].dataset.category = slug;
+          badgeEls[idx].style.cursor = "pointer";
+        }
+      });
+    });
+
+    if (categoryBar) {
+      categoryBar.textContent = "";
+
+      const allBtn = document.createElement("button");
+      allBtn.type = "button";
+      allBtn.className = "category-chip is-active";
+      allBtn.dataset.category = "all";
+      allBtn.textContent = getCategoryLabel("all");
+      categoryBar.appendChild(allBtn);
+
+      uniqueCategories.forEach((slug) => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "category-chip";
+        btn.dataset.category = slug;
+        btn.textContent = getCategoryLabel(slug);
+        categoryBar.appendChild(btn);
+      });
+
+      categoryBar.addEventListener("click", function (e) {
+        const btn = e.target.closest(".category-chip");
+        if (!btn) return;
+        setActiveCategory(btn.dataset.category || "all");
+      });
+    }
+
+    // Allow clicking a tag badge directly on a post card
+    listContainer.addEventListener("click", function (e) {
+      const tagEl = e.target.closest(".post-tag");
+      if (!tagEl) return;
+      const slug = (tagEl.dataset.category || tagEl.textContent || "").trim().toLowerCase();
+      if (slug) {
+        setActiveCategory(slug === activeCategory ? "all" : slug);
+      }
     });
   }
 
   function updatePosts() {
-    const query = searchInput.value.trim().toLowerCase();
-    const sortBy = sortSelect.value;
+    const items = getItems();
+    const query = searchInput ? searchInput.value.trim().toLowerCase() : "";
+    const sortBy = sortSelect ? sortSelect.value : "latest";
 
     const sorted = [...items].sort((a, b) => {
       const titleA = a.dataset.title || "";
@@ -173,6 +168,9 @@ document.addEventListener("DOMContentLoaded", function () {
     }
   }
 
-  searchInput.addEventListener("input", updatePosts);
-  sortSelect.addEventListener("change", updatePosts);
+  initTagsAndChips();
+  updatePosts();
+
+  if (searchInput) searchInput.addEventListener("input", updatePosts);
+  if (sortSelect) sortSelect.addEventListener("change", updatePosts);
 });
