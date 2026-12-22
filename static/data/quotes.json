@@ -1432,6 +1432,23 @@
     },
     {
       "en": {
+        "intro": "Someone asked the Messenger of Allāh ﷺ, 'What is the best thing a Muslim can be given?' He said:",
+        "text": "Good character.",
+        "source": "Al-Ḥākim, 7507"
+      },
+      "id": {
+        "intro": "Seseorang bertanya kepada Rasulullah ﷺ, 'Apa sebaik-baik hal yang diberikan kepada seorang muslim?' Beliau bersabda:",
+        "text": "Akhlak yang baik.",
+        "source": "HR. Al-Hakim, no. 7507"
+      },
+      "ar": {
+        "intro": "سأل رجل رسول الله ﷺ: ما خير ما أوتي المسلم؟ فقال:",
+        "text": "خُلُقٌ حَسَنٌ.",
+        "source": "رواه الحاكم، ٧٥٠٧"
+      }
+    },
+    {
+      "en": {
         "intro": "The Messenger of Allāh ﷺ said:",
         "text": "How wonderful is the affair of the believer, for all of his affairs are good. If something pleasing befalls him, he is grateful and that is good for him; and if something harmful befalls him, he bears it with patience and that is good for him. And no one has all of their affairs in good except the believer.",
         "source": "Muslim, 2999"
@@ -1744,8 +1761,8 @@
   {
     "en": {
       "heading": "Mindfulness of Time",
-      "speaker": "Ibn ‘Umar",
-      "meta": "(d. 73 AH), may Allāh be pleased with him,",
+      "speaker": "‘Abdullāh ibn ‘Umar",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "When evening comes, do not wait for morning; and when morning comes, do not wait for evening. Take from your health for your sickness, and from your life for your death.",
       "ref": "[Ṣaḥīḥ al-Al-Bukhārī, commentary on ḥadīth 6416]"
@@ -1753,7 +1770,7 @@
     "id": {
       "heading": "Menjaga Waktu",
       "speaker": "Ibnu ‘Umar",
-      "meta": "(w. 73 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Apabila engkau memasuki waktu sore, janganlah menunggu waktu pagi; dan apabila engkau memasuki waktu pagi, janganlah menunggu waktu sore. Ambillah dari masa sehatmu untuk masa sakitmu, dan dari masa hidupmu untuk matimu.",
       "ref": "[Ṣaḥīḥ al-Al-Bukhārī, catatan pada hadis no. 6416]"
@@ -1761,7 +1778,7 @@
     "ar": {
       "heading": "اغتنام الوقت",
       "speaker": "ابن عمر",
-      "meta": "(ت. ٧٣ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "إذَا أَمْسَيْتَ فَلَا تَنْتَظِرْ الصَّبَاحَ، وَإِذَا أَصْبَحْتَ فَلَا تَنْتَظِرْ الْمَسَاءَ، وَخُذْ مِنْ صِحَّتِك لِمَرَضِك، وَمِنْ حَيَاتِك لِمَوْتِك",
       "ref": "[صحيح البخاري، تعليق الحديث ٦٤١٦]"
@@ -1771,7 +1788,7 @@
     "en": {
       "heading": "Following Guidance Over Blind Imitation",
       "speaker": "‘Abdullāh ibn Mas‘ūd",
-      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "Let not even one of you follow another man in matters of religion, for if he believes, he believes, and if he disbelieves, he disbelieves. And if you really must follow someone, then follow those who have died, for the one who is alive is not safe from fitnah.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/104]"
@@ -1779,7 +1796,7 @@
     "id": {
       "heading": "Mengikuti Petunjuk daripada Taklid Buta",
       "speaker": "‘Abdullāh bin Mas‘ūd",
-      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Janganlah seorang pun di antara kalian mengikuti orang lain dalam urusan agama, karena jika ia beriman, maka ia beriman, dan jika ia kafir, maka ia kafir. Dan jika kalian benar-benar harus mengikuti seseorang, maka ikutilah orang-orang yang telah meninggal, karena orang yang masih hidup tidak aman dari cobaan.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/104]"
@@ -1787,7 +1804,7 @@
     "ar": {
       "heading": "عدم التقليد في الدين والاقتداء بالهدى",
       "speaker": "عبد الله بن مسعود",
-      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "ألا لا يُقَلِّدَنَّ أحَدُكم دينَه رَجُلًا؛ إن آمَنَ آمَنَ، وإن كَفَر كَفَر، وإنْ كُنتُم لا بُدَّ مُقتَدين، فاقتَدوا بالميِّتِ؛ فإنَّ الحَيَّ لا يُؤمَنُ عليه الفِتنةُ",
       "ref": "[شرح أصول الاعتقاد، ١/١٠٤]"
@@ -1796,8 +1813,8 @@
   {
     "en": {
       "heading": "Safety from Desires",
-      "speaker": "Ibn ‘Umar",
-      "meta": "(d. 73 AH), may Allāh be pleased with him,",
+      "speaker": "‘Abdullāh ibn ‘Umar",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "I have never rejoiced more in anything related to Islam than in the fact that my heart has not been influenced by any of these desires.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/147]"
@@ -1805,7 +1822,7 @@
     "id": {
       "heading": "Selamat dari Hawa Nafsu",
       "speaker": "Ibnu ‘Umar",
-      "meta": "(w. 73 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Aku tidak pernah merasa lebih gembira dalam hal apa pun yang berkaitan dengan Islam selain kenyataan bahwa hatiku tidak terpengaruh oleh hawa nafsu ini.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/147]"
@@ -1813,7 +1830,7 @@
     "ar": {
       "heading": "السلامة من الأهواء",
       "speaker": "ابن عمر",
-      "meta": "(ت. ٧٣ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "مَا فَرِحْتُ بِشَيْءٍ مِنَ الْإِسْلَامِ أَشَدَّ فَرَحًا بِأَنَّ قَلْبِي لَمْ يَدْخُلْهُ شَيْءٌ مِنْ هَذِهِ الْأَهْوَاءِ",
       "ref": "[شرح أصول الاعتقاد، ١/١٤٧]"
@@ -1823,7 +1840,7 @@
     "en": {
       "heading": "Steadfastness in the Religion",
       "speaker": "Ḥudhayfah",
-      "meta": "(d. 36 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "Beware of inconsistency in the religion of Allāh, for the religion of Allāh is one.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/101]"
@@ -1831,7 +1848,7 @@
     "id": {
       "heading": "Istiqamah dalam Agama Allah",
       "speaker": "Ḥudzaifah",
-      "meta": "(w. 36 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Waspadalah terhadap ketidakkonsistenan dalam agama Allah, karena agama Allah itu satu.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/101]"
@@ -1839,7 +1856,7 @@
     "ar": {
       "heading": "الاستقامة في الدين",
       "speaker": "حذيفة",
-      "meta": "(ت. ٣٦ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "وَإِيَّاكَ وَالتَّلَوُّنَ فِي دِينِ اللَّهِ تَعَالَى، فَإِنَّ دِينَ اللَّهِ وَاحِدٌ",
       "ref": "[شرح أصول الاعتقاد، ١/١٠١]"
@@ -2057,7 +2074,7 @@
     "en": {
       "heading": "The True Jamā‘ah",
       "speaker": "‘Abdullāh ibn Mas‘ūd",
-      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "The majority of the community is the one that separates from Al-Jamā‘ah. The true Jamā‘ah is that which conforms to obedience to Allāh, even if you are alone.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/121]"
@@ -2065,7 +2082,7 @@
     "id": {
       "heading": "Hakikat 'Al-Jamā‘ah'",
       "speaker": "‘Abdullāh bin Mas‘ūd",
-      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Mayoritas masyarakat adalah orang-orang yang memisahkan diri dari Al-Jamā‘ah. Al-Jamā‘ah yang sejati adalah kelompok yang taat kepada Allah, meskipun engkau sendirian.",
       "ref": "[Sharḥ Uṣūl al-I‘tiqād, 1/121]"
@@ -2073,7 +2090,7 @@
     "ar": {
       "heading": "حقيقة الجماعة",
       "speaker": "عبد الله بن مسعود",
-      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "إِنَّ جُمْهُورَ الْجَمَاعَةِ هِيَ الَّتِي تُفَارِقُ الْجَمَاعَةَ، إِنَّمَا الْجَمَاعَةُ مَا وَافَقَ طَاعَةَ اللَّهِ وَإِنْ كُنْتَ وَحْدَكَ",
       "ref": "[شرح أصول الاعتقاد، ١/١٢١]"
@@ -2135,7 +2152,7 @@
     "en": {
       "heading": "True Knowledge",
       "speaker": "‘Abdullāh ibn Mas‘ūd",
-      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "Knowledge is not by abundant narration, rather it is khashyah (fear of Allāh).",
       "ref": "[Az-Zuhd, p. 198]"
@@ -2143,7 +2160,7 @@
     "id": {
       "heading": "Ilmu yang Sebenarnya",
       "speaker": "‘Abdullāh bin Mas‘ūd",
-      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Ilmu itu bukanlah dengan banyaknya riwayat, melainkan hanyalah rasa takut (khasyyah) kepada Allah.",
       "ref": "[Az-Zuhd, h. 198]"
@@ -2151,7 +2168,7 @@
     "ar": {
       "heading": "حقيقة العلم",
       "speaker": "عبد الله بن مسعود",
-      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "ليس العلم بكثرة الرواية، وإنما هو الخشية.",
       "ref": "[الزهد، ص. ١٩٨]"
@@ -2161,7 +2178,7 @@
     "en": {
       "heading": "The Call of Knowledge",
       "speaker": "‘Alī ibn Abī Ṭālib",
-      "meta": "(d. 40 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "Knowledge calls out to action; if it responds, [it stays], and otherwise it departs.",
       "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, p. 35]"
@@ -2169,7 +2186,7 @@
     "id": {
       "heading": "Seruan Ilmu",
       "speaker": "‘Alī bin Abī Ṭālib",
-      "meta": "(w. 40 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Ilmu menyeru kepada amal; jika amal menyambutnya [ia pun menetap], dan jika tidak, ia pun pergi.",
       "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, h. 35]"
@@ -2177,7 +2194,7 @@
     "ar": {
       "heading": "هتف العلم",
       "speaker": "علي بن أبي طالب",
-      "meta": "(ت. ٤٠ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "هتف العلم بالعمل، فإن أجابه، وإلا ارتحل.",
       "ref": "[اقتضاء العلم العمل، ص. ٣٥]"
@@ -2187,7 +2204,7 @@
     "en": {
       "heading": "Unacted-Upon Knowledge",
       "speaker": "Abū Hurayrah",
-      "meta": "(d. 59 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "The likeness of knowledge that is not acted upon is like a treasure from which nothing is spent in the path of Allāh, Mighty and Majestic.",
       "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, p. 24]"
@@ -2195,7 +2212,7 @@
     "id": {
       "heading": "Ilmu yang Tidak Diamalkan",
       "speaker": "Abū Hurairah",
-      "meta": "(w. 59 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Perumpamaan ilmu yang tidak diamalkan adalah seperti harta simpanan yang tidak dinafkahkan di jalan Allah ‘Azza wa Jalla.",
       "ref": "[Iqtiḍā’ al-‘Ilm al-‘Amal, h. 24]"
@@ -2203,7 +2220,7 @@
     "ar": {
       "heading": "مثل علم لا يعمل به",
       "speaker": "أبو هريرة",
-      "meta": "(ت. ٥٩ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "مثل علم لا يعمل به كمثل كنز لا ينفق منه في سبيل الله ﷻ.",
       "ref": "[اقتضاء العلم العمل، ص. ٢٤]"
@@ -2551,7 +2568,7 @@
     "en": {
       "heading": "Intention in Seeking Knowledge",
       "speaker": "Sufyān Ath-Thawrī",
-      "meta": "(d. 161 AH), may Allāh be pleased with them,",
+      "meta": "(d. 161 AH), may Allāh have mercy upon him,",
       "verb": "said:",
       "text": "We sought knowledge for other than Allāh, yet it refused to be except for Allāh.",
       "ref": "[Reported from him]"
@@ -2559,7 +2576,7 @@
     "id": {
       "heading": "Niat dalam Menuntut Ilmu",
       "speaker": "Sufyān Ats-Tsawrī",
-      "meta": "(w. 161 H), semoga Allah meridai mereka,",
+      "meta": "(w. 161 H), semoga Allah merahmatinya,",
       "verb": "berkata:",
       "text": "Kami menuntut ilmu bukan karena Allah, lalu ilmu itu enggan menjadi melainkan karena Allah.",
       "ref": "[Dinukil darinya]"
@@ -2655,7 +2672,7 @@
     "en": {
       "heading": "Qualities of the People of the Qur’ān",
       "speaker": "‘Abdullāh ibn Mas‘ūd",
-      "meta": "(d. 32 AH), may Allāh be pleased with him,",
+      "meta": "may Allāh be pleased with him,",
       "verb": "said:",
       "text": "The carrier of the Qur’ān should be known by his night when people are sleeping, by his day when people are not fasting, by his sorrow when people are rejoicing, by his weeping when people are laughing, by his silence when people are mingling heedlessly, and by his humility when people are strutting in pride. He should be tearful, sorrowful, forbearing, wise, and quiet, not loud, shouting, or harsh.",
       "ref": "[Al-Muṣannaf, 20/73, no. 38323]"
@@ -2663,7 +2680,7 @@
     "id": {
       "heading": "Sifat-Sifat Ahlul Qur’an",
       "speaker": "‘Abdullāh bin Mas‘ūd",
-      "meta": "(w. 32 H), semoga Allah meridainya,",
+      "meta": "semoga Allah meridainya,",
       "verb": "berkata:",
       "text": "Sepatutnya penghafal/pembawa Al-Qur’an dikenal melalui malamnya ketika manusia sedang tidur, siangnya ketika manusia tidak berpuasa, kesedihannya ketika manusia bergembira, tangisannya ketika manusia tertawa, diamnya ketika manusia larut dalam pembicaraan kosong, dan kekhusyukannya ketika manusia menyombongkan diri. Hendaklah ia penyedih, penyantun, bijaksana, dan pendiam, bukan orang yang berteriak-teriak, gaduh, atau keras perangainya.",
       "ref": "[Al-Muṣannaf, 20/73, no. 38323]"
@@ -2671,7 +2688,7 @@
     "ar": {
       "heading": "صفات أهل القرآن",
       "speaker": "عبد الله بن مسعود",
-      "meta": "(ت. ٣٢ هـ)، رضي الله عنه،",
+      "meta": "رضي الله عنه،",
       "verb": "قال:",
       "text": "ينبغي لحامل القرآن أن يُعرف بليله إذا الناس نائمون، وبنهاره إذا الناس مفطرون، وبحزنه إذا الناس يفرحون، وببكائه إذا الناس يضحكون، وبصمته إذا الناس يخلّطون، وبخشوعه إذا الناس يختالون، وينبغي لحامل القرآن أن يكون باكيا محزونا حليما حكيما سكيتا، ولا ينبغي لحامل القرآن أن يكون لا صخابا ولا صياحا ولا حديدا.",
       "ref": "[المصنف، ٢٠/٧٣، برقم ٣٨٣٢٣]"
@@ -3275,7 +3292,238 @@
     }
   },
   {
-    
+    "en": {
+      "heading": "Good Opinion of Allāh",
+      "speaker": "‘Abdullāh ibn Mas‘ūd",
+      "meta": "may Allah be pleased with him,",
+      "verb": "said:",
+      "text": "By Allāh, besides Whom there is no deity, no servant has a good opinion of Allāh except that Allāh grants him what he expects.",
+      "ref": "[Shuʿab al-Īmān, 983]"
+    },
+    "id": {
+      "heading": "Berbaik Sangka kepada Allah",
+      "speaker": "‘Abdullāh bin Mas‘ūd",
+      "meta": "(radhiyallahu ʿanhu),",
+      "verb": "berkata:",
+      "text": "Demi Allah yang tidak ada ilah yang berhak disembah selain-Nya, tidaklah seorang hamba berbaik sangka kepada Allah melainkan Allah akan memberikannya apa yang ia sangkakan.",
+      "ref": "[Syuʿab al-Iman, 983]"
+    },
+    "ar": {
+      "heading": "حسن الظن بالله",
+      "speaker": "ابن مسعود",
+      "meta": "رضي الله عنه،",
+      "verb": "قال:",
+      "text": "والله الذي لا إله غيره، لا يحسن عبد بالله ظنه، إلا أعطاه الله إياه.",
+      "ref": "[شعب الإيمان، ٩٨٣]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Pardoning Others",
+      "speaker": "Al-Ḥasan Al-Baṣrī",
+      "meta": "(d. 110 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "The best etiquette of the believers is pardoning.",
+      "ref": "[Az-Zuhd, 1680]"
+    },
+    "id": {
+      "heading": "Memaafkan Sesama",
+      "speaker": "Al-Hasan Al-Bashri",
+      "meta": "(w. 110 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Sebaik-baik adab orang-orang beriman adalah memaafkan.",
+      "ref": "[Az-Zuhd, 1680]"
+    },
+    "ar": {
+      "heading": "العفو من حسن الأدب",
+      "speaker": "الحسن البصري",
+      "meta": "(ت. ١١٠ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "أفضل أخلاق المؤمن العفو.",
+      "ref": "[الزهد، ١٦٨٠]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Etiquette Before Knowledge",
+      "speaker": "Al-Layth ibn Saʿd",
+      "meta": "(d. 175 AH), may Allah have mercy upon him,",
+      "verb": "said:",
+      "text": "You are in greater need of a little good etiquette than you are of a lot of knowledge.",
+      "ref": "[Al-Jāmiʿ li-Akhlāq Ar-Rāwī wa-Ādāb As-Sāmiʿ]"
+    },
+    "id": {
+      "heading": "Adab Sebelum Ilmu",
+      "speaker": "Al-Laits bin Saʿd",
+      "meta": "(w. 175 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Kalian lebih membutuhkan sedikit adab daripada banyak ilmu.",
+      "ref": "[Al-Jamiʿ li-Akhlaq Ar-Rawi wa-Adab As-Samiʿ]"
+    },
+    "ar": {
+      "heading": "قليل من الأدب خير من كثير من العلم",
+      "speaker": "الليث بن سعد",
+      "meta": "(ت ١٧٥ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "أنتم إلى يسير من الأدب أحوج منكم إلى كثير من العلم.",
+      "ref": "[الجامع لأخلاق الراوي وآداب السامع]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Thirty Years",
+      "speaker": "ʿAbdullāh ibn al-Mubārak",
+      "meta": "(d. 181 AH), may Allah have mercy upon him,",
+      "verb": "said:",
+      "text": "I sought good etiquette for thirty years, and I sought knowledge for twenty years, and they used to seek etiquette before knowledge.",
+      "ref": "[Ghāyat al-Nihāyah, 1/446]"
+    },
+    "id": {
+      "heading": "Tiga Puluh Tahun",
+      "speaker": "Abdullah bin al-Mubarak",
+      "meta": "(w. 181 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Aku menuntut adab selama tiga puluh tahun dan menuntut ilmu selama dua puluh tahun, dan dahulu mereka menuntut adab sebelum ilmu.",
+      "ref": "[Ghayat an-Nihayah, 1/446]"
+    },
+    "ar": {
+      "heading": "طلب الأدب قبل العلم",
+      "speaker": "عبد الله بن المبارك",
+      "meta": "(ت ١٨١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "طلبتُ الأدب ثلاثين سنةً، وطلبتُ العلم عشرين سنةً، وكانوا يطلبون الأدب قبل العلم.",
+      "ref": "[غاية النهاية، ١/٤٤٦]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Learning Etiquette",
+      "speaker": "Mālik ibn Anas",
+      "meta": "(d. 179 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "My mother used to put the turban on me and say to me: Go to Rabīʿah and learn from his etiquette before his knowledge.",
+      "ref": "[Tartīb al-Madārik wa-Taqrīb al-Masālik, 1/130]"
+    },
+    "id": {
+      "heading": "Belajar Adab",
+      "speaker": "Malik bin Anas",
+      "meta": "(w. 179 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ibuku biasa memakaikan sorban kepadaku dan berkata kepadaku: Pergilah kepada Rabiʿah, lalu pelajarilah adabnya sebelum ilmunya.",
+      "ref": "[Tartib al-Madarik wa-Taqrib al-Masalik, 1/130]"
+    },
+    "ar": {
+      "heading": "تعلم الأدب",
+      "speaker": "مالك بن أنس",
+      "meta": "(ت. ١٧٩ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "كانت أمي تعممني وتقول لي: اذهب إلى ربيعة فتعلم من أدبه قبل علمه.",
+      "ref": "[ترتيب المدارك وتقريب المسالك، ١/ ١٣٠]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Cultivate Etiquette First",
+      "speaker": "ʿUmar ibn al-Khaṭṭāb",
+      "meta": "may Allah be pleased with him,",
+      "verb": "said:",
+      "text": "Cultivate good etiquette, then seek knowledge.",
+      "ref": "[Al-Ādāb al-Sharʿiyyah, 3/552]"
+    },
+    "id": {
+      "heading": "Beradablah Kemudian Menuntut Ilmu",
+      "speaker": "Umar bin al-Khatthab",
+      "meta": "semoga Allah meridainya,",
+      "verb": "berkata:",
+      "text": "Beradablah kalian, kemudian menuntut ilmulah.",
+      "ref": "[Al-Adab asy-Syarʿiyyah, 3/552]"
+    },
+    "ar": {
+      "heading": "تأدبوا ثم تعلموا",
+      "speaker": "عمر بن الخطاب",
+      "meta": "رضي الله عنه، أمير المؤمنين،",
+      "verb": "قال:",
+      "text": "تأدبوا ثم تعلموا.",
+      "ref": "[الآداب الشرعية، ٣/ ٥٥٢]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Etiquette Unlocks Knowledge",
+      "speaker": "Yūsuf ibn Al-Ḥusayn Ar-Rāzī",
+      "meta": "(d. 304 AH), may Allah have mercy upon him,",
+      "verb": "said:",
+      "text": "Through good etiquette you understand knowledge, and through knowledge your deeds become sound.",
+      "ref": "[Iqtiḍāʾ al-ʿIlm al-ʿAmal, p. 31; Siyar Aʿlām al-Nubalāʾ, 14/249]"
+    },
+    "id": {
+      "heading": "Adab Memahamkan Ilmu",
+      "speaker": "Yusuf bin Al-Husain Ar-Razi",
+      "meta": "(w. 304 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Dengan adab engkau memahami ilmu, dan dengan ilmu amalmu menjadi lurus.",
+      "ref": "[Iqtidaʾ al-ʿIlm al-ʿAmal, hlm. 31; Siyar Aʿlam an-Nubalaʾ, 14/249]"
+    },
+    "ar": {
+      "heading": "بالأدب تفهم العلم",
+      "speaker": "يوسف بن الحسين الرازي",
+      "meta": "(ت. ٣٠٤ هـ) رحمه الله،",
+      "verb": "قال:",
+      "text": "بالأدب تفهم العلم، وبالعلم يصح لك العمل.",
+      "ref": "[اقتضاء العلم العمل، ص ٣١؛ سير أعلام النبلاء، ١٤/ ٢٤٩]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Knowledge and Etiquette",
+      "speaker": "Abū Zakariyyā Yaḥyā ibn Muḥammad al-ʿAnbarī",
+      "meta": "(d. 344 AH), may Allah have mercy upon him,",
+      "verb": "said:",
+      "text": "Knowledge without etiquette is like a fire without firewood, and etiquette without knowledge is like a soul without a body.",
+      "ref": "[Al-Jāmiʿ li-Akhlāq Ar-Rāwī wa-Ādāb As-Sāmiʿ, 1/80–81]"
+    },
+    "id": {
+      "heading": "Ilmu dan Adab",
+      "speaker": "Abu Zakariyya Yahya bin Muhammad al-ʿAnbari",
+      "meta": "(w. 344 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Ilmu tanpa adab bagaikan api tanpa kayu bakar, dan adab tanpa ilmu bagaikan ruh tanpa jasad.",
+      "ref": "[Al-Jamiʿ li-Akhlaq Ar-Rawi wa-Adab As-Samiʿ, 1/80–81]"
+    },
+    "ar": {
+      "heading": "العلم والأدب",
+      "speaker": "أبو زكريا يحيى بن محمد العنبري",
+      "meta": "(ت. ٣٤٤ هـ) رحمه الله،",
+      "verb": "قال:",
+      "text": "علم بلا أدب كنار بلا حطب، وأدب بلا علم كروح بلا جسم.",
+      "ref": "[الجامع لأخلاق الراوي وآداب السامع، ١/ ٨٠ - ٨١]"
+    }
+  },
+  {
+    "en": {
+      "heading": "Etiquette and Well-Being",
+      "speaker": "Ibn Qayyim al-Jawziyyah",
+      "meta": "(d. 751 AH), may Allāh have mercy upon him,",
+      "verb": "said:",
+      "text": "A person's good etiquette is the mark of their happiness and success, while lack of etiquette is the mark of their wretchedness and ruin.",
+      "ref": "[Madārij al-Sālikīn, 2/368]"
+    },
+    "id": {
+      "heading": "Adab dan Kebahagiaan",
+      "speaker": "Ibnu Qayyim al-Jauziyyah",
+      "meta": "(w. 751 H), semoga Allah merahmatinya,",
+      "verb": "berkata:",
+      "text": "Adab seseorang adalah tanda kebahagiaan dan keberuntungannya, sedangkan kurangnya adab adalah tanda kesengsaraan dan kebinasaannya.",
+      "ref": "[Madarij as-Salikin, 2/368]"
+    },
+    "ar": {
+      "heading": "أدب المرء عنوان سعادته",
+      "speaker": "ابن قيم الجوزية",
+      "meta": "(ت. ٧٥١ هـ)، رحمه الله،",
+      "verb": "قال:",
+      "text": "أدب المرء عنوان سعادته وفلاحه، وقلة أدبه عنوان شقاوته وبواره.",
+      "ref": "[مدارج السالكين، ٢/ ٣٦٨]"
+    }
   }
 ]
 }
