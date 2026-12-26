@@ -2,7 +2,7 @@
   {
     "id": "1",
     "date": "2026-12-18",
-    "featured": true,
+    "featured": false,
     "url": {
       "en": "/posts/?id=1",
       "id": "/id/posts/?id=1",
@@ -94,6 +94,39 @@
         "gregorianDate": "٢١ ديسمبر ٢٠٢٦",
         "title": "الاحتفال بعيد الميلاد ورأس السنة",
         "description": "حكم الاحتفال بعيد الميلاد ورأس السنة، وارتداء ما يختص بهما من مظاهر، وتهنئة الكفار بأعيادهم",
+        "cta": "اقرأ المزيد..."
+      }
+    }
+  },
+  {
+    "id": "4",
+    "date": "2026-12-26",
+    "featured": true,
+    "url": {
+      "en": "/posts/?id=4",
+      "id": "/id/posts/?id=4",
+      "ar": "/ar/posts/?id=4"
+    },
+    "translations": {
+      "en": {
+        "hijriDate": "17 Rajab 1448",
+        "gregorianDate": "26 December 2026",
+        "title": "Preparing for Ramadhan",
+        "description": "What should a Muslim do to prepare himself for Ramadhan in order to maximize the month for good deeds?",
+        "cta": "Read more..."
+      },
+      "id": {
+        "hijriDate": "17 Rajab 1448",
+        "gregorianDate": "26 Desember 2026",
+        "title": "Persiapan Ramadhan",
+        "description": "Hukum merayakan Natal & Tahun Baru, mengenakan atribut yang berkaitan dengannya, serta mengucapkan selamat kepada orang-orang kafir atas perayaan mereka.",
+        "cta": "Baca selengkapnya..."
+      },
+      "ar": {
+        "hijriDate": "١٧ رجب ١٤٤٨",
+        "gregorianDate": "٢٦ ديسمبر ٢٠٢٦",
+        "title": "الاستعداد لرمضان",
+        "description": "ما الذي ينبغي على المسلم فعله لتهيئة نفسه لشهر رمضان، كي يحقق أقصى استفادة من هذا الشهر في فعل الخيرات؟",
         "cta": "اقرأ المزيد..."
       }
     }

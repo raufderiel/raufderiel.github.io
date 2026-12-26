@@ -31,7 +31,8 @@ document.addEventListener("DOMContentLoaded", function () {
     action: { en: "Actions", id: "Amalan", ar: "الأعمال" },
     sirah: { en: "Prophetic Biography", id: "Siroh Nabawiyah", ar: "السيرة النبوية" },
     seasonal: { en: "Seasonal", id: "Musiman", ar: "موسمي" },
-    quran: { en: "Qur'ān", id: "Al-Qur'an", ar: "القرآن" }
+    quran: { en: "Qur'ān", id: "Al-Qur'an", ar: "القرآن" },
+    reflection: {en: "Reflections", id: "Tadabbur", ar: "التدبر"}
   };
 
   const ALL_LABELS = {

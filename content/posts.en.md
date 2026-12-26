@@ -29,3 +29,11 @@ description: "Posts that have been publicized by him."
     <p class="post-excerpt">The ruling on celebrating Christmas & New Year's, wearing related attributes, and congratulating the disbelievers on their festivals.</p>
     <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=3">Read more...</a>
 </article>
+<article class="card post-item" data-title="ramadhan preparations" data-summary="preparing for the coming of the noble month of ramadhan" data-date="2026-12-26" data-tags="virtue,action,seasonal,heart">
+    <div class="post-meta">
+        <time datetime="2026-12-21">17 Rajab 1448 · 26 December 2026</time>
+    </div>
+    <h2 class="post-item-title"><a href="/posts/?id=3">Preparing for Ramadhan</a></h2>
+    <p class="post-excerpt">What should a Muslim do to prepare himself for Ramadhan in order to maximize the month for good deeds?</p>
+    <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=3">Read more...</a>
+</article>
