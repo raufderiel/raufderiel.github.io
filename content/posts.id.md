@@ -33,7 +33,7 @@ description: "Tulisan-tulisan yang telah dipublikasikan olehnya."
 <div class="post-meta">
 <time datetime="2026-12-21">17 Rajab 1448 · 26 Desember 2026</time>
 </div>
-<h2 class="post-item-title"><a href="/posts/?id=3">Persiapan Ramadhan</a></h2>
+<h2 class="post-item-title"><a href="/posts/?id=4">Persiapan Ramadhan</a></h2>
 <p class="post-excerpt">Apa yang sebaiknya dilakukan seorang Muslim untuk mempersiapkan diri menyambut Ramadhan, agar dapat memaksimalkan bulan tersebut untuk melakukan berbagai amal kebaikan?</p>
-<a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=3">Baca selengkapnya...</a>
+<a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=4">Baca selengkapnya...</a>
 </article>

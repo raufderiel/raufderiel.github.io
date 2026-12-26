@@ -33,7 +33,7 @@ description: "Posts that have been publicized by him."
     <div class="post-meta">
         <time datetime="2026-12-21">17 Rajab 1448 · 26 December 2026</time>
     </div>
-    <h2 class="post-item-title"><a href="/posts/?id=3">Preparing for Ramadhan</a></h2>
+    <h2 class="post-item-title"><a href="/posts/?id=4">Preparing for Ramadhan</a></h2>
     <p class="post-excerpt">What should a Muslim do to prepare himself for Ramadhan in order to maximize the month for good deeds?</p>
-    <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=3">Read more...</a>
+    <a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=4">Read more...</a>
 </article>

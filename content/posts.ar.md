@@ -33,7 +33,7 @@ description: "المقالات التي قام بنشرها على العلن."
 <div class="post-meta">
 <time datetime="2026-12-21">17 رجب 1448 هـ · 26 ديسمبر 2026 م</time>
 </div>
-<h2 class="post-item-title"><a href="/posts/?id=3">الاستعداد لرمضان</a></h2>
+<h2 class="post-item-title"><a href="/posts/?id=4">الاستعداد لرمضان</a></h2>
 <p class="post-excerpt">ما الذي ينبغي على المسلم فعله لتهيئة نفسه لشهر رمضان، كي يحقق أقصى استفادة من هذا الشهر في فعل الخيرات؟</p>
-<a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=3">اقرأ المزيد...</a>
+<a class="home-btn home-btn-secondary post-read-link" href="/posts/?id=4">اقرأ المزيد...</a>
 </article>
